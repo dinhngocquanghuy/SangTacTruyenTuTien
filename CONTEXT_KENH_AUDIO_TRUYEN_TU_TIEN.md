@@ -1,14 +1,14 @@
 # CONTEXT CHUYỂN SESSION — DỰ ÁN KÊNH YOUTUBE AUDIO TRUYỆN TU TIÊN NGUYÊN TÁC
 
-**Phiên bản:** 8.0 (bảo lưu toàn bộ lịch sử v1–v7)  
+**Phiên bản:** 9.0 (bảo lưu lịch sử v1–v8)  
 **Ngày cập nhật:** 29/11/2026, giờ Việt Nam.  
 **Tên kênh:** Tiên Vực Ký. **Truyện:** Tông Môn Của Những Kẻ Bị Thiên Hạ Truy Sát.
 
-**TRẠNG THÁI MỚI NHẤT:** Chương 1–21 đã chốt FINAL. Tập 3 (Ch15–21) đã bàn giao ZIP, người dùng đã giải nén 7 file FINAL vào approved (ảnh Explorer xác nhận), đã tạo 10 ảnh độc lập, người dùng đổi tên 1.png–10.png và đặt tại BUILD FINAL CLIP/Part3; đã giao prompt dựng video sửa đúng yêu cầu mỗi ảnh xuất hiện duy nhất một lần và thumbnail Tập 3. Chưa xác nhận push Ch15–21, render MP4/WAV, QA thực tế, SEO hoặc đăng Tập 3. **Tập 4 dự kiến Chương 22–28, chưa sáng tác.**
+**TRẠNG THÁI MỚI NHẤT:** Chương 1–28 đã chốt FINAL. Tập 4 (Ch22–28) đã bàn giao ZIP 7 chương; ảnh Explorer xác nhận 7 file trong approved. Đã tạo 30 ảnh riêng (10 + 10 + 6 + 4), user lưu tại Part4 và đặt tên 1.png–30.png theo thông tin user; ảnh Explorer chỉ hiển thị 13–30. Đã giao prompt dựng Tập 4; chưa xác nhận render, QA, thumbnail, SEO, đăng YouTube hoặc commit/push Ch22–28. **Tập 5 dự kiến Ch29–35, chưa sáng tác.**
 
-**ĐỌC TRƯỚC:** Mục 57–65 (v8.0) ghi tiến độ và quy chuẩn mới nhất; mục 47–56 là lịch sử Tập 2, mục 43–46 voice, mục 36–42 continuity. Quy tắc 10 ảnh mỗi ảnh một lần của Tập 3 ghi đè quy tắc 80/217/300 ảnh khi sản xuất Tập 3; không tự mặc định số ảnh Tập 4 nếu chưa giao.
+**ĐỌC TRƯỚC:** Mục 66–72 (v9.0) ghi tiến độ Tập 4, continuity, workflow Tập 5 và nguyên văn 7 chương mới nhất. Mục 57–65 giữ lịch sử Tập 3, mục 43–46 voice, mục 36–42 continuity cũ. Quy tắc ảnh tĩnh tuyệt đối, mỗi ảnh xuất hiện duy nhất một lần, bám nội dung voice; không mặc định 30 ảnh cho Tập 5 khi user chưa giao số lượng.
 
-**HANDOFF:** Kiểm tra repo `dinhngocquanghuy/SangTacTruyenTuTien`, branch `main`; đọc nguyên văn Ch21 FINAL và các chương liên quan Ch15–20, tra Ch1–14 theo phục bút. Nếu thiếu trên GitHub, dùng ZIP FINAL hoặc bản nguyên văn dự phòng tại mục 65. Khi user giao viết Tập 4, viết Ch22–28 DRAFT liền mạch, không ngoặc kép, không lặp câu nối chương, chỉ xuất FINAL khi được duyệt. Nếu chỉ đọc context thì báo kết quả và chờ yêu cầu. Không tự commit/push/upload. Không suy diễn trạng thái sản xuất.
+**HANDOFF:** Khi được yêu cầu viết Tập 5, đối chiếu repo `dinhngocquanghuy/SangTacTruyenTuTien` branch `main` nếu truy cập được; đọc nguyên văn Ch28 và Ch22–27 ở mục 72 nếu remote chưa có. Viết Ch29–35 DRAFT liền mạch, không ngoặc kép, không lặp câu nối chương. Chỉ chốt FINAL khi user duyệt. Khi được giao dựng, sử dụng workflow mục 70–71, xác minh đường dẫn thực tế. Nếu chỉ đọc context, xác nhận và chờ. Không tự commit/push/upload. Không suy diễn tình trạng sản xuất.
 
 ---
 
@@ -3848,4 +3848,2093 @@ Lần này, bí mật của Thanh Vân Tông không còn chỉ liên quan đến
 Nó đã bắt đầu kéo những người vô tội vào vòng xoáy.
 
 Và ở một nơi nào đó, có kẻ đang cố tình khiến Thanh Vân Tông bước vào cuộc chơi.
+```
+
+
+
+---
+
+# CẬP NHẬT V9.0 — TẬP 4 ĐÃ CHỐT, HANDOFF TẬP 5 (29/11/2026)
+
+## 66. Tiến độ, nguồn chuẩn, lịch sử quyết định
+
+- User yêu cầu sáng tác Ch22–28, trợ lý viết DRAFT V1, sau đó user nói nguyên văn: “chốt kịch bản 22-28 bạn cho tôi file để lưu lại”. Đây là phê duyệt FINAL cả bảy chương, không phải chỉ outline. Không tự sửa các chi tiết đã chốt.
+- ZIP `TAP-04-CHUONG-22-28-FINAL.zip` gồm đúng bảy file dưới `03-MANUSCRIPTS/approved/`, đã bàn giao; nguyên văn trích từ ZIP được lưu tại mục 72 để session mới không phụ thuộc việc Git đã push hay chưa.
+- Ảnh Explorer user gửi xác nhận bảy file CHUONG-0022-FINAL.md đến CHUONG-0028-FINAL.md ở approved. Đường dẫn tuyệt đối user cung cấp: `C:\Users\Admin\Downloads\Youtube 2\SangTacTruyenTuTien\03-MANUSCRIPTS\approved`.
+- User yêu cầu khoảng 30 ảnh, chia ba lượt 10 ảnh. Lượt 3 chỉ trả 6, user nhắc và được bổ sung 4. Tổng cộng 30 ảnh độc lập đã tạo. User nói đã đặt 30 ảnh trong `C:\Users\Admin\Downloads\Youtube 2\SangTacTruyenTuTien\BUILD FINAL CLIP\Part4`, tên 1.png–30.png; ảnh Explorer chỉ cho thấy 13.png–30.png vì phần còn lại nằm ngoài khung. Agent phải kiểm tra đủ file thực tế, không suy diễn mapping từ tên file.
+- Đã bàn giao prompt sản xuất Tập 4 (writing block 62481). User chưa xác nhận kết quả render MP4/WAV, QA, thumbnail Tập 4, SEO, đăng YouTube hoặc push Git. Tập 3 cũng không có cập nhật xác nhận mới trong session này. Không báo đã hoàn thành các việc chưa có bằng chứng.
+- Tập 5 dự kiến Ch29–35; chưa có bản thảo, ảnh, voice, video, thumbnail, outline được duyệt. Không tự tạo trước khi giao.
+
+## 67. Continuity Tập 4 theo từng chương (FINAL)
+
+| Chương | Tên | Diễn biến chính |
+|---|---|---|
+| 22 | Người vợ bên bến sông | Từ Tú Lan kể chồng Lý Thành làm xưởng đóng thuyền, nhận việc thương đội Vĩnh An gần hai tháng trước, tiền mười ngày bằng ba tháng. Trần Phúc và Mã Đại cũng mất tích; gia đình Trần Phúc chuyển đi. Quan phủ không giải quyết. Dấu chim trên giấy nhận việc thiếu một nét chéo so với giấy dầu. Hành Chu nghi có người muốn lôi tông môn vào cuộc; chưa xác định ai. Vãn Ninh quyết định đi cùng, đưa thuốc cầm máu và hồi khí huyết. Hành Chu thử tư thế chịu lực từ sách luyện thể Bạch Khê, không vận linh lực theo phần mất chữ. |
+| 23 | Bến Bạch Lộ | Hành Chu và Vãn Ninh xuống núi, A Thạch tặng bánh, đưa Tú Lan về nhà. Lục Văn Sơn ở quán trà cho biết bảy trường hợp mất tích đã hỏi được, ba người từng tu luyện, còn lại khỏe mạnh. Phùng Kính là người ghi sổ nghi có thông tin. Hành Chu tiếp cận bằng đồ ăn và hỏi việc; lão cảnh báo tránh Vĩnh An. Phát hiện người áo nâu theo dõi qua gương nhỏ, tặng gương cho Vãn Ninh. |
+| 24 | Cuốn sổ không được ghi tên | Hành Chu vác gỗ luyện phối hợp chân, hông, lưng; gặp Ngô Đại Hải, nghe chuyện thuyền đen hai đèn trắng. Làm tại kho phía tây. Gửi tên Lý Thành cho Phùng Kính tại quán cháo, được hẹn tới miếu hoang qua đứa trẻ. Phùng Kính đưa sổ tự ghi, tên Lý Thành có nét ngang và ghi chuyển kho 17 ba ngày trước; từng thấy tên Thanh Vân Tông trên giấy vận chuyển do quản lý Vĩnh An đưa. Nhóm bị phát hiện. |
+| 25 | Đao dưới ánh đèn | Bốn kẻ tới miếu, gồm kiếm thủ, hai đoản đao và kẻ có linh lực mạnh. Lục Văn Sơn cản địch, Vãn Ninh dùng bột thuốc cay, Hành Chu cõng Phùng Kính thoát. Hành Chu biết dừng khi khí huyết hao, không cố thắng. Kho 17 núp bóng hiệu buôn gỗ ở khu bắc. Phùng Kính nghi tông môn liên quan, Hành Chu khẳng định tin đồng môn hiện tại chứ không biết quá khứ. Sổ có dấu ba nét móc giống thẻ sắt rỉ. |
+| 26 | Ba nét móc | Phùng Kính từng thấy người vận chuyển đặc biệt mang thẻ tương tự, đoán tín vật nhận dạng; chưa thử dùng. Lục đưa lão đến nơi tạm trú. Hành Chu và Vãn Ninh quan sát kho từ phòng trọ, phát hiện dược liệu giảm đau, ổn định khí huyết, chữa suy nhược. Hành Chu ghi lại dấu hiệu khí huyết, luyện động tác đao chưa rút vỏ. Hai người chữa đau bụng do thức ăn bẩn cho nhân công mới; biết kho đang tuyển người. |
+| 27 | Kho hàng số mười bảy | Hành Chu dùng tên Tạ Chu, để đao chỗ Vãn Ninh, giả làm phu khuân vác. Nhìn thấy người suy nhược bị giữ, nghe tiếng xích, quan sát suất ăn. Báo Vãn Ninh qua mảnh giấy ở quán trà; nghe lệnh chuyển người trong đêm. Lục Văn Sơn tìm người quen hỗ trợ; Vãn Ninh chuẩn bị thuốc; kế hoạch làm lộ việc vận chuyển trước công chúng, không cố đánh thắng mọi người. |
+| 28 | Những người trở về | Hai xe phủ vải đen, sáu người đi cùng. Lục và Ngô Đại Hải chặn hỏi; người bị giam kêu cứu, Vãn Ninh mở vải, dân giúp giải cứu tám người, trong đó Lý Thành. Hành Chu cản quản lý áo xanh mạnh hơn mình, bị thương nông bên sườn, dùng ba nhát phối hợp và rút đúng lúc; kẻ địch thoát, không bị đánh bại hoàn toàn. Tú Lan đoàn tụ với Lý Thành. Vãn Ninh băng vết thương cho Hành Chu. Lý Thành kể bị ép uống thuốc, làm việc phòng kín, từng thấy lão nhân áo xanh nhạt được gọi Minh tiên sinh, làm rơi thẻ gỗ dấu ba ngọn núi. Lục nói để Tam trưởng lão kể. Cảnh cuối: người trong bóng tối ghi tên Tạ Hành Chu vào sổ có tên Kỷ Thanh La, Vãn Ninh và một tên bị gạch nhiều năm trước; ra lệnh chưa giết hắn, muốn biết tông môn nhặt được thứ gì. |
+
+## 68. Trạng thái cuối Ch28 và những điều tuyệt đối không tự suy diễn
+
+- Hành Chu: vẫn ở giai đoạn đao tu + thể tu ban đầu, không có đột phá cảnh giới được nêu. Vết thương nông bên sườn đã được Vãn Ninh xử lý/băng, khí huyết hao sau giao chiến; không tự cho khỏe hoàn toàn ngay. Hiểu cách đặt chân, đổi trọng tâm, phối hợp ba nhát (mở đường, ép vị trí, tập trung lực), biết dừng đúng lúc, tự ghi chép biểu hiện nóng ngực, chân nặng, đao thuận tay. Chưa biết tên/bản chất thể chất, chưa điều khiển hoàn toàn Chiến Thế. Cái giá là khí huyết, không thêm phản phệ Đao Ngân hoặc hao tuổi thọ. Đao vẫn loại đã xác lập, không tự đặt tên mới. Mong luyện thể để bảo vệ nhiều người hơn.
+- Vãn Ninh: vệt đỏ cổ tay vẫn còn, không xác định nguyên nhân/chữa khỏi. Chủ động điều tra, nhận biết dược liệu, cứu người, dùng thuốc hỗ trợ thoát hiểm. Quan hệ với Hành Chu gần gũi hơn, tin tưởng và trêu đùa; chưa tỏ tình/chưa thành đạo lữ. Không biến nàng thành nhân vật chỉ biết chữa thương.
+- Kỷ Thanh La, Tam trưởng lão và A Thạch ở Thanh Vân Tông khi nhóm xuống bến. Đại sư tỷ chưa hoàn toàn hồi phục. Tông chủ và Trác Cửu chưa có diễn biến mới được xác nhận trong Ch22–28.
+- Lục Văn Sơn: hỗ trợ điều tra, bảo vệ Phùng Kính, kết nối nhân công và giải cứu. Biết điều gì đó về danh xưng Minh tiên sinh nhưng chưa nói; không kết luận ông hoàn toàn đáng tin hoặc phản bội. Chưa đưa nhóm trở về tông ở cuối chương.
+- Phùng Kính: người giữ sổ, đã được đưa tới chỗ tạm trú; không xác định địa chỉ, không cho rằng đã chết hoặc đã trở lại kho. Sổ do ông tự ghi, Vãn Ninh cất trong tay nải khi thoát miếu; không có xác nhận đã giao lại hoặc mất. Thẻ sắt rỉ do Hành Chu giữ, dấu ba nét móc giống sổ, công dụng chỉ là suy đoán. Không biến thành chìa khóa pháp bảo.
+- Từ Tú Lan và Lý Thành đã đoàn tụ; Lý Thành sống nhưng suy nhược, con gái chờ đôi giày mới. Ngô Đại Hải tìm lại bằng hữu. Tổng tám người được giải cứu; chưa biết danh tính hết, không khẳng định Trần Phúc/Mã Đại nằm trong số đó. Bảy trường hợp Lục điều tra trước đó không đồng nghĩa tổng số nạn nhân.
+- Quản lý áo xanh đã rút, không chết; lão nhân áo xanh nhạt được gọi Minh tiên sinh không được xác định là quản lý áo xanh hoặc người bí ẩn cuối chương. Người ghi sổ trong bóng tối chưa có tên. Lời kể Lý Thành là lời chứng, chưa xác minh độc lập. Dấu ba ngọn núi cũ và ngọc trắng nứt chữ Minh gợi liên hệ, không phải bằng chứng đồng nhất danh tính.
+- Kho 17 chưa được kiểm tra lại sau giải cứu; có thể còn người. Nơi giam giữ xa bến, mục đích ép uống thuốc, danh sách chuyển đi, số người còn mất tích, tổ chức đứng sau, thân phận Minh tiên sinh, tên bị gạch, vật mà đối phương muốn tìm đều chưa giải. Người gửi giấy cho Tú Lan, dấu chim thiếu nét, Trạm Thanh Giản, Hà Thuận, Hàn Lộ Tử, thẻ gỗ cháy, mảnh đồng Trác Cửu, cửa đá Bạch Khê vẫn là phục bút cũ.
+
+## 69. Handoff sáng tác Tập 5 — Ch29–35 (chưa chốt outline)
+
+- Đọc nguyên văn cuối Ch28 tại mục 72. Kết thúc ở bến Bạch Lộ khi người bí ẩn vừa ghi tên Hành Chu, ra lệnh chưa giết; mặt trời đã lên. Có thể mở Ch29 bằng nhóm chăm sóc người được cứu, bàn giao an toàn rồi trở về tông, hoặc cảnh phản ứng ở tông; đây chỉ là gợi ý, không phải tình tiết đã duyệt. Không lặp câu cuối Ch28, không mở bằng recap kiểu giới thiệu bìa sách. Không mặc định nhóm đã về núi.
+- Hướng phát triển hợp lý: đối thoại Tam trưởng lão về Minh tiên sinh (hé lộ có giới hạn), hậu quả vụ kho 17, bảo vệ nhân chứng, luyện đao/thể sau hồi phục, tiến triển quan hệ đồng môn, phản ứng thế lực địch. Không giải tất cả phục bút trong một tập hoặc lặp lại một vụ giải cứu giống hệt Tập 4. Không buộc phải dùng các đề xuất này.
+- Viết đủ bảy chương DRAFT có cảnh hành động, thoại, tâm lý, hài hước tự nhiên, kỳ ngộ và tu luyện có giá phải trả. Nhân vật chính xưng gọi Tạ Hành Chu/Hành Chu, không dùng “người tán tu” thay tên. Không ngoặc kép bao lời thoại; mỗi lời thoại xuống dòng, dùng văn kể làm rõ người nói. Bản đọc sạch không ký hiệu Markdown, metadata, review hoặc CTA. Đảm bảo độ dài thực chất; Tập 4 đã được chốt dù tương đối ngắn so với mục tiêu audio 1–3 giờ, không tự kéo dài bằng câu lặp. Không cam kết thời lượng khi chưa đo voice.
+- Sau khi user chốt, xuất ZIP chứa CHUONG-0029-FINAL.md đến CHUONG-0035-FINAL.md đúng thư mục approved, chỉ nội dung nguyên văn. Đề xuất một commit cho nhóm đã chốt khi được giao, không tự push. Giữ log/evidence trung thực.
+
+## 70. Workflow ảnh và prompt production — Tập 4 làm mẫu, áp dụng Tập 5 khi được giao
+
+- Tập 4 user muốn 30 ảnh, không phải quy định số lượng vĩnh viễn. Tập 5 hỏi hoặc dùng số lượng user giao; nếu yêu cầu 30, chia ba lượt tối đa 10 ảnh, kiểm đếm thực tế từng lượt, thiếu thì bổ sung đúng số còn thiếu. Tạo ảnh độc lập 16:9, không collage, không chữ/watermark, phong cách tiên hiệp điện ảnh chân thực, giữ mặt/trang phục/vũ khí của từng nhân vật. Tránh tạo ảnh chỉ để đủ số; mỗi ảnh có một tình tiết cụ thể. Nhóm 21–30 của Tập 4 thiên về phong cảnh/vật phẩm, một số hình gần trùng chủ đề hoặc không khớp tình tiết; nhóm trước có nhầm nhân vật, vũ khí, thời điểm ngày/đêm. Không coi hình là canon, không sửa truyện theo hình. Agent phải xem từng ảnh thực tế để sắp xếp, không giả định số file là thứ tự diễn biến.
+- Tập 4: input `C:\Users\Admin\Downloads\Youtube 2\SangTacTruyenTuTien\03-MANUSCRIPTS\approved` (Ch22–28), ảnh và output `C:\Users\Admin\Downloads\Youtube 2\SangTacTruyenTuTien\BUILD FINAL CLIP\Part4`. Tập 5 dự kiến cùng root, input Ch29–35, output `BUILD FINAL CLIP\Part5` nếu user xác nhận/tạo thư mục; không khẳng định Part5 đã tồn tại.
+- Voice: kiểm tra pipeline thực tế Tập 3/4, giữ giọng nữ tiếng Việt trong trẻo, rõ chữ. Cấu hình tham chiếu trước đây Google gTTS lang=vi, tld=com, slow=False; không tự đổi engine hoặc bịa voice ID (gTTS không có voice ID chọn giới tính cố định). FFmpeg atempo=1.25 đúng một lần, giữ pitch; WAV PCM s16le 48kHz stereo, nghỉ khoảng 2 giây giữa chương theo pipeline Tập 3. Tạo theo đoạn/chương, cache, kiểm tra mỗi phần, nối không thiếu/lặp chữ. Kiểm tra phát âm toàn bộ tên riêng, đặc biệt Tạ Hành Chu, Vãn Ninh, Kỷ Thanh La, Lục Văn Sơn, A Thạch, Phùng Kính, Ngô Đại Hải, Từ Tú Lan, Lý Thành, Minh tiên sinh, Thanh Vân Tông, Trường Phong Thành, Bạch Lộ và tên mới.
+- Timeline: dùng đủ số ảnh user giao, **mỗi ảnh xuất hiện một lần duy nhất**, giữ nguyên tới khi voice hết nội dung liên quan mới chuyển. Không chia đều, không cố định 10s/30s/60s, không lặp, không tua, không chèn ảnh khác. Phân tích ảnh và lập mapping theo mốc câu bắt đầu/kết thúc, chương, tên file, timestamp đầu/cuối và duration đo từ audio thực tế SAU tăng tốc 1.25x; không bịa timestamp. Nếu ảnh không phù hợp, báo cụ thể thay vì giả vờ khớp. Không đổi tên hoặc sửa PNG nguồn.
+- Ảnh tĩnh tuyệt đối: cấm zoom/pan/tilt/Ken Burns/rung/giật/jitter/parallax/AI image-to-video, thay đổi độ sáng, xoay, lật, nhấp nháy, tóc/áo/mây chuyển động, keyframe. Resize/padding tĩnh, giữ tỷ lệ, không crop mặt/vũ khí. **Ưu tiên hard cut.** Lưu ý prompt Tập 4 do trợ lý giao có cho phép crossfade nhẹ 0.3–0.5s nếu cần, và nhạc nền có điều kiện; đây là khác biệt so với chuẩn Tập 3 (chỉ hard cut, không nhạc/SFX). User chưa xác nhận thay đổi lâu dài, vì vậy Tập 5 mặc định giữ chuẩn nghiêm ngặt Tập 3 trừ khi user yêu cầu khác. Không tự thêm intro/outro/CTA, chữ, logo, watermark hay phụ đề burn-in; phụ đề riêng SRT/VTT theo chuẩn cũ nếu cần, đồng bộ voice thật. Nhạc nền chỉ khi được giao, nguồn hợp lệ, không lấn voice.
+- Xuất 1920x1080, 16:9, 30fps, H.264, yuv420p, CRF18–20, tune stillimage, faststart, AAC >=192kbps 48kHz stereo. Video kết thúc cùng voice trong sai số làm tròn frame. Không ép thời lượng.
+- Tên file đã giao Tập 4: `TAP-04-TONG-MON-CUA-NHUNG-KE-BI-THIEN-HA-TRUY-SAT-FINAL.mp4`, `TAP-04-VOICE-FINAL.wav`, `TAP-04-IMAGE-TIMELINE.md`, `TAP-04-QA-REPORT.md`. Chưa xác nhận chúng tồn tại. Tập 5 có thể dùng mẫu TAP-05 tương ứng và thêm TTS-SCRIPT.txt, TIMELINE.csv, SRT/VTT nếu cần lưu evidence; giữ output trực tiếp cùng cấp ảnh trong Part5, không tự đặt OUTPUT. File trung gian có thể vào WORK. Không xóa/ghi đè ảnh gốc hay approved.
+- QA bắt buộc: kiểm đủ 7 chương, sạch ký hiệu, không thiếu/lặp, nghe phát âm/giọng/tốc độ; kiểm đủ ảnh, mỗi ảnh một lần, nội dung khớp voice, timeline không gap/overlap; so frame đầu/giữa/cuối từng đoạn để kiểm tĩnh; kiểm tất cả điểm chuyển, không khung đen/mất tiếng, audio-video cùng kết thúc, không cắt mất kết truyện. Dùng ffprobe kiểm thông số và phát thử. Sửa rồi render lại nếu lỗi. Báo đường dẫn tuyệt đối, duration thực tế, dung lượng, số ảnh/chương, số chuyển cảnh, QA và lỗi còn tồn tại. Không tuyên bố đã QA chỉ vì FFmpeg thành công.
+
+## 71. Quy trình session tiếp theo và mẫu lời giao việc
+
+Khi mở session mới chỉ gửi context: đọc mục 66–72, xác nhận nắm tiến độ, chờ yêu cầu. Khi user giao sáng tác, làm đúng Ch29–35. Khi chốt, bàn giao ZIP. Khi yêu cầu ảnh, tạo đúng số lượng riêng lẻ theo từng lượt, kiểm số lượng. Khi user gửi ảnh Explorer và đường dẫn, viết prompt production hoàn chỉnh dựa mục 70, thay đúng input/output và tên tập, không hỏi lại tốc độ/giọng hoặc quy tắc ảnh tĩnh. Sau đó thumbnail mới và SEO (title, mô tả, tags) khi user giao, không tự đăng. Cuối session cập nhật context, giữ nguyên văn FINAL và trạng thái xác nhận thực tế.
+
+Mẫu user có thể dán: “Đọc context này, nắm tiến độ rồi sáng tác tiếp Tập 5 từ chương 29 đến 35 để tôi review. Giữ đúng continuity cuối chương 28, không tự chốt FINAL. Khi tôi giao dựng, giữ voice nữ như Tập 3, tốc độ 1.25x, mỗi ảnh chỉ hiển thị một lần theo nội dung voice, ảnh tĩnh tuyệt đối.”
+
+## 72. BẢN NGUYÊN VĂN DỰ PHÒNG CHƯƠNG 22–28 FINAL
+
+Nguồn: trích trực tiếp từ ZIP TAP-04-CHUONG-22-28-FINAL.zip đã bàn giao, không viết lại hoặc chỉnh nội dung. Dùng làm nguồn chuẩn dự phòng nếu repo chưa có các chương này. Nếu repo khác, báo mâu thuẫn trước khi thay đổi canon. Các hàng rào code bên ngoài chỉ dùng để phân cách tài liệu context, không thuộc nội dung TTS.
+
+
+### CHUONG-0022-FINAL.md
+
+```text
+Chương 22: Người vợ bên bến sông
+
+Thiếu phụ đặt hai bàn tay lên đầu gối. Những ngón tay gầy guộc đan chặt vào nhau.
+
+Dân phụ tên là Từ Tú Lan. Phu quân của ta tên Lý Thành, trước kia làm việc tại một xưởng đóng thuyền ở phía đông Trường Phong Thành.
+
+A Thạch mang nước tới. Từ Tú Lan nhận lấy, uống một ngụm nhỏ rồi tiếp tục kể.
+
+Xưởng đóng thuyền ít việc, thu nhập không đủ nuôi gia đình. Lý Thành từng học qua một ít phương pháp thổ nạp, sức lực lớn hơn người bình thường, vì vậy thường nhận thêm những công việc vận chuyển hàng hóa nặng.
+
+Gần hai tháng trước, có người tới xưởng tìm nhân công.
+
+Mười ngày làm việc, tiền công bằng ba tháng đóng thuyền.
+
+Từ Tú Lan từng khuyên phu quân không nên đi. Nhưng nhà còn mẹ già đau bệnh, con gái nhỏ cũng cần tiền mua thuốc.
+
+Cuối cùng, Lý Thành vẫn nhận việc.
+
+Ngày chàng rời nhà, còn hứa khi trở về sẽ mua cho con gái một đôi giày mới.
+
+Nói tới đây, giọng Từ Tú Lan bắt đầu nghẹn lại.
+
+Vãn Ninh nhẹ nhàng đặt tay lên vai nàng.
+
+Tạ Hành Chu đợi nàng bình tĩnh hơn mới hỏi:
+
+Đại tẩu có biết những người cùng nhận việc với Lý đại ca không?
+
+Có hai người sống gần nhà ta. Một người tên Trần Phúc, người còn lại tên Mã Đại.
+
+Bọn họ đã trở về chưa?
+
+Từ Tú Lan lắc đầu.
+
+Gia đình Trần Phúc đã chuyển đi. Còn Mã Đại vốn sống một mình, căn nhà của hắn vẫn bỏ trống.
+
+Hành Chu nhìn tờ giấy nhận việc.
+
+Phía trên có ghi tên thương đội Vĩnh An.
+
+Chàng đưa tờ giấy cho Tam trưởng lão.
+
+Tiền bối từng nghe qua thương đội này chưa?
+
+Lão nhân quan sát một lúc.
+
+Chưa từng nghe. Nhưng thương đội nhỏ ở Trường Phong Thành nhiều vô số kể, không biết cũng chẳng có gì lạ.
+
+Kỷ Thanh La đặt tờ giấy dầu bên cạnh dấu chim trên giấy nhận việc.
+
+Hai hình vẽ có nhiều điểm tương đồng, nhưng không hoàn toàn giống nhau.
+
+Dấu chim trên giấy của Từ Tú Lan thiếu một nét chéo.
+
+Nàng nói:
+
+Có thể liên quan đến cùng một nhóm người. Cũng có thể có kẻ cố tình bắt chước.
+
+Tạ Hành Chu gật đầu.
+
+Chàng quay sang thiếu phụ.
+
+Người đưa mảnh giấy thứ hai cho đại tẩu có đặc điểm gì?
+
+Ta không nhìn thấy mặt. Khi mở cửa vào buổi sáng, mảnh giấy đã được đặt bên dưới một viên đá trước nhà.
+
+Vậy trước đó, đại tẩu từng tới quan phủ chưa?
+
+Từng tới hai lần. Lần đầu họ bảo phu quân ta có thể đã theo thương đội đi xa. Lần thứ hai, một người nói rằng nếu tiếp tục gây chuyện, ta sẽ bị bắt vì vu cáo thương nhân.
+
+Tạ Hành Chu nhíu mày.
+
+Có người không muốn nàng tiếp tục tìm kiếm.
+
+Nhưng chỉ dựa vào những lời này, vẫn chưa thể xác định quan phủ có liên quan hay chỉ đơn giản không muốn xử lý một vụ mất tích.
+
+Chàng hỏi thêm về những ngày trước khi Lý Thành rời nhà, người tới tuyển nhân công và địa điểm tập trung.
+
+Từ Tú Lan kiên nhẫn trả lời từng câu.
+
+Đến khi mọi chuyện đã rõ hơn, Kỷ Thanh La mới lên tiếng.
+
+Ngươi có thể ở lại đây một đêm. Sáng mai chúng ta sẽ sắp xếp người đưa ngươi về.
+
+Từ Tú Lan lập tức quỳ xuống.
+
+Xin các vị cứu phu quân của ta!
+
+Tạ Hành Chu vội vàng đỡ nàng dậy.
+
+Đại tẩu, đừng làm vậy. Đầu gối của ta còn chưa từng được người khác quỳ lạy, chịu không nổi đâu.
+
+Từ Tú Lan ngơ ngác nhìn chàng.
+
+Hành Chu cười nhẹ.
+
+Chúng ta sẽ tìm hiểu. Nhưng trước khi có tin tức chính xác, đại tẩu phải chăm sóc tốt bản thân. Con gái của đại tẩu vẫn đang chờ mẹ trở về.
+
+Thiếu phụ cúi đầu, nước mắt rơi xuống mu bàn tay.
+
+Vãn Ninh dẫn nàng tới căn phòng trống phía sau.
+
+Sau khi hai người rời đi, Tam trưởng lão đóng cửa chính điện.
+
+Kỷ Thanh La nhìn Hành Chu.
+
+Ngươi nghĩ thế nào?
+
+Chàng ngồi xuống, dùng ngón tay gõ nhẹ lên mặt bàn.
+
+Có hai khả năng. Người gửi giấy thật sự muốn chúng ta cứu người. Hoặc hắn muốn dùng những người mất tích để dụ chúng ta xuống núi.
+
+Tam trưởng lão hỏi:
+
+Nếu là khả năng thứ hai?
+
+Vậy người đó khá hiểu chúng ta.
+
+Hành Chu nhìn về phía căn phòng Từ Tú Lan vừa rời đi.
+
+Hắn biết chúng ta không thể giả vờ chưa từng nghe thấy chuyện này.
+
+Kỷ Thanh La trầm mặc.
+
+Một lúc sau, nàng lấy bản đồ khu vực Trường Phong Thành ra.
+
+Bến Bạch Lộ nằm bên ngoài thành, nơi nhiều thương thuyền dừng lại trước khi tiếp tục xuôi dòng. Nếu muốn bí mật đưa người đi, nơi đó quả thật rất thuận tiện.
+
+Tam trưởng lão chỉ vào một con đường trên bản đồ.
+
+Lục Văn Sơn hiện đang ở gần đó. Trước tiên phải gặp hắn.
+
+Tạ Hành Chu đồng ý.
+
+Chàng không có ý định xông thẳng vào nơi tập trung của thương đội Vĩnh An.
+
+Nếu ngay cả Lý Thành còn sống hay đã chết cũng chưa biết, việc đánh động đối phương chỉ khiến tình hình trở nên tồi tệ hơn.
+
+Ba người bàn bạc tới khi mặt trời xuống núi.
+
+Lúc Hành Chu trở về phòng, Vãn Ninh đang đứng trước cửa.
+
+Trên tay nàng là một túi vải nhỏ.
+
+Ngày mai ta đi cùng ngươi.
+
+Tạ Hành Chu nhìn cổ tay nàng.
+
+Thương thế của tỷ thì sao?
+
+Không ảnh hưởng tới việc đi đường.
+
+Nhưng lần trước ở Bạch Khê...
+
+Vãn Ninh ngắt lời.
+
+Ta biết giới hạn của mình. Hơn nữa, nếu những người mất tích bị thương hoặc bị dùng thuốc, ngươi có nhận ra được không?
+
+Hành Chu suy nghĩ.
+
+Có lẽ nhận ra được nếu họ ngã xuống đất.
+
+Vãn Ninh nhìn chàng.
+
+Vậy ngươi còn muốn đi một mình?
+
+Tạ Hành Chu thở dài.
+
+Nhị sư tỷ nói rất có lý. Vãn bối xin được mang theo vị đại phu đắt giá nhất Thanh Vân Tông.
+
+Nàng đưa túi vải cho chàng.
+
+Bên trong có thuốc cầm máu và thuốc hồi phục khí huyết. Không được uống tùy tiện. Cũng không được nghĩ rằng có thuốc rồi thì có thể liều mạng.
+
+Hành Chu cất túi thuốc.
+
+Ta nhớ rồi.
+
+Vãn Ninh vẫn đứng đó.
+
+Chàng hỏi:
+
+Còn chuyện gì nữa sao?
+
+Nàng đưa mắt nhìn thanh đao đặt cạnh giường.
+
+Ngày mai, nếu gặp nguy hiểm, chúng ta cùng tìm cách giải quyết.
+
+Tạ Hành Chu mỉm cười.
+
+Được. Lần này nếu phải chạy, ta nhất định chạy cùng tỷ.
+
+Vãn Ninh quay người rời đi.
+
+Đi được vài bước, nàng chợt dừng lại.
+
+Còn nữa, đừng mang hết tiền đi mua đồ ăn.
+
+Tạ Hành Chu nhìn bóng lưng nàng, vẻ mặt đầy bất mãn.
+
+Chẳng lẽ trong mắt nhị sư tỷ, ta là người không biết phân biệt chuyện lớn chuyện nhỏ sao?
+
+Từ cuối hành lang truyền tới giọng Vãn Ninh.
+
+Phải.
+
+Hành Chu đứng im hồi lâu.
+
+Cuối cùng, chàng cúi xuống nhìn túi tiền của mình.
+
+Sau một hồi đấu tranh nội tâm, chàng lấy một nửa số linh thạch cất lại dưới gối.
+
+Đêm ấy, Tạ Hành Chu không luyện đao quá lâu.
+
+Chàng kiểm tra hành lý, sửa lại dây buộc chuôi đao rồi lấy cuốn ghi chép luyện thể tìm được ở Bạch Khê ra nghiên cứu.
+
+Trong những trang giấy còn đọc được, có một hình vẽ mô tả cách đặt chân khi chịu lực từ phía trước.
+
+Chàng thử đứng theo tư thế ấy.
+
+Ban đầu không có gì đặc biệt.
+
+Nhưng khi thay đổi vị trí bàn chân và hạ thấp trọng tâm, Hành Chu nhận thấy phần lưng chịu lực tốt hơn.
+
+Chàng thử thêm vài lần rồi ghi lại cảm nhận.
+
+Không vận chuyển linh lực.
+
+Không thử những đoạn công pháp đã mất chữ.
+
+Chỉ nghiên cứu cách sử dụng thân thể.
+
+Đến gần nửa đêm, Hành Chu mới thổi tắt đèn.
+
+Ngoài sân, tiếng côn trùng vẫn vang lên đều đặn.
+
+Ngày mai, chàng sẽ tới một nơi chưa từng đặt chân đến.
+
+Và lần này, thứ cần tìm không phải linh dược hay cơ duyên.
+
+Mà là một người đang được gia đình chờ đợi.
+```
+
+
+### CHUONG-0023-FINAL.md
+
+```text
+Chương 23: Bến Bạch Lộ
+
+Khi mặt trời vừa nhô lên khỏi đường chân trời, Tạ Hành Chu đã cùng Vãn Ninh xuống núi.
+
+Tam trưởng lão không đi cùng.
+
+Sau khi cân nhắc, mọi người quyết định để ông ở lại bảo vệ tông môn. Kỷ Thanh La vẫn chưa hoàn toàn hồi phục, nếu tất cả đều rời đi, Thanh Vân Tông sẽ trở nên quá trống trải.
+
+Trước lúc chia tay, A Thạch chạy tới nhét vào tay Hành Chu một chiếc bánh.
+
+Tiểu sư huynh, cái này cho huynh ăn dọc đường.
+
+Tạ Hành Chu cảm động.
+
+Cuối cùng đệ cũng biết quan tâm tới ta rồi.
+
+A Thạch gật đầu.
+
+Nhị sư tỷ nói nếu huynh đói bụng sẽ tiêu hết tiền.
+
+Hành Chu nhìn sang Vãn Ninh.
+
+Nàng bình thản chỉnh lại tay nải, giả vờ không nghe thấy.
+
+Sau khi đưa Từ Tú Lan trở về khu dân cư phía đông Trường Phong Thành, hai người tiếp tục đi về phía bến sông.
+
+Bến Bạch Lộ lớn hơn Hành Chu tưởng tượng.
+
+Hàng chục chiếc thuyền lớn nhỏ neo dọc theo bờ. Những người khuân vác đi lại không ngừng, tiếng thương nhân mặc cả hòa cùng tiếng bánh xe nghiến trên nền đá.
+
+Mùi cá khô, gỗ ẩm, dầu đèn và thức ăn từ những quán nhỏ trộn lẫn trong không khí.
+
+Tạ Hành Chu đứng trước một quầy bánh hấp.
+
+Vãn Ninh lập tức hỏi:
+
+Ngươi làm gì vậy?
+
+Quan sát địa hình.
+
+Địa hình nằm trong xửng bánh sao?
+
+Hành Chu nghiêm túc đáp:
+
+Muốn tìm hiểu tình hình một nơi, trước hết phải hòa nhập với người dân địa phương.
+
+Chàng mua ba chiếc bánh.
+
+Một chiếc cho mình, một chiếc đưa Vãn Ninh, chiếc còn lại cất trong túi.
+
+Vãn Ninh nhận bánh.
+
+Lần này nàng không trách chàng.
+
+Hai người đi dọc theo bến sông, cuối cùng tìm được quán trà mà Lục Văn Sơn đã hẹn.
+
+Ông đang ngồi bên cửa sổ tầng dưới, gậy trúc đặt cạnh bàn.
+
+Vừa thấy hai người, Lục Văn Sơn liền ra hiệu ngồi xuống.
+
+Các ngươi tới nhanh hơn ta nghĩ.
+
+Tạ Hành Chu kéo ghế.
+
+Có tin tức về thương đội Vĩnh An chưa?
+
+Lục Văn Sơn rót trà.
+
+Thương đội đó quả thật từng thuê người ở bến Bạch Lộ. Nhưng từ hơn một tháng trước, không ai còn nhìn thấy thuyền của họ.
+
+Họ rời đi đâu?
+
+Không rõ. Người quản lý bến nói thương đội đã hoàn thành việc vận chuyển và chuyển sang tuyến đường khác.
+
+Vãn Ninh hỏi:
+
+Những nhân công được thuê thì sao?
+
+Lục Văn Sơn nhìn ra ngoài cửa sổ.
+
+Ta hỏi được bảy trường hợp mất tích. Trong đó có ba người từng tu luyện, những người còn lại đều khỏe mạnh hơn người bình thường.
+
+Tạ Hành Chu chậm rãi đặt bánh xuống.
+
+Bọn họ chỉ tuyển người có sức lực tốt?
+
+Phần lớn là vậy.
+
+Chàng nhớ tới những người bị thu gom mà bức thư dưới cầu đá nhắc đến.
+
+Có thể mục đích của đối phương không phải bắt giữ tu sĩ một cách đơn thuần.
+
+Những người chưa có tu vi nhưng thân thể khỏe mạnh cũng có giá trị đối với chúng.
+
+Giá trị gì thì vẫn chưa biết.
+
+Lục Văn Sơn lấy ra một tờ giấy, trên đó vẽ sơ lược khu vực nhà kho ven sông.
+
+Người giữ sổ mà các ngươi muốn tìm, ta đã tìm được một người có khả năng phù hợp.
+
+Tên hắn là gì?
+
+Phùng Kính. Một lão nhân làm công việc ghi chép hàng hóa cho nhiều thương đội. Hắn sống ở cuối con đường phía nam.
+
+Tạ Hành Chu hỏi:
+
+Tiền bối đã gặp ông ta chưa?
+
+Hai lần. Lần đầu hắn nói không biết thương đội Vĩnh An. Lần thứ hai, hắn đóng cửa ngay khi nhìn thấy ta.
+
+Vãn Ninh suy nghĩ.
+
+Có thể ông ta đang sợ.
+
+Cũng có thể hắn không phải người chúng ta cần tìm.
+
+Lục Văn Sơn gật đầu.
+
+Tạ Hành Chu uống hết chén trà rồi đứng dậy.
+
+Vậy để ta thử một lần.
+
+Lục Văn Sơn nhìn chàng.
+
+Ngươi định hỏi thẳng?
+
+Không. Người ta đã sợ đến mức đóng cửa, hỏi thêm chỉ khiến ông ấy muốn chuyển nhà.
+
+Hành Chu chỉ vào quán bánh đối diện.
+
+Trước hết phải biết ông ấy thích ăn gì.
+
+Nửa canh giờ sau, Tạ Hành Chu xuất hiện trước một căn nhà nhỏ cuối con đường phía nam.
+
+Trên tay chàng là một gói thức ăn nóng.
+
+Vãn Ninh đứng cách đó không xa.
+
+Hành Chu gõ cửa.
+
+Một giọng già nua vang lên bên trong.
+
+Ai?
+
+Giao thức ăn.
+
+Ta không mua.
+
+Chủ quán bảo có người trả tiền rồi.
+
+Bên trong im lặng.
+
+Một lúc sau, cửa hé mở.
+
+Lão nhân có mái tóc bạc lốm đốm nhìn chàng đầy cảnh giác.
+
+Tạ Hành Chu giơ gói thức ăn lên.
+
+Tiền bối, thức ăn nguội mất sẽ không ngon.
+
+Phùng Kính nhìn chàng, rồi nhìn gói giấy dầu.
+
+Ai bảo ngươi tới?
+
+Một người đang tìm việc.
+
+Hành Chu cười.
+
+Nghe nói tiền bối quen biết nhiều thương đội. Vãn bối muốn kiếm chút tiền, nên tới hỏi xem có nơi nào cần nhân công không.
+
+Phùng Kính lạnh nhạt đáp:
+
+Không biết.
+
+Ông định đóng cửa.
+
+Tạ Hành Chu không ngăn cản, chỉ nói thêm:
+
+Nghe nói có một thương đội tên Vĩnh An, mười ngày trả tiền công bằng ba tháng làm việc. Nếu tìm được công việc như vậy thì tốt quá.
+
+Cánh cửa dừng lại.
+
+Phùng Kính nhìn chàng.
+
+Ai nói với ngươi?
+
+Một người quen.
+
+Đừng nhận việc của họ.
+
+Nói xong, lão nhân lập tức đóng cửa.
+
+Tạ Hành Chu đứng ngoài hiên, khóe miệng khẽ nhếch lên.
+
+Chàng đặt gói thức ăn trước cửa rồi rời đi.
+
+Khi trở lại bên cạnh Vãn Ninh, nàng hỏi:
+
+Có kết quả không?
+
+Có.
+
+Ông ấy biết thương đội Vĩnh An?
+
+Không những biết, còn không muốn ta nhận việc.
+
+Vãn Ninh nhìn căn nhà.
+
+Vậy tại sao không tiếp tục hỏi?
+
+Bởi vì hiện tại ông ấy chưa tin chúng ta. Nếu ta lập tức hỏi về những người mất tích, ông ấy sẽ hiểu rằng ta tới đây vì chuyện đó.
+
+Hành Chu quay đầu quan sát con đường.
+
+Ngoài ra, có người đang nhìn chúng ta.
+
+Vãn Ninh không lập tức quay lại.
+
+Nàng giả vờ cúi xuống chỉnh tay áo.
+
+Ở đâu?
+
+Quán bán dây thừng phía sau. Người mặc áo nâu đã đứng đó từ lúc ta gõ cửa.
+
+Hai người tiếp tục đi như không có chuyện gì.
+
+Khi tới khu vực đông người, Hành Chu bất ngờ dừng trước một hàng bán đồ cũ.
+
+Chàng cầm một chiếc vòng đồng lên hỏi giá, mặc cả hồi lâu rồi lại đặt xuống.
+
+Qua mặt một chiếc gương nhỏ trên quầy, chàng nhìn thấy người mặc áo nâu xuất hiện phía sau.
+
+Quả nhiên không phải tình cờ.
+
+Tạ Hành Chu bỏ ra vài đồng mua chiếc gương.
+
+Vãn Ninh hỏi:
+
+Ngươi mua thứ này làm gì?
+
+Hành Chu đưa gương cho nàng.
+
+Tặng tỷ.
+
+Vãn Ninh hơi bất ngờ.
+
+Chàng nói tiếp:
+
+Sau này nếu có người theo dõi phía sau, chúng ta không cần quay đầu nữa.
+
+Nàng nhìn chiếc gương nhỏ trong tay.
+
+Một món quà rất có phong cách của ngươi.
+
+Hành Chu bật cười.
+
+Hai người đi qua một khu chợ đông đúc, vòng trở lại quán trà bằng con đường khác.
+
+Kẻ theo dõi không còn xuất hiện.
+
+Lục Văn Sơn nghe kể xong, sắc mặt trở nên nghiêm túc.
+
+Xem ra Phùng Kính thật sự đang bị giám sát.
+
+Tạ Hành Chu nhìn bến sông phía xa.
+
+Nếu bọn chúng chỉ muốn một lão nhân giữ kín miệng, chẳng cần phải bố trí người theo dõi tất cả khách tới nhà.
+
+Chàng khẽ nói:
+
+Có lẽ trong tay ông ấy vẫn còn thứ gì đó mà bọn chúng chưa lấy được.
+```
+
+
+### CHUONG-0024-FINAL.md
+
+```text
+Chương 24: Cuốn sổ không được ghi tên
+
+Chiều hôm đó, Tạ Hành Chu tới một bãi tập dành cho những người làm việc tại bến.
+
+Nơi này có vài khúc gỗ lớn, những bao cát cũ và một khoảng đất trống để nhân công rèn luyện sức lực.
+
+Chàng bỏ ra vài đồng để được sử dụng bãi tập.
+
+Vãn Ninh ngồi dưới mái che, nhìn Hành Chu vác một khúc gỗ lên vai.
+
+Chàng bước đi chậm rãi.
+
+Mỗi lần đặt chân xuống đất đều cố gắng giữ thân thể ổn định.
+
+Những điều Tam trưởng lão dạy trong mấy ngày qua dần trở thành thói quen.
+
+Trước kia, khi mang vật nặng, Hành Chu thường sử dụng sức mạnh của hai tay và vai.
+
+Hiện tại, chàng biết cách phối hợp chân, hông và lưng tốt hơn.
+
+Sau ba lượt đi, Hành Chu đặt khúc gỗ xuống.
+
+Chàng cảm thấy mỏi, nhưng chưa tới mức kiệt sức.
+
+Một người đàn ông cao lớn đứng gần đó nhìn chàng.
+
+Tiểu huynh đệ, lần đầu tới đây?
+
+Tạ Hành Chu gật đầu.
+
+Muốn tìm công việc khuân vác?
+
+Đúng vậy. Nhưng tốt nhất là có công việc nhẹ nhàng, tiền công cao, lại được ăn miễn phí.
+
+Người đàn ông cười lớn.
+
+Nếu có việc như vậy, nhớ gọi cả ta.
+
+Ông ta tên Ngô Đại Hải, đã làm việc tại bến hơn mười năm.
+
+Tạ Hành Chu nhanh chóng bắt chuyện.
+
+Từ chuyện giá gạo tới tiền công, từ những thương nhân keo kiệt tới các loại hàng hóa thường được vận chuyển.
+
+Khi nhắc tới thương đội Vĩnh An, Ngô Đại Hải lập tức hạ giọng.
+
+Tiểu huynh đệ, nghe ta một lời. Đừng tìm bọn họ.
+
+Hành Chu giả vờ ngạc nhiên.
+
+Tiền công không phải rất cao sao?
+
+Cao thì cao. Nhưng có tiền cũng phải còn mạng để tiêu.
+
+Ngô Đại Hải nhìn quanh.
+
+Ta từng thấy một nhóm nhân công được đưa lên thuyền vào ban đêm. Có người là bằng hữu của ta. Sau đó không thấy hắn trở về nữa.
+
+Chiếc thuyền có đặc điểm gì?
+
+Thân thuyền sơn màu đen. Phía trước treo hai chiếc đèn trắng.
+
+Tạ Hành Chu ghi nhớ.
+
+Đúng lúc ấy, có người gọi Ngô Đại Hải đi làm việc.
+
+Ông ta vỗ vai Hành Chu.
+
+Nếu muốn tìm việc bình thường, ngày mai tới kho phía tây. Ta giới thiệu cho ngươi.
+
+Hành Chu chắp tay cảm tạ.
+
+Khi Ngô Đại Hải rời đi, Vãn Ninh bước tới.
+
+Ngươi định nhận việc thật sao?
+
+Chàng gật đầu.
+
+Đã tới bến hàng, không tìm hiểu từ bên trong thì hơi đáng tiếc.
+
+Vãn Ninh nhìn hai bàn tay chàng.
+
+Vậy hôm nay đừng luyện quá sức.
+
+Hành Chu thu dọn đồ đạc.
+
+Hai người trở về quán trọ khi trời bắt đầu tối.
+
+Lục Văn Sơn đã đợi sẵn.
+
+Ông mang tới một tin tức mới.
+
+Phùng Kính thường rời nhà vào sáng sớm để mua cháo tại một quán gần bờ sông. Người theo dõi ông ta cũng xuất hiện ở đó.
+
+Tạ Hành Chu suy nghĩ hồi lâu.
+
+Sáng hôm sau, chàng tới quán cháo trước khi trời sáng hẳn.
+
+Vãn Ninh ngồi ở bàn bên cạnh.
+
+Lục Văn Sơn ở một nơi khác, quan sát khu vực xung quanh.
+
+Phùng Kính xuất hiện đúng như dự đoán.
+
+Lão nhân chống gậy, chậm rãi đi tới.
+
+Tạ Hành Chu đang ngồi ăn cháo, vừa nhìn thấy ông liền vẫy tay.
+
+Tiền bối, thật trùng hợp.
+
+Phùng Kính nhìn chàng với vẻ khó chịu.
+
+Lại là ngươi?
+
+Hành Chu kéo chiếc ghế bên cạnh.
+
+Vãn bối đã nghe lời tiền bối, không tìm thương đội Vĩnh An nữa.
+
+Phùng Kính không đáp.
+
+Ông gọi một bát cháo rồi ngồi xuống bàn khác.
+
+Tạ Hành Chu cũng không làm phiền.
+
+Khi ăn xong, chàng đứng dậy trả tiền cho cả hai bát.
+
+Phùng Kính lập tức cau mày.
+
+Ta không cần ngươi trả.
+
+Hành Chu cười.
+
+Coi như cảm tạ lời khuyên hôm qua.
+
+Chàng cúi người, đặt một đồng tiền lên bàn lão nhân.
+
+Bên dưới đồng tiền có một mảnh giấy nhỏ.
+
+Sau đó Hành Chu rời khỏi quán.
+
+Phùng Kính đợi một lúc mới nhấc đồng tiền lên.
+
+Trên mảnh giấy chỉ có một cái tên.
+
+Lý Thành.
+
+Bàn tay lão nhân lập tức cứng lại.
+
+Ông ngẩng đầu.
+
+Tạ Hành Chu đã hòa vào dòng người ngoài bến.
+
+Đến giữa trưa, khi Hành Chu đang giúp Ngô Đại Hải chuyển hàng tại kho phía tây, một đứa trẻ bán kẹo chạy tới.
+
+Nó hỏi:
+
+Có phải huynh họ Tạ không?
+
+Hành Chu gật đầu.
+
+Đứa trẻ đưa cho chàng một mảnh giấy rồi chạy đi.
+
+Trên giấy ghi địa điểm gặp mặt tại một miếu nhỏ bỏ hoang cách bến sông không xa.
+
+Thời gian là lúc chạng vạng.
+
+Hành Chu không vội vui mừng.
+
+Chàng tìm Vãn Ninh và Lục Văn Sơn, kể lại mọi chuyện.
+
+Ba người tới khu vực ngôi miếu trước giờ hẹn.
+
+Lục Văn Sơn quan sát bên ngoài.
+
+Vãn Ninh cùng Hành Chu vào trong.
+
+Ngôi miếu đã xuống cấp, tượng đá mất một cánh tay, bàn thờ phủ đầy bụi.
+
+Khi trời tối dần, Phùng Kính xuất hiện.
+
+Lão nhân không bước vào ngay.
+
+Ông nhìn Hành Chu.
+
+Ngươi là ai?
+
+Tạ Hành Chu không tiếp tục giả vờ.
+
+Chàng lấy thẻ gỗ đệ tử Thanh Vân Tông ra.
+
+Vãn bối tới vì một người vợ đang chờ phu quân trở về.
+
+Sắc mặt Phùng Kính thay đổi rõ rệt.
+
+Ông lùi lại một bước.
+
+Thanh Vân Tông?
+
+Hành Chu gật đầu.
+
+Tiền bối từng gặp người của tông môn chúng ta?
+
+Phùng Kính không trả lời ngay.
+
+Lão nhân nhìn thẻ gỗ hồi lâu rồi nói:
+
+Ta từng nhìn thấy tên Thanh Vân Tông trên một số giấy tờ vận chuyển.
+
+Tạ Hành Chu hỏi:
+
+Ai đưa giấy tờ đó cho ông?
+
+Người quản lý thương đội Vĩnh An.
+
+Phùng Kính lấy từ trong áo ra một cuốn sổ mỏng.
+
+Bìa sổ đã cũ, nhiều trang bị xé mất.
+
+Đây không phải sổ chính thức của thương đội. Ta tự ghi lại một số chuyến hàng vì phát hiện số liệu không đúng.
+
+Ông mở một trang.
+
+Trên đó có những dòng ghi ngày tháng, số thùng hàng và số lượng người.
+
+Tạ Hành Chu nhìn thấy tên Lý Thành.
+
+Ngay bên cạnh là một ký hiệu nhỏ.
+
+Một nét ngang.
+
+Phùng Kính giải thích:
+
+Những người có dấu này được chuyển sang một danh sách khác. Sau đó tên của họ biến mất khỏi sổ thuê nhân công.
+
+Vãn Ninh hỏi:
+
+Họ được đưa đi đâu?
+
+Ta không biết.
+
+Lão nhân lật thêm vài trang.
+
+Nhưng ba ngày trước, ta nhìn thấy tên Lý Thành xuất hiện lần nữa.
+
+Tạ Hành Chu lập tức nhìn xuống.
+
+Ở cuối trang giấy có ghi một dòng.
+
+Lý Thành. Chuyển về kho số mười bảy.
+
+Ngày tháng bên cạnh rất mới.
+
+Vãn Ninh hỏi:
+
+Kho số mười bảy ở đâu?
+
+Phùng Kính vừa định trả lời thì ngoài miếu truyền tới tiếng gõ nhẹ của gậy trúc.
+
+Đó là tín hiệu đã thống nhất trước với Lục Văn Sơn.
+
+Có người đang tới.
+
+Tạ Hành Chu lập tức khép cuốn sổ.
+
+Phùng Kính tái mặt.
+
+Bọn chúng tìm được ta rồi.
+
+Hành Chu rút thanh đao khỏi vỏ.
+
+Chàng nhìn lối ra phía sau ngôi miếu.
+
+Tiền bối, xem ra hôm nay chúng ta phải đổi nơi uống trà.
+```
+
+
+### CHUONG-0025-FINAL.md
+
+```text
+Chương 25: Đao dưới ánh đèn
+
+Lục Văn Sơn bước vào ngôi miếu.
+
+Phía trước có bốn người. Chưa rõ phía sau có ai không.
+
+Tạ Hành Chu đưa cuốn sổ cho Vãn Ninh.
+
+Nàng cất vào tay nải, đồng thời lấy ra một ít bột thuốc.
+
+Phùng Kính đứng bên cạnh, hai chân run lên.
+
+Ta đã rất cẩn thận rồi. Tại sao bọn chúng vẫn tìm được?
+
+Không ai trả lời.
+
+Từ ngoài sân vang lên một giọng nam nhân.
+
+Phùng lão, chủ nhân của chúng ta muốn gặp ông.
+
+Lão nhân nắm chặt cây gậy.
+
+Tạ Hành Chu bước tới cửa miếu.
+
+Bốn người mặc trang phục bình thường đứng dưới những ngọn đèn dầu.
+
+Một người cầm trường kiếm, hai người mang đoản đao, người còn lại không để lộ binh khí.
+
+Nam nhân cầm kiếm nhìn Hành Chu.
+
+Chuyện này không liên quan đến ngươi. Tránh ra.
+
+Tạ Hành Chu thở dài.
+
+Ta cũng hy vọng không liên quan tới mình. Nhưng các vị tới đông như vậy để mời một lão nhân uống trà, quả thật khiến người khác không yên tâm.
+
+Nam nhân lạnh lùng nói:
+
+Ta chỉ nói một lần.
+
+Hành Chu nghiêng đầu.
+
+Thật trùng hợp. Ta nghe một lần cũng đủ rồi.
+
+Đối phương lập tức bước tới.
+
+Trường kiếm rời vỏ.
+
+Lục Văn Sơn dùng gậy trúc gạt mũi kiếm sang một bên.
+
+Hai người mang đoản đao đồng thời tiến lên.
+
+Tạ Hành Chu chặn một người trước cửa.
+
+Tiếng kim loại va chạm vang lên trong đêm.
+
+Đao của đối phương ngắn hơn, động tác nhanh, liên tục nhắm vào khoảng trống bên sườn chàng.
+
+Hành Chu lùi nửa bước.
+
+Thay vì cố dùng sức đẩy đối phương ra xa, chàng xoay hông, đổi góc đao, khiến nhát chém trượt xuống.
+
+Đối phương lập tức đổi tay.
+
+Tạ Hành Chu suýt bị lưỡi đao quét trúng bụng.
+
+Chàng không dám khinh thường.
+
+Những ngày rèn luyện vừa qua giúp thân thể ổn định hơn, nhưng kinh nghiệm giao chiến vẫn không thể tăng lên chỉ trong vài buổi tập.
+
+Hai người trao đổi thêm vài đòn.
+
+Hành Chu dần nhận ra đối phương có thói quen bước chân trái lên trước mỗi khi chuyển hướng tấn công.
+
+Chàng giả vờ để lộ khoảng trống bên phải.
+
+Quả nhiên, đoản đao lập tức lao tới.
+
+Tạ Hành Chu đón đòn bằng phần gần chuôi đao, dùng lực từ chân và hông đẩy đường chém lệch sang bên.
+
+Nhát thứ hai ép đối phương phải lùi.
+
+Chàng không lập tức thi triển nhát thứ ba.
+
+Bởi vì người còn lại đã xuất hiện bên cạnh.
+
+Hành Chu thu đao về, tránh một đòn từ phía sườn.
+
+Trong ngực dần xuất hiện cảm giác nóng quen thuộc.
+
+Khí huyết bắt đầu lưu chuyển nhanh hơn.
+
+Chàng cảm thấy thanh đao trong tay thuận hơn lúc mới giao chiến.
+
+Nhưng Hành Chu không để sự hưng phấn ấy cuốn mình vào trận đấu.
+
+Mục đích của chàng là đưa Phùng Kính rời khỏi đây.
+
+Không phải đánh bại tất cả đối thủ.
+
+Phía sau, Vãn Ninh mở cánh cửa gỗ đã mục.
+
+Nàng nhìn ra ngoài rồi lên tiếng.
+
+Hành Chu, bên này có đường!
+
+Tạ Hành Chu lập tức lùi về phía nàng.
+
+Một tên cầm đoản đao đuổi theo.
+
+Lục Văn Sơn dùng gậy trúc chặn nam nhân cầm kiếm, sau đó cũng lùi vào trong.
+
+Người thứ tư cuối cùng xuất thủ.
+
+Một luồng linh lực mạnh hơn hẳn những người còn lại đánh trúng cánh cửa miếu.
+
+Gỗ vỡ tung.
+
+Tạ Hành Chu bị dư lực đẩy lùi, bàn chân trượt trên nền đất.
+
+Chàng lập tức hiểu rằng nếu tiếp tục chính diện đối đầu, bản thân khó có thể chống đỡ lâu.
+
+Vãn Ninh ném bột thuốc xuống đất.
+
+Một đám bụi cay bốc lên.
+
+Hai tên đứng gần cửa lập tức ho sặc sụa.
+
+Lục Văn Sơn nhân cơ hội dẫn Phùng Kính ra phía sau.
+
+Tạ Hành Chu chạy cùng Vãn Ninh.
+
+Bọn họ xuyên qua khoảng đất hoang sau ngôi miếu, hướng về khu vực nhà dân.
+
+Tiếng bước chân truy đuổi nhanh chóng vang lên.
+
+Phùng Kính tuổi đã cao, không thể chạy nhanh.
+
+Hành Chu nhìn lão nhân thở dốc.
+
+Chàng cúi người.
+
+Tiền bối, lên lưng ta.
+
+Phùng Kính sững sờ.
+
+Nhanh lên. Vãn bối chưa thu tiền khuân vác đâu!
+
+Lão nhân miễn cưỡng leo lên.
+
+Tạ Hành Chu cõng ông, tiếp tục chạy.
+
+Sức nặng trên lưng khiến bước chân trở nên khó khăn.
+
+Chàng nhớ lại cách giữ trọng tâm khi vác gỗ tại bãi tập, điều chỉnh tư thế để giảm áp lực lên vai.
+
+Lục Văn Sơn đi phía sau.
+
+Vãn Ninh dẫn đường.
+
+Khi tới một con phố có nhiều người qua lại, nhóm truy đuổi giảm tốc độ.
+
+Bọn chúng dường như không muốn gây ra náo động quá lớn.
+
+Bốn người nhân cơ hội tiến vào một quán ăn còn mở cửa, sau đó rời đi bằng cửa sau.
+
+Đến khi tới nơi an toàn hơn, Tạ Hành Chu mới đặt Phùng Kính xuống.
+
+Mồ hôi chảy dọc theo thái dương.
+
+Chàng cảm thấy hai chân nặng trĩu.
+
+Luồng nóng trong ngực vẫn chưa hoàn toàn biến mất.
+
+Hành Chu ngồi xuống, cố gắng điều hòa hơi thở.
+
+Vãn Ninh bước tới kiểm tra.
+
+Có đau ở đâu không?
+
+Hai chân.
+
+Còn ngực?
+
+Chỉ hơi nóng. Không đau như lần trước.
+
+Nàng bắt mạch cho chàng.
+
+Một lúc sau, Vãn Ninh mới buông tay.
+
+Khí huyết tiêu hao không ít. Nhưng lần này ngươi biết dừng đúng lúc.
+
+Tạ Hành Chu cười.
+
+Ta đã hứa với tỷ rồi mà.
+
+Vãn Ninh nhìn chàng, vẻ mặt dịu đi.
+
+Phùng Kính ngồi bên cạnh, vẫn chưa hết kinh hãi.
+
+Lục Văn Sơn quan sát bên ngoài rồi nói:
+
+Nơi này tạm thời an toàn. Nhưng không nên ở lại quá lâu.
+
+Tạ Hành Chu lấy nước uống một ngụm.
+
+Sau đó chàng nhìn Phùng Kính.
+
+Tiền bối, lúc nãy chúng ta còn chưa nói xong chuyện kho số mười bảy.
+
+Lão nhân hít sâu.
+
+Kho đó nằm ở cuối khu nhà hàng phía bắc. Bên ngoài ghi tên một hiệu buôn gỗ, nhưng không thường xuyên có gỗ được chuyển vào.
+
+Hành Chu hỏi:
+
+Người của thương đội Vĩnh An vẫn sử dụng nơi đó?
+
+Ta không dám chắc. Nhưng những chuyến hàng có ghi ký hiệu đặc biệt thường được chuyển qua đó.
+
+Vãn Ninh lấy cuốn sổ ra.
+
+Nàng lật tới trang có tên Lý Thành.
+
+Nếu thông tin này chính xác, ít nhất ba ngày trước vẫn có người ghi nhận việc di chuyển của hắn.
+
+Tạ Hành Chu gật đầu.
+
+Đó chưa phải bằng chứng Lý Thành còn sống.
+
+Nhưng là hy vọng tốt nhất mà họ tìm được cho tới lúc này.
+
+Phùng Kính nhìn ba người.
+
+Ta có thể hỏi một chuyện không?
+
+Hành Chu đáp:
+
+Tiền bối cứ nói.
+
+Thanh Vân Tông thật sự không liên quan đến việc bắt những người đó sao?
+
+Căn phòng trở nên yên tĩnh.
+
+Tạ Hành Chu đặt thẻ gỗ đệ tử lên bàn.
+
+Ta không biết trước đây tông môn từng xảy ra chuyện gì. Nhưng những người hiện tại ở Thanh Vân Tông, ta tin họ không làm chuyện ấy.
+
+Phùng Kính nhìn chàng hồi lâu.
+
+Cuối cùng, lão nhân gật đầu.
+
+Vậy ta còn một thứ muốn cho các ngươi xem.
+
+Ông lật tới trang cuối cuốn sổ.
+
+Giữa những hàng chữ nhỏ có một ký hiệu được vẽ bằng mực đen.
+
+Ba nét móc nối với nhau.
+
+Tạ Hành Chu lập tức ngồi thẳng dậy.
+
+Hình vẽ ấy, chàng từng nhìn thấy.
+
+Trên tấm thẻ sắt rỉ vẫn đang được cất trong tay nải của mình.
+```
+
+
+### CHUONG-0026-FINAL.md
+
+```text
+Chương 26: Ba nét móc
+
+Tạ Hành Chu lấy tấm thẻ sắt ra.
+
+Chàng đặt nó bên cạnh cuốn sổ.
+
+Lục Văn Sơn cúi xuống quan sát.
+
+Vãn Ninh nhìn Hành Chu.
+
+Là vật ngươi nhặt được trước đây?
+
+Chàng gật đầu.
+
+Phùng Kính nhìn tấm thẻ, sắc mặt thay đổi.
+
+Ngươi lấy thứ này ở đâu?
+
+Hành Chu kể ngắn gọn nguồn gốc của nó.
+
+Lão nhân cầm tấm thẻ lên, dùng ngón tay lau lớp bụi bám trên bề mặt.
+
+Ta từng thấy những người vận chuyển hàng đặc biệt mang vật tương tự.
+
+Nó dùng để làm gì?
+
+Có lẽ là tín vật nhận dạng. Nhưng ta chỉ nhìn thấy từ xa, chưa từng được phép chạm vào.
+
+Tạ Hành Chu không vội kết luận.
+
+Một tín vật nhận dạng có thể mở ra cơ hội tiếp cận kho hàng.
+
+Cũng có thể khiến người mang nó bị bắt ngay lập tức.
+
+Chàng nhận lại tấm thẻ.
+
+Vậy trước mắt không nên sử dụng.
+
+Lục Văn Sơn đồng ý.
+
+Sáng hôm sau, ông đưa Phùng Kính rời khỏi khu vực bến sông, tìm một nơi tạm trú kín đáo hơn.
+
+Hành Chu và Vãn Ninh ở lại.
+
+Hai người thuê một căn phòng nhỏ gần khu hàng hóa phía bắc.
+
+Từ cửa sổ tầng trên có thể nhìn thấy một phần con đường dẫn tới kho số mười bảy.
+
+Trong nửa ngày đầu tiên, Tạ Hành Chu gần như không rời khỏi cửa sổ.
+
+Chàng ghi nhận những người ra vào, những chuyến xe và thời điểm cửa kho được mở.
+
+Không có điều gì quá bất thường.
+
+Vài người khuân vác chuyển những kiện hàng nhỏ vào trong. Một người quản lý mặc áo xanh thỉnh thoảng xuất hiện trước cửa.
+
+Nhưng Hành Chu phát hiện một chuyện.
+
+Những nhân công bình thường chỉ được đưa hàng tới sân ngoài.
+
+Chỉ có một nhóm ít người được phép đi sâu vào trong.
+
+Vãn Ninh mang cơm tới.
+
+Ngươi nhìn lâu như vậy không mỏi mắt sao?
+
+Hành Chu nhận bát.
+
+Có. Nếu nhị sư tỷ chịu ngồi bên cạnh, ta có thể đổi sang nhìn thứ khác một lúc.
+
+Vãn Ninh đặt đũa xuống bàn.
+
+Ngươi có muốn ăn cơm không?
+
+Muốn.
+
+Vậy ăn đi.
+
+Hành Chu lập tức cúi đầu.
+
+Sau bữa cơm, Vãn Ninh thay chàng quan sát.
+
+Tạ Hành Chu ngồi dưới đất, bắt đầu điều hòa hơi thở.
+
+Trận chiến tối qua khiến chàng hiểu thêm một chuyện.
+
+Khi khí huyết bắt đầu biến đổi, cảm giác hưng phấn rất dễ khiến bản thân muốn tiếp tục giao chiến.
+
+Nhưng nếu quá chú ý đến sức mạnh đang tăng lên, chàng sẽ bỏ qua mức tiêu hao thật sự của thân thể.
+
+Hành Chu thử nhớ lại từng thời điểm trong trận đánh.
+
+Khi nào luồng nóng xuất hiện.
+
+Khi nào thanh đao trở nên thuận tay.
+
+Khi nào chân bắt đầu nặng.
+
+Chàng ghi chép cẩn thận.
+
+Lần này, dù đã giao chiến và cõng thêm một người chạy khá xa, mức suy kiệt vẫn nhẹ hơn những trận trước.
+
+Có lẽ việc luyện thể đã mang lại hiệu quả.
+
+Cũng có thể chàng đã giảm được những động tác thừa và không để trận đánh kéo dài quá mức.
+
+Tạ Hành Chu chưa thể phân biệt rõ.
+
+Nhưng đó là một tiến bộ đáng ghi nhận.
+
+Chàng đứng dậy, thử vài động tác đao cơ bản mà không rút đao khỏi vỏ.
+
+Sau khi hoàn thành, Hành Chu cảm thấy cổ tay ổn định hơn.
+
+Chàng khẽ mỉm cười.
+
+Sức mạnh thật sự không nhất thiết phải đến từ một lần đột phá kinh thiên động địa.
+
+Đôi khi, chỉ cần hôm nay làm tốt hơn hôm qua một chút, tích lũy đủ lâu cũng sẽ tạo ra khác biệt.
+
+Đến chiều, Vãn Ninh bất ngờ gọi chàng.
+
+Hành Chu, nhìn bên kia.
+
+Một chiếc xe chở những giỏ dược liệu dừng trước kho số mười bảy.
+
+Vãn Ninh quan sát kỹ.
+
+Nàng nhận ra vài loại cây thuốc lộ ra dưới lớp vải phủ.
+
+Có thuốc giảm đau, thuốc ổn định khí huyết và một số dược liệu thường dùng khi người bệnh suy nhược.
+
+Tạ Hành Chu hỏi:
+
+Có gì đặc biệt?
+
+Nếu chỉ là kho buôn gỗ, số thuốc đó hơi kỳ lạ.
+
+Nàng nhìn chiếc xe được đưa vào sân.
+
+Nhưng chỉ nhìn qua như vậy, ta chưa thể xác định chúng dùng để cứu người hay làm chuyện khác.
+
+Hai người tiếp tục theo dõi.
+
+Không lâu sau, một nhân công trẻ tuổi bước ra khỏi cổng kho.
+
+Hắn ôm bụng, vẻ mặt đau đớn.
+
+Người quản lý áo xanh quát vài câu rồi đuổi hắn đi.
+
+Vãn Ninh lập tức đứng dậy.
+
+Ta muốn gặp người đó.
+
+Tạ Hành Chu đi cùng nàng.
+
+Hai người tìm thấy nhân công trẻ ở một góc đường.
+
+Hắn đang ngồi xổm, mồ hôi lạnh chảy đầy trán.
+
+Vãn Ninh bước tới.
+
+Ngươi bị đau ở đâu?
+
+Thanh niên cảnh giác nhìn nàng.
+
+Ta không có tiền mua thuốc.
+
+Nàng ngồi xuống.
+
+Ta chưa hỏi tiền.
+
+Sau khi kiểm tra, Vãn Ninh phát hiện hắn bị đau bụng do ăn phải thức ăn không sạch.
+
+Không phải trúng độc nghiêm trọng.
+
+Nàng đưa một ít thuốc và dặn hắn nghỉ ngơi.
+
+Thanh niên liên tục cảm tạ.
+
+Tạ Hành Chu mua cho hắn một bát cháo nóng.
+
+Trong lúc hắn ăn, chàng tự nhiên bắt chuyện.
+
+Ngươi làm việc trong kho kia sao?
+
+Thanh niên gật đầu.
+
+Ta mới tới được năm ngày.
+
+Công việc thế nào?
+
+Chuyển hàng, quét sân, đôi khi mang cơm cho những người bên trong.
+
+Tạ Hành Chu hỏi:
+
+Bên trong có nhiều người làm việc lắm sao?
+
+Thanh niên lắc đầu.
+
+Ta không biết. Chúng ta không được vào những căn phòng phía sau.
+
+Hành Chu không hỏi thêm quá nhiều.
+
+Nhưng trước khi rời đi, thanh niên chợt nói:
+
+Nếu hai vị muốn tìm việc, hiện tại kho đang thiếu người. Sáng mai có thể tới thử.
+
+Tạ Hành Chu nhìn Vãn Ninh.
+
+Nàng lập tức hiểu ý chàng.
+
+Sau khi trở về phòng, Vãn Ninh hỏi:
+
+Ngươi muốn vào đó?
+
+Hành Chu gật đầu.
+
+Chỉ quan sát từ bên ngoài, không biết phải mất bao lâu mới có kết quả.
+
+Nàng im lặng một lúc.
+
+Sau đó lấy ra một mảnh giấy nhỏ.
+
+Nếu phát hiện người bị giam, đừng vội hành động. Tìm cách báo cho ta trước.
+
+Tạ Hành Chu nhận giấy.
+
+Lần này ta sẽ không quên.
+
+Vãn Ninh nhìn chàng.
+
+Ngươi đã nói câu đó nhiều lần rồi.
+
+Hành Chu nghiêm túc đáp:
+
+Vậy lần này phải dùng hành động chứng minh.
+```
+
+
+### CHUONG-0027-FINAL.md
+
+```text
+Chương 27: Kho hàng số mười bảy
+
+Sáng hôm sau, Tạ Hành Chu thay một bộ quần áo vải cũ, tới trước cổng kho số mười bảy.
+
+Thanh đao được để lại chỗ Vãn Ninh.
+
+Đây là lần hiếm hoi chàng bước vào một nơi nguy hiểm mà không mang theo binh khí quen thuộc.
+
+Hành Chu không thích cảm giác ấy.
+
+Nhưng một người tới xin việc khuân vác, nếu mang theo thanh đao lớn, rất dễ khiến người khác chú ý.
+
+Người quản lý áo xanh nhìn chàng từ đầu tới chân.
+
+Tên gì?
+
+Tạ Chu.
+
+Từng làm việc ở bến chưa?
+
+Mới làm ở kho phía tây vài ngày.
+
+Người quản lý chỉ vào hai bao hàng lớn.
+
+Mang chúng tới góc sân.
+
+Hành Chu lập tức làm theo.
+
+Chàng không cố thể hiện sức mạnh.
+
+Chỉ vận dụng kỹ thuật đã học, nâng hàng hóa bằng tư thế ổn định rồi di chuyển.
+
+Người quản lý quan sát một lúc, cuối cùng gật đầu.
+
+Tiền công tính theo ngày. Không được tự tiện đi vào phòng phía sau. Không được hỏi về hàng hóa.
+
+Tạ Hành Chu cười.
+
+Chỉ cần có cơm ăn và được trả đủ tiền, tiểu nhân tuyệt đối không hỏi gì.
+
+Người quản lý tỏ vẻ hài lòng.
+
+Chàng được giao chuyển hàng cùng ba nhân công khác.
+
+Suốt buổi sáng, Hành Chu làm việc như một người bình thường.
+
+Chàng không cố tìm cách lẻn vào những nơi bị cấm.
+
+Thỉnh thoảng, khi đi ngang dãy phòng phía sau, chàng chú ý tới những âm thanh bên trong.
+
+Có tiếng người ho.
+
+Có tiếng bước chân.
+
+Một lần, chàng nghe thấy tiếng xích kim loại va xuống mặt đất.
+
+Nhưng cửa phòng luôn đóng kín.
+
+Đến giờ ăn trưa, Hành Chu ngồi cùng những nhân công khác.
+
+Chàng nhanh chóng phát hiện một quy tắc.
+
+Thức ăn dành cho những căn phòng phía sau được chuẩn bị riêng.
+
+Số lượng nhiều hơn số người thường xuyên xuất hiện trong sân.
+
+Điều đó chứng tỏ bên trong có khá nhiều người.
+
+Buổi chiều, một nhân công bị gọi đi chuyển nước.
+
+Hắn than đau lưng.
+
+Tạ Hành Chu chủ động đề nghị làm thay.
+
+Người quản lý không phản đối.
+
+Chàng mang hai thùng nước tới một căn phòng nằm cuối hành lang.
+
+Một nam nhân đứng canh trước cửa.
+
+Hắn chỉ vào khoảng đất bên cạnh.
+
+Đặt xuống.
+
+Hành Chu ngoan ngoãn làm theo.
+
+Khi cánh cửa mở ra, chàng nhìn thấy một phần bên trong.
+
+Có vài người ngồi dựa vào tường.
+
+Quần áo bẩn, sắc mặt nhợt nhạt.
+
+Một người có vết băng trên cánh tay.
+
+Hành Chu chưa kịp nhìn kỹ thì cửa đã đóng lại.
+
+Nam nhân canh gác trừng mắt.
+
+Còn đứng đó làm gì?
+
+Chàng lập tức cúi đầu.
+
+Tiểu nhân đang nghĩ có cần mang thêm nước không.
+
+Cút đi.
+
+Hành Chu cười gượng rồi quay người.
+
+Trong lòng chàng đã trở nên nặng nề.
+
+Những người bên trong không giống nhân công bình thường.
+
+Ít nhất, họ không được tự do ra ngoài.
+
+Chàng tiếp tục làm việc tới gần cuối buổi.
+
+Khi có cơ hội, Hành Chu tới nơi nhân công để đồ cá nhân, lấy một mảnh giấy nhỏ ghi lại những điều đã thấy.
+
+Đến giờ nghỉ, chàng được phép ra ngoài mua thức ăn.
+
+Vãn Ninh đang đợi ở một quầy bán trà gần đó.
+
+Hành Chu ngồi xuống bên cạnh nàng.
+
+Chàng dùng bát trà che mảnh giấy, đẩy tới trước mặt Vãn Ninh.
+
+Nàng đọc nhanh.
+
+Có nhìn thấy Lý Thành không?
+
+Chưa. Nhưng chắc chắn có người bị giữ bên trong.
+
+Vãn Ninh cất mảnh giấy.
+
+Lục tiên sinh đã trở về. Ông ấy đang tìm nơi thích hợp để đưa người ra khỏi khu vực bến nếu cần thiết.
+
+Tạ Hành Chu hỏi:
+
+Có tin tức của đại tẩu không?
+
+Nàng vẫn ở nhà. Lục tiên sinh nhờ người chuyển lời rằng chúng ta đang tìm kiếm, chưa nói thêm gì.
+
+Hành Chu gật đầu.
+
+Chàng trở lại kho.
+
+Khi trời gần tối, một chiếc xe khác được đưa vào sân.
+
+Trên xe có những thùng gỗ rỗng.
+
+Người quản lý áo xanh lập tức yêu cầu tất cả nhân công bình thường kết thúc công việc.
+
+Hành Chu nhận tiền công, cùng mọi người rời khỏi cổng.
+
+Nhưng trước khi đi, chàng nghe thấy người quản lý nói với một tên canh gác:
+
+Chuẩn bị nhóm phía sau. Đêm nay chuyển đi.
+
+Tạ Hành Chu không quay đầu.
+
+Chàng tiếp tục bước đi như không nghe thấy gì.
+
+Ra khỏi kho hàng, Hành Chu lập tức tìm Vãn Ninh.
+
+Ba người gặp nhau tại căn phòng trọ.
+
+Lục Văn Sơn nghe xong, sắc mặt trở nên nghiêm túc.
+
+Nếu chúng chuyển người ngay đêm nay, chúng ta không còn nhiều thời gian.
+
+Vãn Ninh trải bản đồ lên bàn.
+
+Những người bị giữ bên trong chưa chắc đều có thể tự đi lại.
+
+Tạ Hành Chu ngồi xuống.
+
+Chỉ có ba người chúng ta. Nếu đối phương có nhiều cao thủ, xông vào chẳng khác nào tự tìm chết.
+
+Lục Văn Sơn hỏi:
+
+Vậy ngươi có cách gì?
+
+Hành Chu nhìn bản đồ một lúc.
+
+Chàng nhớ tới chiếc xe chở dược liệu, những căn phòng bị khóa và số lượng thức ăn được chuẩn bị riêng.
+
+Sau đó, Hành Chu nhìn khu vực bến hàng.
+
+Chúng ta chưa biết có bao nhiêu người bị bắt. Cũng không biết đối phương sẽ chuyển họ bằng đường nào.
+
+Chàng khẽ gõ ngón tay lên bàn.
+
+Nhưng nếu họ muốn đưa một nhóm người đi trong đêm mà không gây chú ý, chắc chắn không muốn có quá nhiều người ngoài xuất hiện.
+
+Vãn Ninh hiểu ra.
+
+Ngươi muốn khiến việc vận chuyển không thể tiến hành trong bí mật?
+
+Hành Chu gật đầu.
+
+Chúng ta không cần đánh bại tất cả bọn chúng.
+
+Chỉ cần tạo cơ hội cho những người bị giam thoát ra, đồng thời để người dân quanh bến tận mắt nhìn thấy chuyện đang xảy ra.
+
+Lục Văn Sơn suy nghĩ hồi lâu.
+
+Sau đó ông đứng dậy.
+
+Ta đi tìm vài người quen đáng tin ở bến.
+
+Vãn Ninh bắt đầu chuẩn bị thuốc chữa thương.
+
+Tạ Hành Chu nhận lại thanh đao.
+
+Bàn tay chàng nắm lấy chuôi đao quấn dây gai cũ.
+
+Cảm giác quen thuộc khiến Hành Chu bình tĩnh hơn.
+
+Chàng không biết đêm nay sẽ gặp phải chuyện gì.
+
+Nhưng lần này, chàng không định một mình bước vào nguy hiểm.
+```
+
+
+### CHUONG-0028-FINAL.md
+
+```text
+Chương 28: Những người trở về
+
+Đêm xuống.
+
+Gió từ mặt sông thổi qua những dãy nhà kho, mang theo hơi lạnh và mùi nước ẩm.
+
+Tạ Hành Chu đứng cùng Vãn Ninh tại một con đường gần kho số mười bảy.
+
+Lục Văn Sơn đã rời đi trước đó.
+
+Nhờ những người quen của ông, một số thân nhân của các nhân công mất tích được thông báo rằng có thể xuất hiện tin tức về người nhà.
+
+Không ai được hứa chắc chắn.
+
+Họ chỉ được yêu cầu tập trung tại khu vực đông người gần bến.
+
+Hành Chu không muốn kéo những người bình thường vào một trận chiến.
+
+Nhưng sự có mặt của họ sẽ khiến đối phương khó lòng bí mật chuyển người như trước.
+
+Khi đêm đã khuya, cửa kho số mười bảy mở ra.
+
+Hai chiếc xe phủ vải đen chậm rãi tiến ra ngoài.
+
+Đi cùng là sáu người.
+
+Tạ Hành Chu nhìn Vãn Ninh.
+
+Nàng gật đầu.
+
+Hai người di chuyển theo hướng đã thống nhất.
+
+Ở phía trước, Lục Văn Sơn xuất hiện cùng Ngô Đại Hải và vài nhân công.
+
+Ngô Đại Hải bước tới gần chiếc xe đầu tiên.
+
+Khoan đã!
+
+Người quản lý áo xanh lập tức quát:
+
+Tránh đường!
+
+Ngô Đại Hải không lùi.
+
+Ta nghe nói có người mất tích đang bị giữ trong kho các ngươi.
+
+Người quản lý biến sắc.
+
+Nói bậy! Đây chỉ là hàng hóa!
+
+Lục Văn Sơn bước lên.
+
+Nếu là hàng hóa bình thường, có thể mở ra cho mọi người xem không?
+
+Tiếng tranh cãi nhanh chóng thu hút sự chú ý.
+
+Những người làm việc gần bến bắt đầu tụ tập.
+
+Người quản lý áo xanh nhìn quanh, sắc mặt ngày càng khó coi.
+
+Hắn ra hiệu cho thuộc hạ tiếp tục tiến lên.
+
+Một tên đẩy Ngô Đại Hải sang bên.
+
+Đúng lúc ấy, từ chiếc xe phía sau vang lên tiếng động.
+
+Một bàn tay gầy guộc bất ngờ thò ra khỏi lớp vải phủ.
+
+Cứu mạng!
+
+Tiếng kêu yếu ớt nhưng đủ để những người đứng gần nghe thấy.
+
+Đám đông lập tức xôn xao.
+
+Có người nhận ra giọng nói quen thuộc.
+
+Một phụ nữ chạy tới, gọi tên em trai mình.
+
+Người quản lý áo xanh lập tức rút binh khí.
+
+Tạ Hành Chu bước ra từ bên cạnh.
+
+Thanh đao trong tay chàng chặn đường một tên đang định tiến về phía đám đông.
+
+Chàng nói lớn:
+
+Mọi người lùi lại!
+
+Vãn Ninh chạy tới chiếc xe phía sau.
+
+Nàng kéo lớp vải phủ xuống.
+
+Bên trong có bốn người bị trói tay, sắc mặt suy nhược.
+
+Một người đã gần như bất tỉnh.
+
+Những tiếng kinh hô vang lên khắp nơi.
+
+Lục Văn Sơn dùng gậy trúc ngăn hai tên canh gác tiếp cận chiếc xe.
+
+Tạ Hành Chu phải đối mặt với nam nhân áo xanh.
+
+Khác với những thuộc hạ thông thường, người này có linh lực mạnh hơn chàng rõ rệt.
+
+Chỉ sau lần va chạm đầu tiên, Hành Chu đã cảm thấy cánh tay tê rần.
+
+Chàng lập tức lùi lại.
+
+Nam nhân áo xanh lạnh lùng nói:
+
+Lại là ngươi?
+
+Tạ Hành Chu cười.
+
+Hôm nay tiểu nhân đã làm việc rất chăm chỉ. Chẳng lẽ ông chủ còn muốn thưởng thêm tiền?
+
+Đối phương không đáp.
+
+Hắn tiến lên, liên tục tung ra những nhát chém mạnh.
+
+Hành Chu không cố tiếp nhận trực diện.
+
+Chàng di chuyển, giữ khoảng cách, tận dụng những điều đã học về cách đặt chân và đổi trọng tâm.
+
+Mỗi lần binh khí chạm nhau, chàng đều cố gắng giảm bớt lực truyền vào thân thể.
+
+Nhưng chênh lệch sức mạnh vẫn quá lớn.
+
+Một nhát chém đánh bật thanh đao của Hành Chu sang bên.
+
+Nam nhân áo xanh lập tức áp sát.
+
+Tạ Hành Chu vội xoay người.
+
+Lưỡi đao của đối phương sượt qua áo, để lại một vết thương nông bên sườn.
+
+Cơn đau khiến chàng tỉnh táo hơn.
+
+Luồng nóng trong ngực bắt đầu xuất hiện.
+
+Khí huyết lưu chuyển nhanh dần.
+
+Tạ Hành Chu cảm thấy những động tác của mình trở nên liền mạch hơn.
+
+Chàng đón một nhát đao, mở đường sang bên.
+
+Nhát thứ hai ép đối phương phải thay đổi vị trí bàn chân.
+
+Khi cơ hội xuất hiện, Hành Chu tập trung sức lực vào nhát thứ ba.
+
+Tiếng kim loại chấn động vang lên.
+
+Nam nhân áo xanh lùi nửa bước.
+
+Tạ Hành Chu cũng bị đẩy lùi.
+
+Bàn tay cầm đao đau nhói.
+
+Chàng không đuổi theo.
+
+Phía sau, Vãn Ninh đã cùng những người dân đưa được hai người xuống xe.
+
+Lục Văn Sơn hét lớn:
+
+Đủ rồi, lui!
+
+Tạ Hành Chu lập tức thu đao.
+
+Nam nhân áo xanh định tiếp tục truy kích thì từ xa vang lên tiếng người hô hoán.
+
+Ngày càng nhiều người chạy tới.
+
+Hắn nhìn hai chiếc xe, rồi nhìn những người đang bị đưa xuống.
+
+Cuối cùng, hắn nghiến răng.
+
+Rút!
+
+Một số thuộc hạ nhanh chóng bỏ lại xe hàng, chạy về phía những nhà kho tối om.
+
+Nam nhân áo xanh nhìn Tạ Hành Chu lần cuối.
+
+Chuyện này chưa kết thúc đâu.
+
+Hành Chu chống đao xuống đất, cố gắng giữ hơi thở ổn định.
+
+Chàng đáp:
+
+Nếu lần sau còn gặp, nhớ trả tiền công hôm nay cho đủ.
+
+Nam nhân không nói thêm, lập tức rời đi.
+
+Tạ Hành Chu đợi đối phương biến mất mới ngồi xuống.
+
+Trong ngực vẫn còn nóng.
+
+Hai chân bắt đầu mất sức.
+
+Nhưng lần này, chàng không để bản thân tiếp tục tiêu hao.
+
+Chàng điều hòa hơi thở, để luồng khí huyết dần lắng xuống.
+
+Vãn Ninh đang kiểm tra những người được cứu.
+
+Từ hai chiếc xe, tổng cộng có tám người được đưa ra ngoài.
+
+Một vài người có thể tự đứng.
+
+Những người còn lại cần người khác dìu.
+
+Ngô Đại Hải tìm thấy một bằng hữu đã mất tích hơn một tháng.
+
+Ông ôm lấy người ấy, không nói được thành lời.
+
+Tạ Hành Chu nhìn từng gương mặt.
+
+Chàng hỏi:
+
+Có ai tên Lý Thành không?
+
+Một nam nhân gầy gò ngẩng đầu.
+
+Ta là Lý Thành.
+
+Hành Chu bước tới.
+
+Người trước mặt có hai má hóp sâu, cánh tay đầy vết bầm, nhưng vẫn còn tỉnh táo.
+
+Chàng ngồi xuống.
+
+Lý đại ca, Từ Tú Lan đang đợi huynh trở về.
+
+Nam nhân sững người.
+
+Sau đó, đôi mắt hắn đỏ lên.
+
+Tú Lan... nàng vẫn đang tìm ta sao?
+
+Tạ Hành Chu mỉm cười.
+
+Không chỉ có nàng. Con gái huynh cũng đang chờ đôi giày mới.
+
+Lý Thành cúi đầu.
+
+Bờ vai gầy guộc run lên.
+
+Vãn Ninh bước tới, nhẹ nhàng kiểm tra thương thế của hắn.
+
+Sau khi tình hình tạm thời ổn định, mọi người đưa những người bị thương tới nơi nghỉ ngơi đã chuẩn bị.
+
+Không ai quay lại kho số mười bảy ngay trong đêm.
+
+Đối phương vẫn có thể còn người bên trong.
+
+Hơn nữa, những người vừa được cứu cần được bảo vệ trước tiên.
+
+Gần sáng, Từ Tú Lan nhận được tin tức.
+
+Nàng chạy tới căn nhà nơi Lý Thành đang nghỉ ngơi.
+
+Khi nhìn thấy phu quân, thiếu phụ đứng bất động trước cửa.
+
+Lý Thành cố gắng ngồi dậy.
+
+Tú Lan...
+
+Nàng lao tới ôm chặt lấy hắn.
+
+Những tiếng khóc vang lên trong căn phòng nhỏ.
+
+Tạ Hành Chu đứng ngoài cửa, im lặng nhìn một lúc.
+
+Sau đó chàng quay người bước đi.
+
+Vãn Ninh đang đợi dưới mái hiên.
+
+Nàng nhìn vết máu bên sườn áo chàng.
+
+Ngồi xuống.
+
+Tạ Hành Chu ngoan ngoãn ngồi xuống bậc thềm.
+
+Vãn Ninh lấy thuốc, cẩn thận xử lý vết thương.
+
+Chàng nhìn nàng.
+
+Nhị sư tỷ, hôm nay ta có tiến bộ không?
+
+Có.
+
+Hành Chu lập tức vui vẻ.
+
+Cuối cùng tỷ cũng chịu khen ta.
+
+Vãn Ninh tiếp tục băng vết thương.
+
+Ít nhất lần này ngươi không đợi tới khi ngất đi mới chịu rời khỏi trận đánh.
+
+Chàng thở dài.
+
+Lời khen của tỷ thật đặc biệt.
+
+Vãn Ninh khẽ cười.
+
+Ánh bình minh dần xuất hiện phía chân trời.
+
+Hành Chu nhìn bàn tay nàng đang buộc lớp băng.
+
+Vệt đỏ trên cổ tay vẫn còn đó.
+
+Chàng không hỏi.
+
+Chỉ nhẹ nhàng nói:
+
+Sau khi trở về, ta sẽ tiếp tục luyện thể.
+
+Vãn Ninh ngẩng đầu.
+
+Vì sao đột nhiên chăm chỉ như vậy?
+
+Hành Chu nhìn mặt sông xa xa.
+
+Hôm nay cứu được tám người. Nhưng nếu đối phương mạnh hơn một chút, hoặc chúng ta đến muộn hơn một chút, kết quả có lẽ đã khác.
+
+Chàng dừng lại.
+
+Ta muốn lần sau có thể làm được nhiều hơn.
+
+Vãn Ninh nhìn chàng hồi lâu.
+
+Sau đó nàng gật đầu.
+
+Vậy ta sẽ giúp ngươi chăm sóc tốt thân thể.
+
+Tạ Hành Chu lập tức nở nụ cười.
+
+Có đại phu riêng quả nhiên rất tốt.
+
+Ai nói ta là đại phu riêng của ngươi?
+
+Hiện tại không phải cũng gần giống rồi sao?
+
+Vãn Ninh siết nút băng.
+
+Hành Chu lập tức hít một hơi lạnh.
+
+Nhị sư tỷ, nhẹ tay! Người bệnh cần được đối xử nhân hậu!
+
+Nàng bật cười.
+
+Không khí nặng nề sau một đêm dài cuối cùng cũng dịu đi đôi chút.
+
+Nhưng niềm vui ấy không kéo dài quá lâu.
+
+Đến giữa buổi sáng, Lý Thành đã có thể nói chuyện rõ ràng hơn.
+
+Hắn kể rằng sau khi nhận việc, nhóm nhân công được đưa tới một nơi nằm xa bến sông.
+
+Ở đó, bọn họ bị ép uống những loại thuốc không rõ nguồn gốc, sau đó phải làm việc trong các căn phòng kín.
+
+Có người được chuyển đi.
+
+Có người ngã bệnh.
+
+Lý Thành không biết những người rời khỏi nơi đó đã gặp chuyện gì.
+
+Hắn chỉ nhớ một điều.
+
+Trước khi được đưa trở lại bến Bạch Lộ, hắn từng nhìn thấy một lão nhân mặc áo xanh nhạt.
+
+Người đó nói chuyện với những kẻ canh giữ.
+
+Khi lão nhân rời đi, một vật nhỏ rơi xuống đất.
+
+Đó là một tấm thẻ gỗ.
+
+Tạ Hành Chu hỏi:
+
+Trên thẻ có hình gì?
+
+Lý Thành cố gắng nhớ lại.
+
+Ba ngọn núi.
+
+Tam trưởng lão từng nói đó là dấu hiệu cũ của Thanh Vân Tông.
+
+Hành Chu và Vãn Ninh nhìn nhau.
+
+Lý Thành tiếp tục:
+
+Ta còn nghe một người gọi lão nhân ấy là Minh tiên sinh.
+
+Căn phòng đột nhiên trở nên yên tĩnh.
+
+Tạ Hành Chu nhớ tới mảnh ngọc trắng bị nứt mà Lục Văn Sơn mang lên núi.
+
+Trên mảnh ngọc ấy cũng có một chữ Minh.
+
+Chàng không biết hai chuyện có liên quan trực tiếp hay không.
+
+Nhưng sự trùng hợp đã quá rõ ràng để có thể bỏ qua.
+
+Lục Văn Sơn đứng bên cửa sổ, sắc mặt khác thường.
+
+Tạ Hành Chu nhìn ông.
+
+Tiền bối, ông từng nghe danh xưng này chưa?
+
+Lục Văn Sơn không lập tức trả lời.
+
+Ông nhìn dòng sông ngoài cửa sổ.
+
+Rất lâu sau, ông mới chậm rãi lên tiếng.
+
+Chuyện này, có lẽ phải để Tam trưởng lão tự nói với các ngươi.
+
+Tạ Hành Chu nhìn bàn tay đang nắm chặt cây gậy trúc của ông.
+
+Chàng hiểu rằng chuyến trở về Thanh Vân Tông lần này sẽ không còn giống những lần trước.
+
+Có những người đã mất tích.
+
+Có những người tưởng chừng đã biến mất khỏi quá khứ.
+
+Và có những bí mật đang từng bước quay trở lại.
+
+Ở phía bên kia bến Bạch Lộ, trong một căn phòng tối, nam nhân áo xanh quỳ trước một chiếc bàn gỗ.
+
+Trên bàn đặt một tấm giấy ghi chép.
+
+Một bàn tay từ trong bóng tối chậm rãi cầm tờ giấy lên.
+
+Thanh Vân Tông có thêm một đệ tử dùng đao?
+
+Nam nhân áo xanh cúi đầu.
+
+Vâng.
+
+Hắn tên gì?
+
+Tạ Hành Chu.
+
+Người trong bóng tối im lặng.
+
+Sau đó lấy bút, viết ba chữ lên một trang giấy mới.
+
+Tạ Hành Chu.
+
+Bên dưới cái tên ấy, còn có tên của những người khác.
+
+Kỷ Thanh La.
+
+Vãn Ninh.
+
+Và một cái tên đã bị gạch đi từ nhiều năm trước.
+
+Người trong bóng tối khép cuốn sổ.
+
+Đừng giết hắn vội.
+
+Nam nhân áo xanh ngẩng đầu.
+
+Thuộc hạ không hiểu.
+
+Một tiếng cười khẽ vang lên.
+
+Ta muốn biết Thanh Vân Tông lần này đã nhặt được thứ gì.
+
+Ngoài cửa sổ, mặt trời đã lên cao.
+
+Bến Bạch Lộ lại bắt đầu một ngày nhộn nhịp.
+
+Không một ai biết rằng từ đêm qua, cái tên của một đệ tử trẻ tuổi đã được ghi vào một cuốn sổ mà chàng chưa từng nhìn thấy.
 ```
