@@ -1,5 +1,22 @@
 # CONTEXT CHUYỂN SESSION — DỰ ÁN KÊNH YOUTUBE AUDIO TRUYỆN TU TIÊN NGUYÊN TÁC
 
+**Phiên bản:** 11.0 (bảo lưu lịch sử v1–v10)
+**Ngày cập nhật:** 30/11/2026, giờ Việt Nam.
+**Tên kênh:** Tiên Vực Ký. **Truyện:** Tông Môn Của Những Kẻ Bị Thiên Hạ Truy Sát.
+
+**CẢNH BÁO CONTINUITY — ĐỌC MỤC 80–84 TRƯỚC MỌI VIỆC SÁNG TÁC.** Chương 1–35 đã từng được user chốt FINAL, nhưng sau đó user phát hiện lỗi tông chủ xuất hiện đột ngột ở Ch30, tiếp tục được nhắc như người quen ở Ch35. Lỗi chưa sửa; không coi các câu lỗi là cơ sở để suy diễn quan hệ hay thân phận. Không tự sửa FINAL. Tập 6 (Ch36–42) chưa sáng tác. Phải kiểm tra canon và báo lỗi trước khi phát triển tuyến tông chủ; không tự hợp thức hóa bằng hồi tưởng.
+
+**TRẠNG THÁI SẢN XUẤT:** Tập 5 đã bàn giao 7 MD, 30 ảnh theo xác nhận user, prompt dựng, thumbnail và title/mô tả/tag. Chưa xác nhận render, QA, đăng YouTube hoặc commit/push Ch29–35.
+
+**HANDOFF:** Đọc mục 80–84 (quy trình kiểm tra bắt buộc), mục 73–79 (Tập 5), các mục continuity trước đó và bản FINAL trong repo nếu truy cập được. Không được chỉ dựa vào recap. Khi chỉ được yêu cầu đọc context thì xác nhận và chờ. Khi được yêu cầu sáng tác, thực hiện kiểm tra trước và sau khi viết, trình DRAFT; chỉ chốt khi user duyệt, không tự commit/push/upload. Giữ nguyên quy chuẩn sản xuất audiobook cũ.
+
+
+---
+
+## Lịch sử context v10.0 và các phiên bản trước (giữ nguyên)
+
+# CONTEXT CHUYỂN SESSION — DỰ ÁN KÊNH YOUTUBE AUDIO TRUYỆN TU TIÊN NGUYÊN TÁC
+
 **Phiên bản:** 10.0 (bảo lưu lịch sử v1–v9)  
 **Ngày cập nhật:** 30/11/2026, giờ Việt Nam.  
 **Tên kênh:** Tiên Vực Ký. **Truyện:** Tông Môn Của Những Kẻ Bị Thiên Hạ Truy Sát.
@@ -8481,3 +8498,70 @@ Tạ Hành Chu vẫn đứng trước đống lửa, trong tay giữ bức thư 
 
 Đêm ấy, lần đầu tiên kể từ khi gia nhập Thanh Vân Tông, chàng có cảm giác rằng những bí mật mà tông môn đang mang trên vai còn nặng nề hơn rất nhiều so với những gì mình từng tưởng tượng.
 ```
+
+
+---
+
+# CẬP NHẬT V11.0 — SỰ CỐ CONTINUITY TÔNG CHỦ VÀ QUY TRÌNH KIỂM SOÁT CANON (30/11/2026)
+
+## 80. Sự cố đã được người dùng chỉ ra — lỗi nghiêm trọng, chưa xử lý
+
+Người dùng phản đối việc tông chủ Thanh Vân Tông đột ngột xuất hiện ở chương 30, không có cảnh giới thiệu, trở về hoặc gặp Tạ Hành Chu lần đầu. Đây là lỗi của quá trình sáng tác và kiểm tra, không phải một tình tiết bí ẩn được chủ động cài đặt.
+
+Đối chiếu chính file v10: mục continuity Ch14 (P13) ghi tông chủ vẫn vắng mặt; mục Tập 3 ghi chưa trở về; mục Tập 4 ghi chưa có diễn biến mới được xác nhận. Các ghi chú này không chứng minh tông chủ chưa từng được nhắc tên trong toàn bộ truyện. Cần phân biệt nhắc đến chức danh với xuất hiện trực tiếp. Không khẳng định đã rà đủ nguyên văn Ch1–28 nếu chưa thực sự đọc toàn bộ.
+
+Các đoạn lỗi trong nguyên văn FINAL ở mục 79:
+- Ch30: “Tam trưởng lão ngồi bên bàn, trước mặt là mảnh ngọc trắng bị nứt. Tông chủ ngồi đối diện lão. Lục Văn Sơn, Kỷ Thanh La và Vãn Ninh đều có mặt.”
+- Ch30: “Tông chủ chậm rãi gật đầu.” Sau đó nói “Không thể loại trừ khả năng nào.”
+- Ch30: “Tông chủ nhìn ra ngoài cửa.” Sau đó nói “Ngày mai hãy đi.”
+- Ch35: “Chàng nhớ tới Kỷ Thanh La, Tam trưởng lão, tông chủ và những bữa cơm đơn giản trên núi.”
+
+Không có cầu nối thuyết phục cho việc trở về, lần gặp đầu tiên, phản ứng của đệ tử mới, hay mối quan hệ quen thuộc được ngầm khẳng định ở Ch35. Mục 75 v10 ghi tông chủ ở tông môn là ghi nhận nội dung bản lỗi, không phải xác nhận độc lập rằng việc trở về đã được xây dựng hợp lý. Không dùng hình minh họa tông chủ tóc bạc để xác lập giới tính, tuổi hay ngoại hình.
+
+**Trạng thái lỗi: OPEN / chưa sửa.** Ch29–35 đã được duyệt trước khi phát hiện lỗi; không xóa lịch sử phê duyệt. Không tự sửa văn bản đã chốt, không tự tuyên bố bản sửa FINAL.
+
+## 81. Phương án xử lý — chưa được user phê duyệt
+
+- Nếu Tập 5 chưa đăng: đề xuất bỏ sự xuất hiện của tông chủ tại Ch30, phân bổ lại lời thoại cho người phù hợp sau khi rà soát ngữ cảnh; bỏ nhắc tông chủ như người quen ở Ch35. Review cả cảnh và các đoạn liên quan, cập nhật voice/ảnh 5/timeline nếu cần. Bảo lưu bản cũ và tạo revision mới, chỉ chốt khi user duyệt.
+- Nếu đã đăng: báo rõ phạm vi lỗi, đề xuất cách xử lý ít gây mâu thuẫn nhất, không tự chọn retcon hoặc giả định một cuộc gặp ngoài trang truyện đã diễn ra. Không tự yêu cầu gỡ video.
+- Không dùng hồi tưởng vô cớ để che lỗi; không biến lỗi thành phục bút có chủ ý.
+- Màn ra mắt hợp lệ của tông chủ về sau cần được chuẩn bị phù hợp với canon, có thời điểm, hoàn cảnh, lý do hiện diện, phản ứng của Hành Chu và các đồng môn. Không bắt buộc tiết lộ toàn bộ bí mật, tên thật hay cảnh giới ngay lần đầu; sự che giấu phải có chủ ý và hợp lý.
+- Tập 6 có thể tiếp nối tuyến Hắc Thạch Cốc mà không đưa tông chủ vào cảnh; tuy nhiên phải ghi nhận lỗi còn mở và không phát triển thêm dữ kiện dựa trên lỗi.
+
+## 82. Cổng kiểm tra continuity BẮT BUỘC trước khi sáng tác
+
+Không chỉ đọc đoạn cuối tập hoặc bản tóm tắt. Đọc bản FINAL liên quan, Story Bible và sổ continuity. Nếu repo không truy cập được, sử dụng nguyên văn có trong context và chỉ rõ phần thiếu; không nói đã kiểm tra khi chưa kiểm tra. Với truyện dài, duy trì chỉ mục có dẫn chương để tra cứu thay vì giả vờ nhớ toàn bộ.
+
+Lập hoặc cập nhật các bảng sau, ghi nguồn chương/cảnh cho từng dữ kiện:
+1. **Character ledger:** tên, danh xưng, giới tính/tuổi/ngoại hình nếu đã xác nhận; chương nhắc đầu tiên, chương trực tiếp xuất hiện đầu tiên, cảnh gần nhất, vị trí/trạng thái, động cơ, quan hệ, cảnh giới, vũ khí, thương tích. Tách CHƯA BIẾT khỏi DRAFT và CANON. Không tự gán giá trị còn thiếu.
+2. **Relationship / encounter ledger:** mỗi cặp nhân vật đã gặp trực tiếp chưa, gặp lần đầu ở chương nào, biết gì về nhau, xưng hô thế nào, mức độ thân thiết, thông tin nào còn giấu. Không đồng nhất tri thức người đọc với tri thức nhân vật.
+3. **Timeline:** sự kiện, địa điểm, thời gian tương đối, thời gian di chuyển, nghỉ ngơi, chữa thương; lý do vào/rời cảnh, đến/đi khỏi tông môn. Không dịch chuyển nhân vật vô cớ hoặc nhảy qua quyết định ở cliffhanger.
+4. **Power & items ledger:** cảnh giới thực tế, kỹ năng đã học, mức kiểm soát, giới hạn/cái giá, trạng thái thương tích; ai sở hữu vật phẩm gì, đã hỏng/mất/trao/tiêu hao chưa. Không tự tăng cảnh giới hay phục hồi hoàn toàn.
+5. **Foreshadowing ledger:** manh mối, nguồn chương, ai biết, trạng thái OPEN/PARTIAL/RESOLVED, bằng chứng, điều chưa được xác nhận. Không gộp các nhân vật bí ẩn chỉ vì trang phục hoặc ký hiệu giống nhau.
+6. **Scene cast checklist:** với mỗi cảnh sắp viết, liệt kê người có mặt, lý do họ có mặt, trạng thái quan hệ và tri thức trước cảnh. Nhân vật lần đầu xuất hiện phải được nhận diện qua hành động, lời thoại hoặc phản ứng phù hợp; người vắng mặt trở lại phải có cầu nối hợp lý. Nhân vật có trong premise không đồng nghĩa đã xuất hiện trong truyện.
+
+Đối chiếu những bảng này với bản FINAL; nếu mâu thuẫn quan trọng, đánh dấu lỗi, trình bày ngắn gọn và đề xuất xử lý trước khi dùng tình tiết đó. Không bắt người dùng tự làm nhiệm vụ QA thay trợ lý. Không tự sáng tác thêm dữ kiện chỉ để lấp ô trống.
+
+## 83. Cổng kiểm tra sau khi viết, trước khi giao DRAFT và FINAL
+
+Thực hiện một lượt đọc kiểm tra riêng sau sáng tác, đối chiếu từng cảnh với ledger và bản FINAL trước đó (không chỉ kiểm tra chính tả). Checklist phải có kết quả thực tế, không đánh dấu PASS hình thức:
+- [ ] Mọi nhân vật xuất hiện đúng địa điểm/thời điểm, có lý do hiện diện; lần đầu gặp hoặc trở về được xử lý tự nhiên.
+- [ ] Không có quan hệ quen thân, ký ức chung, kiến thức bí mật hoặc xưng hô mà canon chưa thiết lập.
+- [ ] Không mâu thuẫn về cảnh giới, công pháp, khí huyết, thương tích, binh khí, vật phẩm, thời gian và hành trình.
+- [ ] Không quên tuyến nhân vật/phục bút đang mở; nếu chưa khai thác phải bảo lưu trạng thái.
+- [ ] Không nhầm dự thảo, synopsis, ảnh AI hoặc lời đề xuất cũ thành canon.
+- [ ] Không lặp câu/đoạn ở ranh giới chương; mở đầu nối đúng cliffhanger; kết chương dẫn hợp lý.
+- [ ] Tính cách, giọng thoại, xưng hô nhất quán; tiến triển tình cảm có căn cứ; giữ chất văn xuôi, không ngoặc kép quanh thoại theo quy chuẩn.
+- [ ] Ghi danh sách lỗi phát hiện và sửa trong DRAFT; nếu lỗi thuộc FINAL cũ thì không sửa âm thầm, phải báo riêng.
+- [ ] Cập nhật ledger theo chương mới và dẫn nguồn, lưu trạng thái DRAFT cho tới lúc duyệt.
+
+Khi bàn giao cho user, kèm báo cáo continuity ngắn: phạm vi chương đã đối chiếu thực tế; lỗi đã sửa; lỗi còn mở; dữ kiện mới và phục bút cần theo dõi. Không tuyên bố kiểm tra độc lập bằng một người khác nếu chỉ là lượt tự rà soát. Chỉ sau khi user chốt mới bàn giao MD FINAL và thực hiện commit khi được yêu cầu; không commit DRAFT lẻ. Không chuyển sang ảnh/voice/render nếu bản truyện chưa được duyệt.
+
+## 84. Trạng thái bàn giao cho session mới
+
+- Tập 5 đã tạo thumbnail “Bí mật Hắc Thạch Cốc – Tập 5”, đã cung cấp title, mô tả và tag YouTube. Chưa xác nhận render, QA, đăng tải hoặc commit/push Ch29–35. Không dùng trạng thái cũ ở mục 73 để phủ nhận thumbnail/SEO đã tạo.
+- Tập 6: Ch36–42 chưa sáng tác. Bắt đầu từ tình huống cuối Ch35: Hành Chu cầm thư, Vãn Ninh và Diệp Linh Khê bên cạnh; chưa quyết định gặp người gửi. Đọc nguyên văn cuối Ch35, rà lại các chương liên quan và áp dụng mục 82–83.
+- Vấn đề tông chủ là lỗi đã phát hiện, chưa có quyết định sửa chính thức. Không suy diễn tên, giới tính, tuổi, ngoại hình, cảnh giới, lý do vắng mặt hoặc thời điểm trở về.
+- Các quy chuẩn dựng và bàn giao mục 76–78 tiếp tục có hiệu lực: nữ tiếng Việt, tốc độ 1.25x một lần, ảnh tĩnh tuyệt đối, mỗi ảnh dùng đúng một lần theo voice; số lượng ảnh theo yêu cầu từng tập; 7 MD riêng khi chốt 7 chương, không mặc định ZIP.
+
+**Prompt mở session mới:** Đọc context v11.0, ưu tiên mục 80–84 về lỗi continuity tông chủ. Chỉ xác nhận đã nắm nội dung nếu tôi chưa giao việc. Khi tôi yêu cầu sáng tác Tập 6, hãy kiểm tra canon và hồ sơ nhân vật trước khi viết, rà soát lại sau khi viết, không để nhân vật xuất hiện vô cớ hoặc tự mặc định đã quen biết nhau. Không tự sửa chương FINAL cũ, không tự hợp thức hóa lỗi, không tự chốt hay commit.
