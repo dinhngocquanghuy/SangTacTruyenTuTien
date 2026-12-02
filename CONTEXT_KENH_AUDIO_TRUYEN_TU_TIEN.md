@@ -1,5 +1,33 @@
 # CONTEXT CHUYỂN SESSION — TIÊN VỰC KÝ
 
+**Phiên bản 14.0 — 02/12/2026 (giờ Việt Nam).** Bảo lưu nguyên văn v13.0 và toàn bộ lịch sử bên dưới. Các mục 100–105 cuối file cập nhật tiến độ mới nhất.
+
+**TRẠNG THÁI HIỆN TẠI:** Truyện *Tông Môn Của Những Kẻ Bị Thiên Hạ Truy Sát* đã chốt FINAL Ch1–49. Tập 7 — Con đường trở về (Ch43–49): đã bàn giao 7 MD riêng và ZIP, thumbnail sửa lần cuối, prompt chi tiết ảnh 31–35, hướng dẫn Agent dựng video. User xác nhận nơi chứa 35 ảnh và nơi xuất video là Part7, nơi chứa kịch bản là approved. Chưa kiểm tra trực tiếp 35 ảnh thực tế trên máy, chưa xác nhận commit/push, voice, render, QA, metadata hay đăng YouTube. **Tập 8: Ch50–56 chưa sáng tác, chưa chốt outline.**
+
+**ĐỌC TRƯỚC KHI VIẾT TẬP 8:** Mục 100–105 (cập nhật mới), mục 94 (ledger), mục 99 (nguyên văn 7 chương FINAL tập 7, đặc biệt cuối Ch49), mục 80–83 (kiểm soát canon, lỗi tông chủ Ch30/35 vẫn OPEN). Rà các chương FINAL liên quan trước khi viết, không dùng ảnh làm canon, không tự sửa chương đã chốt.
+
+**HANDOFF:** Nếu chỉ được yêu cầu đọc context thì xác nhận và chờ. Khi user giao sáng tác tập 8, viết đủ Ch50–56 dạng DRAFT, nối mạch cuối Ch49 không lặp câu, kiểm tra continuity trước/sau khi viết. Chỉ xuất 7 file FINAL khi user duyệt; không tự commit/push, tạo ảnh, voice, render hoặc đăng video. Các trạng thái cũ bên dưới chỉ có giá trị lịch sử nếu mâu thuẫn với v14.
+
+---
+
+## Lịch sử v13.0 và các phiên bản trước (bảo lưu nguyên văn)
+
+# CONTEXT CHUYỂN SESSION — TIÊN VỰC KÝ
+
+**Phiên bản 13.0 — 02/12/2026 (giờ Việt Nam).** Bảo lưu nguyên văn v12 và toàn bộ lịch sử bên dưới.
+
+**TRẠNG THÁI MỚI NHẤT:** Ch1–49 đã chốt FINAL. Tập 7 — Con đường trở về (Ch43–49) đã xuất 7 MD riêng và ZIP; chưa xác nhận user đã commit/push. Tập 7 đang tạo 35 ảnh minh họa; đã tạo các cảnh 1–20 (còn lỗi hình cần rà), ảnh 21 vừa tạo riêng, chưa có xác nhận duyệt. Ảnh 22–35 chưa bàn giao đạt chuẩn. Chưa tạo thumbnail, prompt dựng, metadata, voice hay video tập 7. Tập 8 dự kiến Ch50–56, chưa viết.
+
+**ĐỌC TRƯỚC:** Mục 93–99 cuối file là cập nhật v13, trong đó mục 99 chứa nguyên văn 7 chương FINAL mới. Mục 80–83 vẫn bắt buộc về lỗi tông chủ Ch30/35 (OPEN). Không tự retcon. Không dùng ảnh minh họa làm canon.
+
+**HANDOFF ƯU TIÊN:** User đã yêu cầu dừng tạo hàng loạt vì nhiều lỗi continuity, sau đó chuyển sang tạo từng ảnh. Ảnh 21 đã sinh riêng; khi được yêu cầu tiếp tục, tạo đúng ảnh 22 hoặc cảnh user chỉ định, một ảnh độc lập mỗi lượt, không tự sinh thêm. Đọc mục 95–97 trước mọi yêu cầu hình. Nếu chỉ được yêu cầu đọc context, xác nhận và chờ. Không tự viết tiếp, commit, push, dựng hay đăng video.
+
+---
+
+## Lịch sử v12.0 và các phiên bản trước (giữ nguyên)
+
+# CONTEXT CHUYỂN SESSION — TIÊN VỰC KÝ
+
 **Phiên bản:** 12.0 — 01/12/2026 (giờ Việt Nam). Bảo lưu toàn bộ v1–v11 bên dưới.
 
 **TRẠNG THÁI HIỆN TẠI:** Truyện *Tông Môn Của Những Kẻ Bị Thiên Hạ Truy Sát* đã chốt FINAL Ch1–42. Tập 6 (Ch36–42) đã được user duyệt toàn bộ; đã xuất 7 MD riêng, user xác nhận đặt kịch bản và 30 ảnh tại thư mục máy tính; đã giao prompt dựng, thumbnail sửa ngoại hình và metadata YouTube. Chưa xác nhận commit/push, render, QA hay đăng Tập 6. Tập 7 dự kiến Ch43–49, chưa sáng tác.
@@ -11184,3 +11212,3208 @@ Cũng là cái tên mà nhiều năm trước, những người có mặt tại 
 
 **Hết tập 6.**
 ```
+
+
+---
+
+# CẬP NHẬT V13.0 — TẬP 7, NGÀY 02/12/2026
+
+## 93. Trạng thái kịch bản và bàn giao
+
+- User yêu cầu sáng tác Ch43–49, sau đó nói nguyên văn: “chốt chương 43-49, bạn đưa file cho tôi commit lên git”. Đây là phê duyệt FINAL cả bảy chương.
+- Tập 7: **Con đường trở về**. Đã xuất `CHUONG-0043-FINAL.md` ... `CHUONG-0049-FINAL.md` và `TAP-07-CHUONG-0043-0049-FINAL.zip`. Đã sửa 3 chỗ A Thạch xưng muội thành đệ trong bản FINAL. Bảo lưu xưng hô muội của Vãn Ninh khi nói với đại sư tỷ. Không tự sửa các bản FINAL khác.
+- Repo `dinhngocquanghuy/SangTacTruyenTuTien`, branch `main`; đường dẫn lưu chương: `C:\Users\Admin\Downloads\Youtube 2\SangTacTruyenTuTien\03-MANUSCRIPTS\approved`. Đã cung cấp lệnh git add riêng 7 file, commit `Add FINAL chapters 43-49 - Part 7`, push origin main. Chưa có xác nhận user đã chạy thành công.
+- Nguồn chuẩn mới nhất: nguyên văn mục 99, lấy trực tiếp từ 7 file FINAL đã xuất trong session này. Không dùng bản DRAFT trong chat thay cho bản FINAL. Không có kiểm chứng toàn bộ repo trong session này.
+- Tập 8 Ch50–56 chưa viết. Tập 7 chưa giao thumbnail, hướng dẫn dựng hoặc metadata; chưa xác nhận lưu ảnh trên máy, tạo voice, render, QA, upload.
+
+## 94. Ledger continuity đến cuối Ch49
+
+| Chương | Tình tiết FINAL |
+|---|---|
+| 43 — Tiếng gọi trong đêm | Nối trực tiếp Ch42: Từ Hoài nghe tên bí ẩn, bị lính áo xám cản xuống dưới; nhớ Minh Trường Sinh. Nhóm bốn người tới thôn, nghỉ quán trà, kiểm tra vai phải Hành Chu. Chu Bình phát tác cuối chương. |
+| 44 — Một mạng người | Vãn Ninh dùng kiến thức và phần ghi chép phù hợp để ổn định khí huyết, không dùng phương thuốc chưa hoàn chỉnh. Diệp Linh Khê hỗ trợ. Hành Chu đắp chăn cho Vãn Ninh ngủ gục. Hai áo xám vào thôn. |
+| 45 — Cái giá của một lời nói dối | Đi cùng đoàn thu hái dược liệu; hai áo xám truy tìm người bị gán là trộm. Hành Chu đối đáp trước dân, tránh chiến đấu. Hai áo xám nghi ngờ và trở về báo La quản sự. Lời hẹn rượu với Diệp Linh Khê. |
+| 46 — Cha đã trở về | Đổi xe, đi đường vòng, Chu Bình về thôn đoàn tụ vợ và hai con. A Nguyệt là con gái, em trai chưa đặt tên. Hành Chu nhận đúng một đồng tiền công từ A Nguyệt, giữ làm kỷ niệm. Diệp Linh Khê đồng ý lên Thanh Vân Tông với nhóm. |
+| 47 — Khách đến Thanh Vân Tông | Ngô Đại Hải tại Bạch Lộ giúp bố trí nơi ở kín đáo cho vợ con Chu Bình; chưa đảm bảo an toàn tuyệt đối. Bốn người về núi ngày thứ ba sau rời Bạch Lộ. A Thạch đón, Kỷ Thanh La gặp Diệp Linh Khê lần đầu. Tam trưởng lão kiểm tra Chu Bình và tài liệu; nhận ra thói quen đánh dấu thuốc của Minh Trường Sinh nhưng chưa xác thực tác giả. |
+| 48 — Nhát đao không cần vung lên | Hành Chu dưỡng vai, tự phân tích trận với La quản sự, học cách tránh đòn bằng bộ pháp với Diệp Linh Khê dùng cành trúc, không dùng tay phải/đao nặng. Ngày thứ bảy sau trở về, vai bớt sưng, Chu Bình đi được vài bước nhưng tay chân còn lạnh. Hành Chu viết thư hộ Chu Bình. Tam trưởng lão mở nhà cũ của Minh Trường Sinh. |
+| 49 — Phương thuốc còn thiếu | Tìm được sách nghiên cứu kinh mạch, mảnh tre “Không cầu thông mạch, trước cầu bảo mệnh”, phương thuốc có trang bị xé, chưa biết ai lấy. Vãn Ninh không thử thuốc thiếu dữ liệu trên Chu Bình. Tam trưởng lão từng kiểm mạch và nhìn Minh Trường Sinh đặt vào quan tài, nhưng quan tài không có thi thể; chưa xác định sống chết. Diệp Linh Khê ở lại thêm vài ngày, chưa nhập môn/chưa thành đạo lữ. Hành Chu điều hòa khí huyết, ghi “Giữ lại sức lực cho nhát đao thật sự cần thiết”. Hắc Thạch Cốc: Từ Hoài bị giám sát, sổ bị lấy; nam nhân áo đen chưa tên đến, biết tên Hành Chu/Thanh Vân Tông. Người bị xiềng nói “Đừng... tìm... nữa...”. Nam nhân áo đen ra lệnh tạm không tìm người số 37, muốn biết Minh Trường Sinh để lại gì trên Thanh Vân Tông. |
+
+### Trạng thái nhân vật, vật phẩm, bí mật
+- Hành Chu chưa tăng cảnh giới, chưa biết tên Vạn Chiến Tàng Phong Thể; tự tìm cách tiết kiệm khí huyết, không được cao nhân giải mã thể chất. Vai phải đang hồi phục nhưng chưa sử dụng đao nặng. Đồng tiền A Nguyệt ở bên đao cuối Ch49; giấy ghi chép đao pháp còn giữ.
+- Chu Bình còn tổn thương kinh mạch, chỉ ổn định tạm thời; nằm dưỡng bệnh trên núi. Vợ và hai con tạm ở Bạch Lộ. Thư đã viết, chưa có xác nhận đã gửi/nhận. Hai mẫu thuốc và ghi chép hang đá mang về núi; sách cũ/mảnh tre là manh mối, không phải phương thuốc hoàn chỉnh.
+- Vãn Ninh, Kỷ Thanh La, Diệp Linh Khê chưa là đạo lữ. Diệp Linh Khê vẫn là khách, thương bị cong/đang sửa; không tự cho nàng nhập môn. A Thạch là bé trai, tiểu sư đệ, xưng đệ.
+- Không xác nhận người số 11, người bị xiềng, lão Mộc hay Minh Trường Sinh là cùng một người. Không tự giải thích biểu tượng ba ngọn núi. Người áo đen chưa có tên/thân phận, La quản sự vẫn là địch. Từ Hoài ở Hắc Thạch Cốc, không đi cùng đoàn.
+- Lỗi tông chủ Ch30/35 vẫn OPEN; tập 7 không cho tông chủ xuất hiện, không hợp thức hóa lỗi bằng hồi tưởng.
+- Khi viết Ch50, đọc nguyên văn đoạn cuối Ch49, kiểm tra các FINAL liên quan và ledger; không lặp nguyên câu kết. Chưa có outline tập 8 được duyệt; không tự định trước biến cố.
+
+## 95. Danh sách 35 ảnh tập 7 — số cố định
+
+35 ảnh minh họa 16:9, thêm thumbnail riêng sau khi user giao. Mỗi cảnh là một ảnh độc lập, không ghép lưới, không cắt từ montage. Phong cách tiên hiệp điện ảnh chân thực như bộ 13–20, không đổi sang anime.
+
+| Số | Chương | Cảnh và thành phần |
+|---:|---:|---|
+| 1 | 43 | Từ Hoài áo xanh da trời trong phòng đá, đèn dầu, mảnh sứ vỡ. |
+| 2 | 43 | Từ Hoài đối diện hai áo xám trước cửa đá. |
+| 3 | 43 | Bốn người xuống núi ban đêm: Diệp Linh Khê dẫn đường, Vãn Ninh đỡ Chu Bình, Hành Chu đi sau. |
+| 4 | 43 | Vãn Ninh xem vai phải Hành Chu; Diệp Linh Khê mang nước nóng. |
+| 5 | 43 | Chu Bình co quắp trên giường, Vãn Ninh kiểm tra, Hành Chu bên cạnh. |
+| 6 | 44 | Vãn Ninh cân dược liệu, Diệp Linh Khê đỡ Chu Bình, Hành Chu giữ giấy bằng tay trái. |
+| 7 | 44 | Bình minh, Hành Chu đắp chăn cho Vãn Ninh ngủ gục; Chu Bình nằm giường xa, không phải ông lão. |
+| 8 | 44 | Bữa sáng quán trà, Diệp Linh Khê mang bánh, Chu Bình đã tỉnh nhưng còn yếu. |
+| 9 | 44 | Diệp Linh Khê phát hiện hai áo xám hỏi dân làng. |
+| 10 | 45 | Đoàn xe dược liệu rời thôn buổi sáng, Vãn Ninh và Chu Bình trên xe. |
+| 11 | 45 | Hai áo xám chặn đoàn xe trên đường núi hẹp. |
+| 12 | 45 | Hành Chu đứng chắn xe, tay phải cố định, đối đáp người áo xám. |
+| 13 | 45 | Hành Chu và Diệp Linh Khê đi cạnh xe, cười trò chuyện; Vãn Ninh và Chu Bình trên xe. |
+| 14 | 45 | Hai áo xám nấp trên sườn núi nhìn đoàn xe đi xa. |
+| 15 | 46 | Chu Bình ngồi xe, xúc động nhìn làng và đồng vàng chiều tà. |
+| 16 | 46 | Dân làng nhận ra Chu Bình trên xe; phụ nhân với thùng nước. |
+| 17 | 46 | Chu Bình yếu ớt ôm con gái A Nguyệt và con trai nhỏ. |
+| 18 | 46 | Vợ chồng và hai con đoàn tụ; Hành Chu, Vãn Ninh, Diệp Linh Khê ở xa. |
+| 19 | 46 | A Nguyệt tặng đồng tiền, Hành Chu nhận bằng tay trái. |
+| 20 | 46 | Hành Chu và Diệp Linh Khê trò chuyện bên hàng rào tre dưới trăng, có trường thương. |
+| 21 | 47 | Tại Bạch Lộ, Ngô Đại Hải nghe Hành Chu và Vãn Ninh kể sự việc; Chu Bình ngồi nghỉ cạnh đó. |
+| 22 | 47 | Đúng bốn người Hành Chu, Vãn Ninh, Diệp Linh Khê, Chu Bình đứng trước sơn môn Thanh Vân Tông đổ nát, bậc đá cũ, núi mây. Không thêm trưởng lão, người lạ, đệ tử đông đúc. |
+| 23 | 47 | A Thạch là bé trai nhỏ, bỏ bó củi chạy ra đón nhóm bốn người. Cùng sơn môn ảnh 22. |
+| 24 | 47 | Kỷ Thanh La thanh lãnh, kiếm tu, đối diện Diệp Linh Khê nữ thương tu áo đỏ; Hành Chu ngượng ngùng. |
+| 25 | 47 | Tam trưởng lão áo xám nghiên cứu hai mẫu thuốc, giấy cũ trên bàn; Hành Chu và Vãn Ninh bên cạnh. Chu Bình đang nghỉ phòng khác. |
+| 26 | 48 | Hành Chu dưới mái hiên vẽ động tác đao pháp bằng tay trái; tay phải cố định. A Thạch bé trai tò mò nhìn. |
+| 27 | 48 | Diệp Linh Khê áo đỏ dùng cành trúc mô phỏng thương pháp, Hành Chu chỉ tập bước chân né tránh, không cầm đao, tay phải còn bị thương. |
+| 28 | 48 | Hành Chu viết thư hộ Chu Bình tại phòng dưỡng bệnh; Chu Bình ngồi yếu ớt. |
+| 29 | 48 | Tam trưởng lão áo xám dùng chìa khóa mở gian nhà gỗ phủ rêu; chỉ Hành Chu và Vãn Ninh đi theo. |
+| 30 | 49 | Ba người ảnh 29 vào phòng nghiên cứu phủ bụi, giường gỗ, hai giá sách, bàn, bình sứ, lò luyện dược nhỏ. |
+| 31 | 49 | Vãn Ninh xem sách thiếu trang; Tam trưởng lão cầm mảnh tre, Hành Chu quan sát. |
+| 32 | 49 | Diệp Linh Khê dưới gốc cây uống rượu, thương cong đặt trên đầu gối; Hành Chu ngồi cạnh, không uống vì đang dùng thuốc. |
+| 33 | 49 | Hành Chu ngồi xếp bằng điều hòa khí huyết trong phòng đêm; đao và đồng tiền đặt cạnh. |
+| 34 | 49 | Nam nhân áo đen chưa tên đối diện Từ Hoài áo xanh da trời trong phòng đá; La quản sự áo xám đứng cạnh. |
+| 35 | 49 | Bóng người bị xiềng trong phòng tối; Từ Hoài cầm đèn, La quản sự và nam nhân áo đen phía sau. Không lộ mặt bóng người. |
+
+## 96. Quy tắc mỹ thuật và QA bắt buộc do user nhấn mạnh
+
+Nguyên văn yêu cầu: “Từ Quản Sự trong truyện là một ông lão áo bào xanh da trời tiên phong đạo cốt, hình đầu bạn tạo đã sai rồi, vẽ như một ông lão nghèo khổ vậy, các nhân vật khác như Vãn Ninh cũng cần vẽ dung mạo kiều diễm, Tạ Hành Chu phải là thiếu niên trẻ không vẽ già hoặc có râu, Diệp Linh Khê anh khí mặc áo đỏ cầm trường thương (hoặc đeo). Điểm cốt lõi quan trọng nhất là các nhân vật phải thống nhất tạo hình xuyên suốt trong 35 ảnh sắp tạo.”
+
+- Hành Chu: thiếu niên đẹp trai, không râu, tóc đen dài buộc nửa, đạo bào xanh đen/đen thêu hoa văn vàng như ảnh 13–20. Tay **phải theo giải phẫu của nhân vật** bị thương và cố định trước ngực; không nhầm phải/trái theo góc máy. Tay trái hoạt động. Đao, không tự đổi sang kiếm/thương. Gần ngày thứ bảy vai hồi phục dần theo truyện, không hồi phục tức thời.
+- Vãn Ninh: mỹ nhân kiều diễm thanh thoát, áo tím nhạt/trắng, trâm hoa, cùng gương mặt xuyên suốt.
+- Diệp Linh Khê: nữ, mỹ nhân anh khí áo đỏ, tóc buộc cao, trường thương có tua đỏ, không đổi giới tính hoặc sang áo xanh/trắng, không đổi binh khí. Cảnh 27 dùng cành trúc theo đúng truyện.
+- Chu Bình: nam ngoài ba mươi, gầy gò, tiều tụy, tóc đen rối, râu lún phún (theo ảnh 15–18), áo vải nâu/xám, xanh xao, đang bệnh, cần dìu/đỡ hoặc ngồi nằm nghỉ. Không vẽ như ông lão tóc bạc, không như thiếu niên đẹp trai khỏe mạnh. Cùng gương mặt ở cảnh đoàn tụ.
+- Từ Hoài/Từ quản sự: ông lão tiên phong đạo cốt áo bào xanh da trời, tóc/râu bạc, không nghèo khổ. Chỉ ở Hắc Thạch Cốc trong tập 7 (ảnh 1,2,34,35), tuyệt đối không có trong đoàn xe hay Thanh Vân Tông.
+- Tam trưởng lão: tóc bạc, đạo bào xám, dáng vẻ tùy ý; phân biệt rõ Từ Hoài, không lấy ảnh Từ Hoài làm mẫu khuôn mặt. Kỷ Thanh La: nữ kiếm tu thanh lãnh, xinh đẹp; dùng ảnh được duyệt từ tập cũ nếu user cung cấp, không tự thay đổi nhận diện. A Thạch: bé trai nhỏ, hồn nhiên, không phải thanh niên cao ngang Hành Chu. Ngô Đại Hải: nam trung niên khỏe, khác Chu Bình. La quản sự áo xám, nam áo đen bí ẩn khác La.
+- Thanh Vân Tông: **tông môn xuống cấp/đổ nát**, sơn môn gỗ mục, tường hư, bậc đá cũ, rêu cỏ, ít người, không cung điện hoành tráng, không hàng loạt đệ tử, không lễ tiếp đón. User đã phàn nàn sơn môn rách nát bị vẽ quá khang trang. Không tự cho tông chủ xuất hiện.
+- Trước khi tạo: đọc đoạn FINAL liên quan, xác định chính xác ai có mặt, độ tuổi/giới tính, trang phục, hành động, thương tích, thời điểm, địa điểm. Không thêm người/đạo cụ/sự kiện vì thấy đẹp. Dùng chỉ ảnh mẫu đúng đã được user xác nhận nếu có; không coi hình lỗi hay ảnh mới sinh là đã duyệt. Không tuyên bố đã khóa được nhân vật khi chưa có bằng chứng.
+- Sau khi tạo: kiểm tra thực tế ảnh so với checklist, báo sai sót và số ảnh thật, không tuyên bố hoàn tất/đạt nếu không đủ. Ghi rõ số ảnh và mô tả để user nhận diện. Không tự sinh lại nhiều lần khi user yêu cầu dừng.
+- User đã yêu cầu chuyển **tạo từng hình một**, không tạo hàng loạt nữa. Ưu tiên session mới dành riêng hình ảnh, tham chiếu ít ảnh chính xác, không mang cả đống ảnh lỗi vào. Nguyên nhân kỹ thuật bên trong công cụ chưa được xác minh; không khẳng định chắc là context dài gây lỗi.
+
+## 97. Tiến độ và nhận diện ảnh thực tế
+
+**Không đồng nhất “đã tạo” với “đã duyệt” hoặc “đã tải về máy”.** User chưa xác nhận toàn bộ ảnh đạt chuẩn, chưa xác nhận đường dẫn Part7 đã có đủ ảnh. Các đường dẫn /mnt/data chỉ có giá trị trong môi trường session đã tạo; session sau không tự khẳng định truy cập được, cần user gửi ảnh mẫu nếu cần.
+
+- 1–10: đã tạo bộ 10, sau đó phát hiện lỗi 4 (bên vai), 6 (tay phải hoạt động), 7 (Chu Bình bị vẽ thành lão nhân), 10 (ban đêm thay vì sáng). User yêu cầu sửa ảnh 7, đã tạo bản sửa riêng. Chưa xác nhận sửa/duyệt 4,6,10 hoặc duyệt ảnh 7 sau sửa. Không tự coi hoàn chỉnh 10/10.
+- 11–20: nhiều lô bị loại vì đưa Từ Hoài vào đoàn, Chu Bình khỏe quá, ghép montage, trùng cảnh. Sau đó tạo riêng 11,12,15,16 và 6 ảnh còn thiếu 13,14,17,18,19,20. Đã có đủ cảnh danh nghĩa; lưu ý tay Hành Chu trong 11–13,18–20 có thể bị đảo bên (chưa QA đạt); 19 trong ảnh là ban ngày dù truyện sau bữa tối. Không tự sửa nếu user chưa giao.
+- 21–30: nhiều lô lỗi bị loại (anime, nam hóa Diệp Linh Khê, áo sai màu, A Thạch quá lớn, sơn môn xa hoa, thừa người, cảnh trao ngọc bội/quyển trục không có trong truyện). Hai bản thử sau đó `relieved_homecoming_at_cloud_sect_gate.png` và `elders_herbal_investigation.png` chưa được user duyệt; ảnh sơn môn chưa đủ đổ nát, ảnh nghiên cứu thừa Chu Bình. Không dùng làm bản chuẩn.
+- User yêu cầu dừng, chỉ phân tích. Sau đó user nói “vậy giờ tạo từng hình bạn tạo hình 21 cho tôi”. Đã tạo riêng ảnh 21: `rustic_trading_office_conversation.png` (Vãn Ninh áo tím trình bày, Hành Chu áo đen có băng tay, Ngô Đại Hải ngồi đối diện, Chu Bình gầy ngồi phía trái). Chưa xác nhận duyệt; cần lưu ý tay cố định có dấu hiệu bị đảo bên, không tự coi đạt. User ngay sau đó yêu cầu ghi context, không yêu cầu tạo thêm.
+- **Bước tiếp theo khi được giao:** ảnh 22 — đúng bốn người trước sơn môn đổ nát. Tiếp tục từng ảnh 23–35 theo bảng. Nếu user muốn sửa/duyệt 21 trước thì làm đúng yêu cầu đó. Không tự tạo hình khi chỉ đọc context.
+
+| Ảnh | Tên ảnh đã bàn giao/nhận diện (tham chiếu, không phải đường dẫn máy user) |
+|---|---|
+| 7 sửa | `dawn_s_tender_tea_house_vigil.png` (cần đối chiếu hình thực tế trước khi chọn) |
+| 11 | `cinematic_detailed_scene_a_tense_roadside_standof.png` |
+| 12 | `a_detailed_cinematic_chinese_fantasy_historical_sc.png` |
+| 13 | `golden_journey_through_the_mountain_valley.png` |
+| 14 | `hidden_pursuit_over_the_misty_caravan.png` |
+| 15 | `a_cinematic_highly_detailed_scene_a_close_medium.png` |
+| 16 | `a_cinematic_detailed_scene_in_a_rustic_ancient_ch.png` |
+| 17 | `tearful_reunion_in_a_golden_courtyard.png` |
+| 18 | `golden_hour_family_reunion_in_a_xianxia_courtyard.png` |
+| 19 | `tender_coin_exchange_in_golden_courtyard.png` |
+| 20 | `moonlit_xianxia_conversation.png` |
+| 21 | `rustic_trading_office_conversation.png` — mới sinh, chưa duyệt |
+
+## 98. Bàn giao sản xuất tiếp theo
+
+- Đường dẫn dự kiến Part7 theo quy ước các tập trước: `C:\Users\Admin\Downloads\Youtube 2\SangTacTruyenTuTien\BUILD FINAL CLIP\Part7`. Đây là suy ra từ Part5/6, **chưa được user xác nhận cho Part7**. Không tuyên bố đã ghi file vào máy user.
+- Khi đủ ảnh được duyệt, user đặt 1.png–35.png theo số cảnh, thumbnail riêng. Chỉ viết hướng dẫn agent khi user giao, dùng FINAL 43–49 và đúng đường dẫn user xác nhận.
+- Voice nữ tiếng Việt trong trẻo, tốc độ 1.25x chỉ áp dụng một lần; kiểm tra giọng, phát âm, khớp text và các nối chương. Video Full HD 1080p 30 FPS, mỗi ảnh xuất hiện đúng một lần, thời lượng theo đoạn voice liên quan, không chia đều, không zoom/rung/lắc/lặp. Giữ quy tắc sản xuất trước đó; không tự đổi.
+- Chưa viết metadata tập 7, chưa tạo thumbnail. Sau khi user yêu cầu, dùng nội dung FINAL và thời lượng thực tế nếu cần timestamp, không bịa timestamp. Chỉ commit FINAL khi được giao; không tự sửa FINAL theo hình.
+- Prompt mở session: “Đọc toàn bộ context v13, ưu tiên mục 93–99 và 80–83. Ch1–49 FINAL, đang tạo ảnh tập 7. Ảnh 21 đã sinh riêng chưa duyệt, còn 22–35. Tạo từng ảnh riêng 16:9 khi tôi yêu cầu; không làm hàng loạt. Giữ tạo hình và bối cảnh theo mục 96. Không tự làm gì khi chỉ đọc context.”
+
+## 99. NGUYÊN VĂN 7 CHƯƠNG FINAL TẬP 7 (Ch43–49)
+
+Nguồn: 7 file MD FINAL đã bàn giao ngày 02/12/2026. Bảo lưu nguyên văn, không sửa trong lần cập nhật context này.
+
+### 99.1. `CHUONG-0043-FINAL.md`
+
+```markdown
+# Chương 43: Tiếng gọi trong đêm
+
+Từ Hoài không cúi xuống nhặt những mảnh sứ dưới chân.
+
+Lão nhân đứng trước cửa sổ, lắng nghe động tĩnh từ sâu bên dưới khu nhà đá.
+
+Một lúc lâu sau, tiếng xiềng xích lại vang lên.
+
+Tuy nhiên, âm thanh mà ông đang chờ đợi không xuất hiện lần thứ hai.
+
+Từ Hoài quay người, vội vàng lấy chiếc đèn dầu trên bàn rồi bước ra ngoài.
+
+Gió đêm thổi dọc hành lang.
+
+Hai người áo xám đang đứng trước một cánh cửa đá. Thấy Từ Hoài đi tới, một người lập tức đưa tay ngăn lại.
+
+— Từ tiên sinh, đã muộn rồi.
+
+— Bên dưới vừa xảy ra chuyện gì?
+
+— Chỉ là động tĩnh như thường lệ.
+
+Từ Hoài nhìn thẳng vào mắt người vừa trả lời.
+
+— Có ai xuống đó chưa?
+
+— La quản sự đã căn dặn, đêm nay không được mở cửa nếu không có lệnh của ngài ấy.
+
+— Nếu người bên dưới xảy ra chuyện, các ngươi có chịu trách nhiệm được không?
+
+Hai người áo xám nhìn nhau.
+
+Một người tỏ ra do dự, nhưng cuối cùng vẫn không tránh đường.
+
+Từ Hoài siết chặt chiếc đèn trong tay.
+
+Trước đây, ông vẫn có thể xuống kiểm tra những căn phòng bên dưới vào bất kỳ thời điểm nào.
+
+Xem ra sau chuyện Chu Bình biến mất, ngay cả chút quyền hạn còn lại của ông cũng đã bị thu hồi.
+
+— Được. Vậy các ngươi cứ đứng đây.
+
+Từ Hoài quay lưng.
+
+Đi được vài bước, ông bỗng dừng lại.
+
+— Nếu bên dưới lại có người nói chuyện, hãy đến báo cho ta.
+
+Người áo xám ngạc nhiên.
+
+— Nói chuyện?
+
+Từ Hoài không giải thích.
+
+Ông trở về căn phòng của mình, đóng cửa lại.
+
+Cuốn sổ cũ vẫn nằm trên bàn.
+
+Lão nhân ngồi xuống, lật từng trang giấy đã ố vàng.
+
+Đến một trang có ghi chép về những lần thử thuốc đầu tiên, bàn tay ông chậm rãi dừng lại.
+
+Có những chuyện tưởng chừng đã bị chôn vùi cùng năm tháng.
+
+Có những người mà ông từng cho rằng sẽ không còn bất kỳ ai nhớ đến.
+
+Nhưng âm thanh vừa rồi đã khiến tất cả những ký ức ấy một lần nữa trở nên rõ ràng.
+
+Từ Hoài nhìn ngọn đèn dầu.
+
+— Lão Minh, nếu năm đó ta chịu nghe lời ông...
+
+Câu nói dừng giữa chừng.
+
+Lão nhân khép cuốn sổ lại.
+
+Bên ngoài, tiếng bước chân của những người tuần tra vẫn không ngừng vang lên.
+
+Đêm nay, ông biết mình sẽ không thể ngủ được.
+
+***
+
+Cách khu nhà đá nhiều sườn núi, bốn bóng người đang chậm rãi đi xuống một con đường đất.
+
+Ánh đèn mà họ nhìn thấy lúc trước đã gần hơn rất nhiều.
+
+Diệp Linh Khê đi đầu, thỉnh thoảng dùng đuôi thương gạt những bụi cỏ mọc chắn đường.
+
+Vãn Ninh đỡ Chu Bình.
+
+Tạ Hành Chu đi sau cùng, cánh tay phải vẫn được cố định trước ngực.
+
+Mỗi lần bước xuống một đoạn đường dốc, phần vai bị thương lại truyền đến một trận đau nhức.
+
+Chàng chưa từng cảm thấy một con đường xuống núi lại dài đến như vậy.
+
+— Phía trước có người.
+
+Diệp Linh Khê bất ngờ dừng bước.
+
+Hành Chu lập tức nhìn về phía nàng chỉ.
+
+Bên cạnh một căn nhà dựng bằng gỗ và đá, một lão nông đang cúi người thu những bó củi vào dưới mái hiên.
+
+Con chó nằm trước cửa nghe thấy động tĩnh, lập tức đứng lên sủa.
+
+Lão nông ngẩng đầu.
+
+Vừa nhìn thấy trường thương trong tay Diệp Linh Khê và thanh đao của Hành Chu, ông đã vội vàng lùi về phía cửa.
+
+— Các vị muốn tìm ai?
+
+Diệp Linh Khê hạ thấp trường thương.
+
+— Lão bá, chúng ta đi đường gặp nạn, có người bị thương. Không biết trong thôn có nơi nào cho khách qua đêm không?
+
+Lão nông nhìn Chu Bình.
+
+Sắc mặt tái nhợt cùng thân hình gầy gò của nam nhân khiến vẻ cảnh giác trên mặt ông giảm đi đôi chút.
+
+— Đi thêm một đoạn có quán trà. Chủ quán thỉnh thoảng cũng cho người đi đường nghỉ lại.
+
+— Đa tạ lão bá.
+
+Bốn người tiếp tục đi.
+
+Trước khi rời khỏi căn nhà, Hành Chu còn quay đầu nhìn con chó.
+
+Nó vẫn đang sủa.
+
+Chàng khẽ thở dài.
+
+— Đến chó dưới núi cũng có sức hơn ta.
+
+Diệp Linh Khê liếc sang.
+
+— Ngươi còn sức nói chuyện, xem ra chưa đến mức đó.
+
+— Ta đang cố giữ lại chút thể diện cuối cùng.
+
+Vãn Ninh không nhịn được, khẽ lắc đầu.
+
+Quán trà nằm ở cuối con đường, phía trước treo một ngọn đèn lồng đã cũ.
+
+Chủ quán là một phụ nhân trung niên.
+
+Ban đầu, bà không muốn tiếp nhận bốn vị khách mang theo binh khí, nhất là khi nhìn thấy vết máu trên quần áo của Hành Chu.
+
+Sau khi Vãn Ninh giải thích rằng họ gặp nạn trên đường núi và trả trước tiền nghỉ, phụ nhân mới dẫn họ đến một gian nhà nhỏ phía sau.
+
+Trong phòng chỉ có hai chiếc giường, một chiếc bàn và vài tấm chăn cũ.
+
+Đối với bốn người vừa thoát khỏi Hắc Thạch Cốc, nơi này đã chẳng khác gì một khách điếm thượng hạng.
+
+Vãn Ninh giúp Chu Bình nằm xuống trước.
+
+Diệp Linh Khê đi lấy nước nóng.
+
+Hành Chu đặt thanh đao cạnh giường, vừa định ngồi xuống thì nghe Vãn Ninh gọi.
+
+— Cởi áo ra.
+
+Chàng ngẩng đầu.
+
+— Nhị sư tỷ, chuyện này...
+
+— Ta muốn xem lại thương thế của ngươi.
+
+— À.
+
+Hành Chu ngoan ngoãn ngồi xuống.
+
+Vãn Ninh tháo lớp vải cố định cánh tay, cẩn thận kiểm tra phần vai.
+
+Sau khi rời khỏi hang đá, vết sưng đã lan rộng hơn.
+
+Nàng dùng tay ấn nhẹ vào một vị trí.
+
+Hành Chu lập tức hít vào một hơi lạnh.
+
+— Đau?
+
+— Không đau.
+
+Vãn Ninh lại ấn nhẹ.
+
+— Đau! Đau!
+
+Diệp Linh Khê vừa mang nước vào, nghe thấy tiếng kêu liền bật cười.
+
+— Vị đại hiệp từng dám cản đường La quản sự đâu rồi?
+
+Hành Chu nghiêm túc đáp:
+
+— Vị đại hiệp ấy đã chết trên đường xuống núi. Bây giờ trước mặt ngươi chỉ còn một bệnh nhân đáng thương.
+
+Vãn Ninh không để ý tới hai người.
+
+Nàng kiểm tra thêm phần ngực và lưng, sau đó thay lớp vải cố định cánh tay.
+
+— Chưa thể xác định xương vai có bị tổn thương hay không. Mấy ngày tới không được vận lực bằng tay phải.
+
+Hành Chu gật đầu.
+
+— Còn luyện đao?
+
+— Không được.
+
+— Luyện thể?
+
+— Không được.
+
+— Ăn cơm?
+
+Vãn Ninh nhìn chàng.
+
+— Nếu ngươi không muốn ăn, ta cũng không phản đối.
+
+Hành Chu lập tức im lặng.
+
+Sau khi xử lý thương thế, ba người lấy những vật phẩm mang ra khỏi Hắc Thạch Cốc đặt lên bàn.
+
+Một phần lương thực đã bị nước làm hỏng.
+
+Một số dược liệu phải bỏ đi.
+
+May mắn là hai vật chứa mẫu thuốc không bị vỡ. Tuy nhiên, lớp vải bên ngoài đã thấm nước, Vãn Ninh chưa dám chắc chất lượng mẫu bên trong có bị ảnh hưởng hay không.
+
+Những tờ giấy lấy từ hang đá cũng còn nguyên phần lớn.
+
+Nàng trải chúng ra trên mặt bàn khô ráo.
+
+Hành Chu nhìn hàng chữ ghi về người thứ mười một.
+
+Chàng vẫn muốn biết người ấy là ai.
+
+Nhưng hiện tại, một người đang nằm trên giường còn chưa biết có thể sống đến ngày trở về nhà hay không.
+
+So với việc truy tìm một cái tên đã biến mất nhiều năm, cứu người trước mắt quan trọng hơn.
+
+— Chúng ta nghỉ lại đêm nay.
+
+Hành Chu nói.
+
+— Sáng mai hỏi đường về Bạch Lộ. Đưa Chu Bình rời xa vùng núi này trước đã.
+
+Diệp Linh Khê gật đầu.
+
+— Ta sẽ ra ngoài xem đường sá xung quanh.
+
+— Cẩn thận.
+
+— Biết rồi.
+
+Nàng cầm trường thương rời phòng.
+
+Vãn Ninh tiếp tục kiểm tra Chu Bình.
+
+Nam nhân đã ngủ, nhưng hơi thở vẫn không ổn định.
+
+Một lúc sau, Hành Chu đến bên cửa sổ.
+
+Bên ngoài là những căn nhà nhỏ với ánh đèn thưa thớt.
+
+Không có xiềng xích.
+
+Không có những căn phòng đá lạnh lẽo.
+
+Cũng không có tiếng người kêu la vì đau đớn.
+
+Chàng bỗng nhớ đến lời Chu Bình từng nói dưới lòng đất.
+
+Người ấy chỉ muốn trở thành tu sĩ để hai đứa con không phải sống khổ như mình.
+
+Một mong muốn rất bình thường.
+
+Vậy mà suýt chút nữa đã phải trả giá bằng cả mạng sống.
+
+Hành Chu cúi đầu nhìn bàn tay trái của mình.
+
+Trước đây, chàng muốn tu luyện để có thể tự do đi đến bất cứ nơi nào.
+
+Sau khi gia nhập Thanh Vân Tông, mong muốn ấy dần có thêm những điều khác.
+
+Bây giờ, chàng càng hiểu rõ một chuyện.
+
+Có những lúc, dù biết bản thân không đủ mạnh, con người vẫn không thể quay lưng bỏ đi.
+
+Nhưng nếu cứ mãi yếu đuối như hiện tại, một ngày nào đó, người nằm trên giường có thể sẽ là Vãn Ninh, Kỷ Thanh La hoặc một người nào khác mà chàng không muốn mất đi.
+
+Hành Chu khẽ nắm tay.
+
+Lần trở về này, chàng thật sự phải nghiêm túc tu luyện.
+
+Đúng lúc ấy, phía sau bất ngờ vang lên tiếng rên đau đớn.
+
+Vãn Ninh lập tức đứng dậy.
+
+— Chu Bình!
+
+Hành Chu quay người.
+
+Nam nhân đang nằm trên giường đột nhiên co quắp toàn thân.
+
+Chiếc chăn rơi xuống đất.
+
+Trên trán Chu Bình, từng giọt mồ hôi lớn không ngừng chảy ra.
+
+Nhưng khi Vãn Ninh chạm vào bàn tay người này, sắc mặt nàng lập tức thay đổi.
+
+Bàn tay ấy lạnh đến đáng sợ.
+
+**Hết chương 43.**
+```
+
+### 99.2. `CHUONG-0044-FINAL.md`
+
+```markdown
+# Chương 44: Một mạng người
+
+Hành Chu bước nhanh tới bên giường.
+
+— Nhị sư tỷ, có chuyện gì vậy?
+
+Vãn Ninh không trả lời ngay.
+
+Nàng đặt hai ngón tay lên cổ tay Chu Bình, sau đó kiểm tra vùng ngực.
+
+Khí huyết trong cơ thể nam nhân đang xuất hiện những biến động bất thường.
+
+Chu Bình cố gắng hít thở, nhưng mỗi lần lồng ngực nâng lên, vẻ đau đớn trên mặt lại càng rõ rệt.
+
+— Đừng cố ngồi dậy.
+
+Vãn Ninh nhẹ nhàng giữ vai người này.
+
+— Hành Chu, gọi chủ quán mang thêm nước nóng đến. Lấy giúp ta một ít vải sạch.
+
+Chàng lập tức đi ra ngoài.
+
+Khi trở về, Diệp Linh Khê cũng vừa bước vào phòng.
+
+Nhìn thấy tình trạng của Chu Bình, nàng vội đặt trường thương sang một bên.
+
+— Cần ta giúp gì?
+
+— Giữ người này nằm yên. Đừng dùng sức quá mạnh.
+
+Diệp Linh Khê làm theo.
+
+Vãn Ninh lấy ra những dược liệu còn sử dụng được, lựa chọn từng loại rất cẩn thận.
+
+Nàng không dám tùy tiện dùng thuốc bổ khí huyết.
+
+Vấn đề của Chu Bình không đơn giản là thiếu khí huyết.
+
+Kinh mạch từng chịu tổn thương nghiêm trọng. Nếu dùng dược lực quá mạnh, tình trạng có thể trở nên tồi tệ hơn.
+
+Hành Chu đứng bên cạnh, lần đầu tiên cảm thấy bàn tay cầm đao của mình hoàn toàn vô dụng.
+
+Chàng có thể liều mạng ngăn cản La quản sự.
+
+Nhưng trước cơn đau của Chu Bình, chàng chẳng biết phải làm gì ngoài việc đứng chờ.
+
+Một lúc sau, Chu Bình bất ngờ mở mắt.
+
+— Lão Mộc...
+
+Vãn Ninh cúi xuống.
+
+— Ngươi nói gì?
+
+Nam nhân thở dốc.
+
+— Đừng... đừng uống nữa...
+
+Bàn tay Chu Bình vô thức nắm lấy mép giường.
+
+— Đau lắm...
+
+Vãn Ninh khẽ siết môi.
+
+— Không có ai bắt ngươi uống thuốc nữa. Ngươi đã ra ngoài rồi.
+
+Không biết Chu Bình có nghe thấy hay không.
+
+Nam nhân vẫn liên tục nói những câu rời rạc.
+
+Hành Chu nhìn những vết sẹo trên cổ tay người này, trong lòng càng lúc càng nặng nề.
+
+Một người đã phải trải qua những gì mới có thể sợ hãi đến mức ấy ngay cả trong lúc mê man?
+
+Chàng quay sang những tờ giấy đang đặt trên bàn.
+
+— Nhị sư tỷ, trong ghi chép ở hang đá có phương pháp làm dịu khí huyết. Có thể dùng được không?
+
+Vãn Ninh ngẩng đầu.
+
+Nàng cũng đã nghĩ đến chuyện đó.
+
+— Mang những tờ giấy lại đây.
+
+Hành Chu cẩn thận lấy chúng tới.
+
+Vãn Ninh đọc nhanh những đoạn còn rõ chữ.
+
+Có những phương pháp nàng hiểu được.
+
+Cũng có những đoạn thiếu mất phần quan trọng.
+
+Nàng không dám thử những thứ chưa hoàn chỉnh, chỉ lựa chọn các ghi chép phù hợp với kiến thức mình đã học.
+
+Sau khi đối chiếu tình trạng của Chu Bình, Vãn Ninh quyết định sử dụng một phương pháp giúp làm dịu cơn đau và giảm sự kích động của khí huyết, không cố gắng cưỡng ép khai thông kinh mạch.
+
+Diệp Linh Khê tiếp tục giúp nàng.
+
+Thời gian chậm rãi trôi qua.
+
+Bên ngoài, tiếng người nói chuyện trong quán trà đã hoàn toàn biến mất.
+
+Chủ quán mang đến một chậu nước cuối cùng rồi trở về nghỉ ngơi.
+
+Mãi đến gần nửa đêm, thân thể Chu Bình mới dần thả lỏng.
+
+Hơi thở tuy vẫn yếu nhưng không còn gấp gáp như trước.
+
+Vãn Ninh ngồi xuống ghế, đưa tay lau mồ hôi trên trán.
+
+Hành Chu hỏi nhỏ:
+
+— Qua rồi sao?
+
+— Chỉ là tạm thời ổn định.
+
+Nàng nhìn Chu Bình.
+
+— Nếu tiếp tục phát tác, với những thứ ta đang có, chưa chắc lần nào cũng giúp được.
+
+Diệp Linh Khê cau mày.
+
+— Vậy phải tìm một luyện đan sư?
+
+— Trước hết cần một người có kinh nghiệm chữa trị tổn thương kinh mạch. Không phải luyện đan sư nào cũng giỏi việc này.
+
+Hành Chu trầm ngâm.
+
+— Nếu trở về Thanh Vân Tông thì sao?
+
+Vãn Ninh suy nghĩ rồi đáp:
+
+— Ít nhất trên núi có dược liệu và điều kiện để chăm sóc người bệnh tốt hơn nơi này. Ta cũng có thể hỏi Tam trưởng lão.
+
+Hành Chu nhìn Chu Bình.
+
+Nam nhân đã nhiều lần nói muốn về nhà.
+
+Nếu bây giờ đưa người ấy lên Thanh Vân Tông mà không báo cho gia đình, e rằng trong lòng Chu Bình cũng khó yên ổn.
+
+— Trước hết đến Bạch Lộ tìm người thân cho y. Sau đó mới quyết định.
+
+Vãn Ninh đồng ý.
+
+Diệp Linh Khê đứng lên.
+
+— Hai người nghỉ đi. Ta canh cửa trước.
+
+Hành Chu lập tức nói:
+
+— Ta canh nửa đêm sau.
+
+Vãn Ninh quay sang.
+
+— Ngươi ngủ cả đêm.
+
+— Nhị sư tỷ, ta cũng là một tu sĩ.
+
+— Là tu sĩ bị thương.
+
+— Nhưng...
+
+— Nếu ngươi muốn sáng mai ta phải chăm sóc hai bệnh nhân cùng lúc, cứ việc thức.
+
+Hành Chu suy nghĩ một lát.
+
+Sau đó ngoan ngoãn nằm xuống chiếc giường còn lại.
+
+Diệp Linh Khê cười đến mức phải quay mặt đi.
+
+***
+
+Gần sáng, Hành Chu tỉnh giấc vì đau vai.
+
+Chàng mở mắt.
+
+Ngọn đèn trên bàn đã tắt.
+
+Ánh sáng nhàn nhạt từ bên ngoài chiếu vào căn phòng.
+
+Vãn Ninh đang ngồi bên giường Chu Bình, đầu hơi cúi xuống.
+
+Nàng đã ngủ thiếp đi trong tư thế ấy.
+
+Hành Chu nhẹ nhàng ngồi dậy.
+
+Chàng lấy tấm chăn trên giường của mình, dùng tay trái khoác lên vai nàng.
+
+Vãn Ninh khẽ động đậy.
+
+Hành Chu lập tức dừng tay.
+
+May mắn là nàng không tỉnh lại.
+
+Chàng nhìn gương mặt có phần mệt mỏi của nhị sư tỷ.
+
+Từ khi xuống núi, Vãn Ninh đã nhiều lần phải chăm sóc thương thế cho chàng.
+
+Lần này lại vì một người xa lạ mà thức gần như suốt đêm.
+
+Hành Chu bỗng cảm thấy có chút áy náy.
+
+Chàng luôn nói muốn bảo vệ những người bên cạnh.
+
+Nhưng phần lớn thời gian gần đây, người được chăm sóc lại chính là mình.
+
+Cửa phòng khẽ mở.
+
+Diệp Linh Khê bước vào, mang theo một ít thức ăn.
+
+Nhìn thấy tấm chăn trên vai Vãn Ninh, nàng khẽ nhướng mày.
+
+Hành Chu đưa ngón tay lên môi.
+
+Diệp Linh Khê đặt thức ăn xuống bàn rồi hạ giọng.
+
+— Không ngờ ngươi cũng có lúc biết chăm sóc người khác.
+
+— Ta vốn là một người rất chu đáo.
+
+— Vậy sau này nhớ trả tiền cơm cho ta.
+
+Hành Chu nhìn những chiếc bánh trên bàn.
+
+— Ta thu hồi câu vừa rồi có được không?
+
+Diệp Linh Khê suýt bật cười thành tiếng.
+
+Đúng lúc đó, Chu Bình mở mắt.
+
+Nam nhân nhìn quanh căn phòng, vẻ mặt có chút hoang mang.
+
+— Đây là đâu?
+
+Hành Chu bước tới.
+
+— Một nơi có cơm ăn, có giường ngủ, không có người bắt ngươi uống thuốc.
+
+Chu Bình ngẩn người.
+
+Ký ức đêm qua dần trở lại.
+
+— Ta lại làm phiền các vị rồi.
+
+— Đúng là có một chút.
+
+Hành Chu kéo ghế ngồi xuống.
+
+— Cho nên ngươi phải cố sống. Nếu chết giữa đường, ta biết tìm ai đòi tiền công?
+
+Chu Bình nhìn chàng.
+
+Một lúc lâu sau, nam nhân mới gật đầu.
+
+— Ta sẽ cố.
+
+Không lâu sau, Vãn Ninh cũng tỉnh lại.
+
+Sau khi ăn sáng, Diệp Linh Khê hỏi được từ chủ quán rằng nơi này là một thôn nhỏ nằm trên con đường dành cho những người thu hái dược liệu trong vùng núi.
+
+Muốn đến Bạch Lộ, trước tiên phải men theo đường phía tây tới một nơi có xe chở hàng qua lại.
+
+Nếu đi bộ với tình trạng của Chu Bình, hành trình sẽ rất chậm.
+
+Chủ quán giới thiệu một người đánh xe thường vận chuyển củi và lương thực giữa các thôn.
+
+Hành Chu trả tiền thuê xe.
+
+Họ chuẩn bị rời đi.
+
+Tuy nhiên, ngay khi Diệp Linh Khê bước ra phía trước quán trà, nàng đột nhiên quay trở lại.
+
+Vẻ mặt không còn thoải mái như lúc sáng.
+
+— Hành Chu.
+
+— Có chuyện gì?
+
+— Có hai tu sĩ vừa vào thôn.
+
+Chàng đặt chiếc bánh đang ăn xuống.
+
+Diệp Linh Khê nói tiếp:
+
+— Cả hai đều mặc áo xám.
+
+**Hết chương 44.**
+```
+
+### 99.3. `CHUONG-0045-FINAL.md`
+
+```markdown
+# Chương 45: Cái giá của một lời nói dối
+
+Hành Chu lập tức đứng dậy.
+
+Chàng đi đến bên cửa sổ, nhìn qua khe hở giữa hai tấm ván.
+
+Hai nam nhân mặc áo xám đang đứng trước một căn nhà ở phía đối diện.
+
+Một người nói chuyện với dân làng.
+
+Người còn lại quan sát những căn nhà dọc đường.
+
+Khoảng cách khá xa, Hành Chu không thể nghe rõ nội dung cuộc trò chuyện.
+
+Tuy nhiên, điều khiến chàng chú ý là trên thắt lưng của một người có treo một tấm thẻ kim loại nhỏ.
+
+Hành Chu từng nhìn thấy vật tương tự trên người La quản sự.
+
+— Chưa chắc là người của Hắc Thạch Cốc, nhưng không thể mạo hiểm.
+
+Chàng quay sang Vãn Ninh.
+
+— Chu Bình có thể di chuyển được không?
+
+— Có thể, nhưng phải tránh xóc nảy quá mạnh.
+
+Diệp Linh Khê nói:
+
+— Xe đã chuẩn bị ở phía sau. Nếu đi ngay bây giờ, chúng ta có thể tránh mặt hai người kia.
+
+Hành Chu không lập tức đồng ý.
+
+Con đường phía sau quán trà tuy có thể dẫn ra ngoài thôn, nhưng chiếc xe chở bốn người không thể chạy nhanh trên đường núi.
+
+Nếu hai nam nhân kia thực sự đến tìm họ, chỉ cần hỏi chủ quán vài câu là có thể biết hướng truy đuổi.
+
+Hơn nữa, Chu Bình hiện tại không chịu nổi một lần chạy trốn như hôm qua.
+
+Hành Chu suy nghĩ hồi lâu.
+
+— Diệp cô nương, lúc đi hỏi đường, ngươi có nhìn thấy nơi nào đang có nhiều người chuẩn bị rời thôn không?
+
+— Có một nhóm người thu hái dược liệu ở đầu đường phía tây. Họ định mang thuốc xuống núi bán.
+
+— Khoảng bao nhiêu người?
+
+— Hơn mười người.
+
+Hành Chu khẽ gật đầu.
+
+Chàng bước ra ngoài tìm người đánh xe.
+
+Đó là một nam nhân khoảng bốn mươi tuổi, thân hình khỏe mạnh, nước da sạm đen vì thường xuyên đi lại dưới nắng.
+
+Hành Chu hỏi:
+
+— Đại thúc, bình thường ngươi có đi cùng những người thu hái dược liệu không?
+
+— Thỉnh thoảng có. Đường núi đi một mình cũng không an toàn.
+
+— Hôm nay chúng ta đi cùng họ được chứ?
+
+Người đánh xe gật đầu.
+
+— Nếu các vị không vội thì được.
+
+— Vậy phiền đại thúc.
+
+Hành Chu đưa thêm một ít tiền.
+
+— Còn một chuyện. Người bệnh đi cùng chúng ta không tiện gặp người lạ. Lát nữa xin đại thúc đừng nói nhiều về bệnh tình của y.
+
+Người đánh xe vui vẻ nhận lời.
+
+Hành Chu trở lại phòng.
+
+Vãn Ninh giúp Chu Bình thay lớp áo ngoài ẩm ướt bằng một bộ quần áo đơn giản mua lại từ chủ quán.
+
+Sau đó, nàng dùng một tấm chăn che kín phần thân thể gầy yếu của nam nhân.
+
+Diệp Linh Khê cùng nàng đỡ Chu Bình lên xe.
+
+Hành Chu đi bên cạnh.
+
+Khi chiếc xe tiến ra đầu đường phía tây, nhóm người thu hái dược liệu cũng vừa chuẩn bị xong.
+
+Người đánh xe vốn quen biết vài người trong số họ, chỉ nói mấy câu đã được đồng ý cho đi cùng.
+
+Hơn mười người, hai chiếc xe và mấy sọt dược liệu chậm rãi rời khỏi thôn.
+
+Hành Chu không ngừng quan sát phía sau.
+
+Mọi chuyện tưởng chừng đang diễn ra thuận lợi.
+
+Thế nhưng khi đoàn người đi tới một đoạn đường hẹp giữa hai sườn đất, phía sau bất ngờ truyền đến tiếng gọi.
+
+— Những người phía trước, dừng lại!
+
+Người đánh xe kéo dây cương.
+
+Hai nam nhân áo xám đã đuổi tới.
+
+Diệp Linh Khê khẽ đưa tay về phía trường thương.
+
+Hành Chu nhìn nàng, chậm rãi lắc đầu.
+
+Hai người áo xám bước đến trước đoàn người.
+
+Một người lấy từ trong ngực ra một tờ giấy.
+
+— Chúng ta đang tìm một tên trộm chạy vào vùng núi. Có ai nhìn thấy người lạ trong hai ngày gần đây không?
+
+Những người thu hái dược liệu nhìn nhau.
+
+Một lão nhân đáp:
+
+— Người lạ đi qua đây không ít. Không biết hai vị muốn tìm người nào?
+
+Nam nhân áo xám mở tờ giấy.
+
+Trên đó không có hình vẽ.
+
+Chỉ có vài dòng mô tả.
+
+— Nam nhân hơn ba mươi tuổi, thân thể gầy yếu, có thể đang bị thương.
+
+Hành Chu nghe xong, ánh mắt hơi lạnh đi.
+
+Tên trộm?
+
+Chu Bình bị giam giữ, bị ép uống thuốc, khó khăn lắm mới chạy thoát.
+
+Đến khi ra ngoài, ngay cả thân phận của người này cũng bị biến thành một kẻ phạm tội.
+
+Nam nhân áo xám nhìn về phía hai chiếc xe.
+
+— Trên xe chở gì?
+
+Người đánh xe vội đáp:
+
+— Một vị khách bị bệnh và hành lý của mấy người đi đường.
+
+— Bị bệnh?
+
+Nam nhân lập tức bước tới.
+
+Vãn Ninh ngồi cạnh Chu Bình, sắc mặt vẫn bình tĩnh.
+
+Hành Chu đứng chắn trước bánh xe.
+
+— Vị huynh đài này, ngươi muốn làm gì?
+
+Nam nhân áo xám nhìn thanh đao trong tay trái chàng.
+
+— Tránh ra. Ta muốn kiểm tra.
+
+Hành Chu cúi đầu nhìn tờ giấy.
+
+— Các ngươi là người của quan phủ?
+
+— Không phải.
+
+— Vậy là người của tông môn quản lý vùng này?
+
+Nam nhân cau mày.
+
+— Ngươi hỏi nhiều như vậy làm gì?
+
+Hành Chu thở dài.
+
+— Bởi vì ta đã trả tiền thuê xe. Nếu bất kỳ ai đi ngang cũng có thể lật đồ đạc lên kiểm tra, chẳng phải số tiền ấy của ta tiêu rất oan sao?
+
+Một vài người thu hái dược liệu bật cười.
+
+Nam nhân áo xám đặt tay lên chuôi kiếm.
+
+Tiếng cười lập tức biến mất.
+
+Diệp Linh Khê bước lên nửa bước.
+
+Nàng không rút thương, nhưng vị trí đứng vừa đủ để bảo vệ người đánh xe và Vãn Ninh.
+
+Người áo xám còn lại quan sát ba người.
+
+Ánh mắt dừng trên cánh tay bị thương của Hành Chu, sau đó chuyển sang trường thương của Diệp Linh Khê.
+
+— Các ngươi từ đâu đến?
+
+Hành Chu đáp:
+
+— Trong núi.
+
+— Đến đó làm gì?
+
+— Kiếm tiền.
+
+— Tại sao bị thương?
+
+Hành Chu nâng cánh tay đang được cố định lên một chút.
+
+Vẻ đau đớn trên gương mặt chàng hoàn toàn không cần giả vờ.
+
+— Gặp một kẻ rất hung dữ. Đánh không lại nên chạy.
+
+Nam nhân nhìn chàng đầy nghi ngờ.
+
+Hành Chu nói tiếp:
+
+— Ta khuyên hai vị cũng nên cẩn thận. Trong vùng núi này có những kẻ không nói đạo lý. Vừa gặp mặt đã muốn động thủ, chẳng khác gì hai vị bây giờ.
+
+Sắc mặt đối phương lập tức trở nên khó coi.
+
+Đúng lúc ấy, Chu Bình trên xe bất ngờ ho dữ dội.
+
+Vãn Ninh vội đỡ người này ngồi nghiêng sang một bên.
+
+Nam nhân áo xám nhìn thấy gương mặt gầy gò của Chu Bình, lập tức đưa tay định kéo tấm chăn xuống.
+
+Vãn Ninh lạnh lùng nói:
+
+— Dừng tay.
+
+— Ngươi dám cản ta?
+
+— Người này bị tổn thương kinh mạch. Nếu ngươi làm bệnh tình phát tác, ngươi có biết chữa trị không?
+
+Nam nhân hơi khựng lại.
+
+Hành Chu nhân cơ hội bước tới.
+
+— Nếu hai vị muốn bắt người, ít nhất cũng phải nói tên người muốn bắt. Trộm thứ gì, ở đâu, của ai? Chẳng lẽ chỉ cần gầy yếu và bị thương đều là tên trộm mà các ngươi đang tìm?
+
+Những người thu hái dược liệu bắt đầu xì xào.
+
+Một nam nhân trẻ nói nhỏ:
+
+— Phải đó. Trong núi này thiếu gì người bị thương.
+
+Người áo xám siết chặt chuôi kiếm.
+
+Nếu chỉ có bốn người Hành Chu ở đây, có lẽ đối phương đã không cần nói thêm bất kỳ lời nào.
+
+Nhưng hiện tại còn hơn mười người khác.
+
+Một cuộc xung đột công khai không chỉ khiến họ khó bắt người, mà còn có thể làm lộ những chuyện vốn cần được giữ kín.
+
+Người áo xám thứ hai kéo nhẹ đồng bạn.
+
+— Đi thôi.
+
+— Nhưng...
+
+— Chúng ta còn phải kiểm tra những con đường khác.
+
+Hai người nhìn Hành Chu thêm một lần rồi quay lưng rời đi.
+
+Chàng vẫn đứng yên cho đến khi bóng họ khuất sau khúc quanh.
+
+Người đánh xe lau mồ hôi.
+
+— Các vị, vừa rồi thật sự dọa chết ta.
+
+Hành Chu mỉm cười.
+
+— Đại thúc yên tâm. Chúng ta không phải kẻ xấu.
+
+Nam nhân nhìn thanh đao của chàng, lại nhìn trường thương của Diệp Linh Khê.
+
+Ông miễn cưỡng gật đầu.
+
+— Ta cũng hy vọng như vậy.
+
+***
+
+Khi đoàn người tiếp tục lên đường, Diệp Linh Khê mới đến bên Hành Chu.
+
+— Ngươi thực sự cho rằng bọn họ sẽ bỏ qua?
+
+— Không.
+
+Hành Chu trả lời rất nhanh.
+
+— Nếu họ nhận ra chúng ta, nhất định sẽ tìm người tới. Vừa rồi chỉ là không muốn động thủ trước mặt quá nhiều người.
+
+— Vậy tiếp theo làm thế nào?
+
+— Đi cùng đoàn đến nơi có nhiều người qua lại hơn. Sau đó đổi xe, chọn đường về Bạch Lộ.
+
+Diệp Linh Khê nhìn chàng.
+
+— Lần này ngươi không định đánh?
+
+Hành Chu cúi đầu nhìn cánh tay phải.
+
+— Ta hiện tại ngay cả ăn cơm cũng phải dùng tay trái. Nếu còn tìm người đánh nhau, chẳng phải sẽ khiến nhị sư tỷ tức chết sao?
+
+Diệp Linh Khê cười nhẹ.
+
+— Xem ra ngươi cũng biết sợ.
+
+Hành Chu nhìn về phía trước.
+
+— Sợ chứ.
+
+Nụ cười trên mặt chàng dần biến mất.
+
+— Trên xe còn có một người chưa chắc chịu nổi thêm một trận chiến. Nếu có thể tránh được, tại sao phải đánh?
+
+Diệp Linh Khê im lặng trong chốc lát.
+
+Nàng từng gặp rất nhiều tu sĩ.
+
+Có người gặp chuyện nguy hiểm lập tức bỏ rơi đồng bạn.
+
+Cũng có người vì thể diện mà kéo tất cả những người bên cạnh vào chỗ chết.
+
+Tạ Hành Chu dường như không thuộc về bất kỳ loại nào trong số đó.
+
+Chàng có thể cười đùa khi bị người khác coi thường.
+
+Cũng có thể đứng chắn trước một đối thủ mạnh hơn mình khi không còn lựa chọn nào khác.
+
+Diệp Linh Khê bỗng lên tiếng:
+
+— Tạ Hành Chu.
+
+— Sao vậy?
+
+— Ngươi nợ ta một bữa rượu.
+
+Chàng ngẩn người.
+
+— Ta lại nợ ngươi từ bao giờ?
+
+— Từ lúc ta kéo ngươi lên khỏi dòng nước.
+
+Hành Chu suy nghĩ rất nghiêm túc.
+
+— Vậy có thể uống ở Thanh Vân Tông không? Rượu của Tam trưởng lão không cần ta bỏ tiền mua.
+
+Diệp Linh Khê bật cười.
+
+— Được. Nhớ lời ngươi nói.
+
+Chiếc xe chậm rãi tiến về phía trước.
+
+Phía xa, con đường núi dần mở rộng.
+
+Lần đầu tiên kể từ khi rời khỏi Hắc Thạch Cốc, họ nhìn thấy những đoàn người đi lại đông đúc.
+
+Nhưng phía sau, trên một sườn núi khuất bóng cây, nam nhân áo xám vừa rời đi đang nhìn theo đoàn xe.
+
+Đồng bạn bên cạnh hỏi:
+
+— Có chắc là bọn họ không?
+
+Nam nhân trầm giọng đáp:
+
+— Một nữ tử dùng trường thương, một nam nhân bị thương ở tay phải, còn có một người bệnh.
+
+— Trùng hợp nhiều như vậy sao?
+
+Người kia không trả lời.
+
+Một lúc sau, đối phương quay người.
+
+— Về báo La quản sự.
+
+**Hết chương 45.**
+```
+
+### 99.4. `CHUONG-0046-FINAL.md`
+
+```markdown
+# Chương 46: Cha đã trở về
+
+Sau khi rời khỏi vùng núi, nhóm Hành Chu theo đoàn người thu hái dược liệu đến một nơi tập kết hàng hóa.
+
+Nơi này không lớn, nhưng mỗi ngày đều có xe chở dược liệu, củi và lương thực qua lại.
+
+Diệp Linh Khê đi hỏi đường.
+
+Vãn Ninh tranh thủ kiểm tra tình trạng của Chu Bình.
+
+Trải qua một đoạn đường khá dài, nam nhân đã mệt đến mức không còn muốn nói chuyện.
+
+May mắn là cơn đau dữ dội đêm qua chưa tái phát.
+
+Hành Chu trả tiền công cho người đánh xe, sau đó cùng Diệp Linh Khê tìm một chiếc xe khác đang chuẩn bị đi về hướng Bạch Lộ.
+
+Lần này, họ không lựa chọn con đường nhanh nhất.
+
+Diệp Linh Khê hỏi kỹ những người thường xuyên đi lại trong vùng, tìm được một tuyến đường vòng qua các thôn nhỏ, tránh phần đường gần Hắc Thạch Cốc.
+
+Họ nghỉ một đêm giữa đường.
+
+Sáng hôm sau lại tiếp tục khởi hành.
+
+Đến chiều ngày thứ hai kể từ khi rời quán trà, Chu Bình nhìn những cánh đồng phía xa, vẻ mặt bỗng trở nên kích động.
+
+Nam nhân chống tay muốn ngồi dậy.
+
+— Đến rồi... Sắp đến rồi!
+
+Vãn Ninh vội đỡ người này.
+
+— Ngươi nhận ra đường?
+
+Chu Bình gật đầu liên tục.
+
+— Đi qua cây cầu phía trước, sau đó rẽ về bên phải. Thôn của ta nằm ở đó.
+
+Giọng nam nhân run lên.
+
+Hành Chu nhìn theo hướng tay Chu Bình chỉ.
+
+Giữa những cánh đồng đã ngả màu vàng nhạt là một con đường nhỏ dẫn về phía vài chục căn nhà.
+
+Khói bếp bay lên trong ánh chiều tà.
+
+Có người đang dắt trâu trở về.
+
+Vài đứa trẻ chạy dọc bờ ruộng, tiếng cười vang lên từ rất xa.
+
+Chu Bình nhìn cảnh tượng ấy đến ngẩn người.
+
+Hành Chu hỏi:
+
+— Ngươi rời nhà bao lâu rồi?
+
+Nam nhân cố gắng suy nghĩ.
+
+— Ta không nhớ rõ nữa. Lúc rời đi, ruộng vẫn còn xanh.
+
+Trong những căn phòng dưới lòng đất, Chu Bình không thể nhìn thấy mặt trời.
+
+Có những ngày người này tỉnh lại rồi lại mê man vì đau đớn.
+
+Dần dần, ngay cả thời gian cũng trở thành một thứ mơ hồ.
+
+Chiếc xe tiến vào thôn.
+
+Một phụ nhân đang gánh nước bên đường bất ngờ dừng bước.
+
+Bà nhìn Chu Bình hồi lâu.
+
+— Chu Bình?
+
+Nam nhân quay đầu.
+
+— Thẩm tử...
+
+Chiếc đòn gánh trên vai phụ nhân suýt rơi xuống đất.
+
+— Trời đất! Ngươi còn sống sao?
+
+Chu Bình khẽ gật đầu.
+
+Phụ nhân lập tức bỏ cả hai thùng nước xuống, quay về phía những căn nhà gần đó gọi lớn.
+
+— Chu Bình trở về rồi!
+
+Tiếng gọi khiến nhiều người bước ra khỏi nhà.
+
+Có người kinh ngạc.
+
+Có người không dám tin.
+
+Một nam nhân lớn tuổi chạy tới cạnh xe.
+
+— Ngươi đi đâu vậy? Vợ ngươi đã nhờ người tìm khắp nơi!
+
+Chu Bình há miệng.
+
+Nam nhân muốn giải thích, nhưng vừa mở lời đã không thể kìm được nước mắt.
+
+Hành Chu nói với người đánh xe:
+
+— Phiền đại thúc đi thêm một đoạn nữa.
+
+Chu Bình chỉ đường đến một căn nhà nhỏ nằm gần cuối thôn.
+
+Trước sân có một hàng rào bằng tre.
+
+Một bé gái đang ngồi dưới mái hiên, chăm chú dùng dây cỏ buộc lại chiếc giỏ đã hỏng.
+
+Bên cạnh là một bé trai nhỏ hơn, đang nghịch mấy viên đá.
+
+Nghe tiếng bánh xe, bé gái ngẩng đầu.
+
+Ánh mắt đứa trẻ lướt qua Hành Chu, Diệp Linh Khê, rồi dừng lại trên người nam nhân được Vãn Ninh đỡ xuống.
+
+Chiếc giỏ rơi khỏi tay.
+
+Bé gái đứng bật dậy.
+
+— Cha?
+
+Chu Bình run rẩy đưa tay ra.
+
+— A Nguyệt...
+
+Bé gái lao tới.
+
+Vãn Ninh vội đưa tay ngăn lại, sợ đứa trẻ đâm vào thân thể đang bị thương của Chu Bình.
+
+Nhưng nam nhân đã chậm rãi quỳ xuống, dùng hết sức ôm lấy con gái.
+
+Bé trai đứng dưới mái hiên, nhìn một lúc lâu mới nhận ra người vừa trở về.
+
+Nó chạy tới, ôm lấy cánh tay cha.
+
+— Cha! Cha!
+
+Chu Bình cúi đầu.
+
+Hai vai không ngừng run rẩy.
+
+Từ trong nhà, một phụ nhân nghe tiếng gọi vội vàng chạy ra.
+
+Trên tay nàng còn cầm một mảnh vải đang may dở.
+
+Nhìn thấy nam nhân trước sân, phụ nhân đứng sững tại chỗ.
+
+Mảnh vải chậm rãi rơi xuống.
+
+Chu Bình ngẩng đầu.
+
+— Ta về rồi...
+
+Phụ nhân bước tới.
+
+Nàng muốn nói điều gì đó, nhưng môi run lên, cuối cùng chỉ có thể đưa tay chạm vào gương mặt gầy gò của chồng.
+
+— Sao ngươi lại thành ra thế này?
+
+Chu Bình cúi đầu.
+
+— Ta xin lỗi.
+
+Phụ nhân lắc đầu liên tục.
+
+— Về là được rồi.
+
+Nàng quỳ xuống bên cạnh chồng và hai đứa trẻ.
+
+— Về là được rồi...
+
+Hành Chu đứng bên chiếc xe, lặng lẽ nhìn gia đình nhỏ ấy.
+
+Chàng bỗng cảm thấy những vết thương trên người mình dường như cũng không còn đau đến mức khó chịu nữa.
+
+Diệp Linh Khê quay mặt sang một bên.
+
+Nàng nhìn những cánh đồng phía xa, rất lâu không nói gì.
+
+Vãn Ninh nhẹ nhàng bước tới.
+
+— Để Chu Bình vào nhà nghỉ trước đã. Thân thể y hiện tại không thể quỳ lâu như vậy.
+
+Phụ nhân lúc này mới nhận ra có khách.
+
+Nàng vội lau nước mắt.
+
+— Các vị là...
+
+Chu Bình nắm tay vợ.
+
+— Là ân nhân cứu mạng của ta.
+
+Phụ nhân lập tức định quỳ xuống.
+
+Hành Chu vội đưa tay trái ngăn lại.
+
+— Đại tẩu, đừng làm vậy. Cánh tay còn lại của ta mà bị thương nữa thì ngay cả bát cơm cũng không cầm nổi.
+
+Phụ nhân ngẩn người.
+
+Vãn Ninh khẽ mỉm cười.
+
+Không khí nặng nề trong sân nhờ vậy mà dịu đi đôi chút.
+
+***
+
+Bên trong căn nhà nhỏ, Chu Bình kể lại những chuyện đã xảy ra.
+
+Nam nhân không nói hết những đau đớn từng trải qua.
+
+Nhất là khi hai đứa trẻ còn ngồi bên cạnh.
+
+Nhưng chỉ những gì được kể ra cũng đủ khiến người vợ nhiều lần phải quay mặt lau nước mắt.
+
+Vãn Ninh giải thích rõ tình trạng hiện tại của Chu Bình.
+
+Nàng không giấu nguy cơ bệnh tình có thể phát tác trở lại.
+
+— Ta chưa thể chữa khỏi kinh mạch của y. Nếu tiếp tục ở đây mà không có người am hiểu dược lý chăm sóc, e rằng rất nguy hiểm.
+
+Phụ nhân lo lắng hỏi:
+
+— Vậy phải làm sao?
+
+Hành Chu đáp:
+
+— Chúng ta định trở về Thanh Vân Tông. Nếu Chu đại ca đồng ý, có thể đi cùng chúng ta lên núi tìm cách chữa trị.
+
+Chu Bình nhìn vợ con.
+
+Vừa mới trở về nhà, nam nhân thực sự không muốn rời đi lần nữa.
+
+Vãn Ninh hiểu được sự do dự ấy.
+
+— Ngươi không cần quyết định ngay. Đêm nay nghỉ ngơi trước. Ta sẽ xem lại tình trạng của ngươi.
+
+Phụ nhân nắm lấy tay chồng.
+
+— Chỉ cần có thể chữa được, chúng ta sẽ nghĩ cách.
+
+Chu Bình cúi đầu.
+
+— Ta đã không mang được đồng tiền nào về. Bây giờ còn phải...
+
+— Tiền có thể kiếm lại.
+
+Phụ nhân ngắt lời.
+
+— Người mà không còn, kiếm tiền để làm gì?
+
+Chu Bình nhìn nàng.
+
+Một lúc lâu sau, nam nhân khẽ gật đầu.
+
+Buổi tối, gia đình Chu Bình chuẩn bị một bữa cơm đơn giản để tiếp đãi ba người.
+
+Trên bàn có một đĩa rau, một bát canh và vài quả trứng.
+
+Phụ nhân liên tục nói lời xin lỗi vì không có gì ngon hơn.
+
+Hành Chu lại ăn rất vui vẻ.
+
+— Đại tẩu, món canh này ngon hơn thứ Tam trưởng lão từng nấu cho ta rất nhiều.
+
+Vãn Ninh hỏi:
+
+— Tam trưởng lão từng nấu canh cho ngươi?
+
+— Có.
+
+— Canh gì?
+
+Hành Chu đặt bát xuống, vẻ mặt nghiêm túc.
+
+— Đến bây giờ ta vẫn chưa xác định được.
+
+Diệp Linh Khê bật cười.
+
+Ngay cả Chu Bình cũng cười theo.
+
+Sau bữa cơm, bé gái A Nguyệt chạy vào phòng, lấy ra một túi vải nhỏ.
+
+Đứa trẻ đi tới trước mặt Hành Chu.
+
+— Đại ca ca, cái này cho huynh.
+
+Hành Chu mở túi.
+
+Bên trong có vài đồng tiền nhỏ.
+
+— Đây là gì?
+
+— Tiền muội để dành. Cha nói đại ca ca đã cứu cha, còn chưa trả tiền công.
+
+Hành Chu ngẩng đầu nhìn Chu Bình.
+
+Nam nhân có chút ngượng ngùng.
+
+Chàng cúi xuống trước mặt bé gái.
+
+— Muội có biết cứu một người tốn bao nhiêu tiền không?
+
+A Nguyệt lắc đầu.
+
+— Không biết.
+
+Hành Chu lấy một đồng tiền trong túi, sau đó buộc lại và trả cho đứa trẻ.
+
+— Một đồng là đủ rồi.
+
+A Nguyệt ngạc nhiên.
+
+— Thật sao?
+
+— Thật. Ta là người làm ăn rất có uy tín.
+
+Bé gái vui vẻ chạy về phía cha.
+
+Hành Chu nhìn đồng tiền trong lòng bàn tay.
+
+Đó có lẽ là khoản tiền công nhỏ nhất mà chàng từng nhận.
+
+Nhưng không hiểu vì sao, chàng lại cảm thấy khoản tiền này đáng giá hơn rất nhiều linh thạch.
+
+Vãn Ninh đứng cạnh cửa nhìn chàng.
+
+— Không phải ngươi luôn nói cứu người phải lấy tiền công sao?
+
+Hành Chu cất đồng tiền vào tay nải.
+
+— Ta đã lấy rồi.
+
+— Chỉ một đồng?
+
+Chàng mỉm cười.
+
+— Nhị sư tỷ, làm người không thể quá tham lam.
+
+Vãn Ninh nhìn chàng, khóe môi khẽ cong lên.
+
+Ánh trăng chiếu xuống khoảng sân nhỏ.
+
+Trong nhà, hai đứa trẻ vẫn quấn quýt bên cha, kể không ngừng những chuyện xảy ra trong thời gian qua.
+
+Diệp Linh Khê ngồi bên hàng rào, chậm rãi lau trường thương.
+
+Nàng nghe tiếng cười của gia đình Chu Bình, bàn tay bất giác dừng lại.
+
+Nhiều năm trước, khi phụ thân còn sống, nàng cũng từng có những buổi tối như vậy.
+
+Không cần nghĩ đến ngày mai sẽ đi đâu.
+
+Không cần lo lắng có đủ linh thạch mua thuốc hay không.
+
+Chỉ cần trở về nhà là có người chờ đợi.
+
+Diệp Linh Khê ngẩng đầu nhìn bầu trời.
+
+Nàng đã quen với cuộc sống một mình từ lâu.
+
+Nhưng đêm nay, cảm giác ấy dường như có chút khác biệt.
+
+Hành Chu bước ra sân.
+
+— Diệp cô nương.
+
+— Có chuyện gì?
+
+— Ngày mai chúng ta định tìm người ở Bạch Lộ giúp sắp xếp việc của Chu Bình. Sau đó sẽ trở về Thanh Vân Tông.
+
+Diệp Linh Khê gật đầu.
+
+— Ta biết.
+
+Chàng hỏi:
+
+— Ngươi định đi đâu?
+
+Nàng không lập tức trả lời.
+
+Trước đây, mỗi khi kết thúc một chuyến hộ tống, nàng đều tiếp tục tìm công việc mới.
+
+Nơi nào có thể kiếm được linh thạch, nàng sẽ đến nơi đó.
+
+Nhưng lần này, Diệp Linh Khê nhìn thanh trường thương trong tay, lại nghĩ đến lời hẹn uống rượu trên núi.
+
+Nàng khẽ mỉm cười.
+
+— Không phải ngươi còn nợ ta một bữa rượu sao?
+
+Hành Chu thở dài.
+
+— Trí nhớ của ngươi thật sự quá tốt.
+
+— Vậy ngươi định quỵt nợ?
+
+— Đương nhiên không.
+
+Chàng chỉ về phía xa.
+
+— Vậy thì đi cùng chúng ta lên núi một chuyến.
+
+Diệp Linh Khê nhìn chàng.
+
+— Được.
+
+**Hết chương 46.**
+```
+
+### 99.5. `CHUONG-0047-FINAL.md`
+
+```markdown
+# Chương 47: Khách đến Thanh Vân Tông
+
+Sáng hôm sau, Chu Bình quyết định đi cùng nhóm Hành Chu.
+
+Nam nhân đã bàn bạc với vợ suốt một buổi tối.
+
+Dù không nỡ rời xa hai đứa trẻ, Chu Bình cũng hiểu rằng nếu không tìm cách chữa trị, lần đoàn tụ này có thể chẳng kéo dài được bao lâu.
+
+Hành Chu không muốn cả gia đình tiếp tục sống trong lo sợ.
+
+Chàng đề nghị đưa họ đến Bạch Lộ trước, tìm một nơi tạm trú an toàn hơn trong thời gian Chu Bình dưỡng bệnh.
+
+Phụ nhân thu xếp một ít quần áo cùng những vật dụng cần thiết.
+
+A Nguyệt nắm tay em trai, ngoan ngoãn đứng bên cạnh.
+
+Trước khi rời nhà, Chu Bình quay đầu nhìn căn sân nhỏ rất lâu.
+
+Lần trước, nam nhân rời khỏi nơi này với hy vọng trở thành tu sĩ.
+
+Lần này, điều Chu Bình mong muốn chỉ đơn giản là có thể sống khỏe mạnh để trở về.
+
+***
+
+Đến Bạch Lộ, Hành Chu cùng Vãn Ninh tìm gặp Ngô Đại Hải.
+
+Nhìn thấy hai người trở lại, Ngô Đại Hải vô cùng ngạc nhiên.
+
+— Không phải các ngươi đã đi Hắc Thạch Cốc sao?
+
+Hành Chu chỉ vào cánh tay phải.
+
+— Vừa trở về. Thu hoạch không tệ, có thêm mấy vết thương.
+
+Ngô Đại Hải nhìn chàng, nhất thời không biết nên cười hay nên lo lắng.
+
+Vãn Ninh kể lại những gì họ tận mắt chứng kiến trong Hắc Thạch Cốc, bao gồm việc cứu Chu Bình và cuộc giao chiến với những người áo xám.
+
+Nàng không nhắc đến danh tính chưa xác định của người thứ mười một.
+
+Cũng không tùy tiện kể lại những bí mật liên quan đến Minh Trường Sinh.
+
+Ngô Đại Hải nghe xong, vẻ mặt trở nên nghiêm trọng.
+
+Ông quay sang Chu Bình.
+
+— Ngươi từng làm việc ở bến Bạch Lộ?
+
+— Phải.
+
+— Có nhớ ai đã giới thiệu ngươi đến vùng núi làm việc không?
+
+Chu Bình suy nghĩ một lúc.
+
+— Là một người thường xuyên đến tìm nhân công ở bến. Ta không biết tên thật của người đó.
+
+— Nếu gặp lại, ngươi có nhận ra không?
+
+— Có lẽ nhận ra được.
+
+Ngô Đại Hải gật đầu.
+
+Ông không tiếp tục hỏi sâu.
+
+Hành Chu nói:
+
+— Ngô đại ca, những người ở Hắc Thạch Cốc có thể vẫn đang tìm Chu Bình. Trước mắt, chúng ta muốn nhờ huynh giúp vợ con y tìm một nơi ở tạm.
+
+Ngô Đại Hải suy nghĩ hồi lâu.
+
+— Chuyện này ta có thể giúp. Nhưng nếu đối phương thực sự muốn tìm người, ở lại Bạch Lộ cũng chưa chắc an toàn.
+
+— Ta hiểu.
+
+Hành Chu nhìn về phía Chu Bình.
+
+— Sau khi lên núi, chúng ta sẽ nghĩ cách sắp xếp lâu dài. Không để gia đình y phải ở đây mãi.
+
+Ngô Đại Hải đồng ý.
+
+Ông tìm một chỗ nghỉ kín đáo thông qua những người mình tin tưởng, đồng thời căn dặn gia đình Chu Bình không nên tùy tiện kể lại chuyện trong cốc với người ngoài.
+
+Trước khi chia tay, Ngô Đại Hải giữ Hành Chu lại.
+
+— Từ sau chuyện kho hàng số mười bảy, ta vẫn nhờ người hỏi thăm những nhân công mất tích.
+
+Hành Chu hỏi:
+
+— Có phát hiện gì mới sao?
+
+— Những người từng đứng ra tuyển nhân công với giá cao gần đây ít xuất hiện hơn trước. Nhưng chưa có bằng chứng cho thấy tất cả bọn họ đều liên quan đến cùng một việc.
+
+Ngô Đại Hải hạ giọng.
+
+— Ngươi vừa cứu được một người, chưa chắc đối phương sẽ chịu bỏ qua. Lần này trở về núi, tốt nhất đừng vội xuống đây nữa.
+
+Hành Chu gật đầu.
+
+Chàng hiểu thiện ý của ông.
+
+Sau khi sắp xếp xong mọi chuyện, bốn người rời Bạch Lộ, hướng về Thanh Vân Tông.
+
+***
+
+Hành trình trở về chậm hơn rất nhiều so với lúc xuống núi.
+
+Chu Bình cần thường xuyên nghỉ ngơi.
+
+Hành Chu cũng chưa thể vận lực bình thường.
+
+Diệp Linh Khê gần như đảm nhiệm toàn bộ việc tìm đường và quan sát những khu vực nguy hiểm.
+
+Đến ngày thứ ba sau khi rời Bạch Lộ, từ phía xa, những dãy núi quen thuộc cuối cùng cũng xuất hiện trước mắt Hành Chu.
+
+Chàng nhìn con đường dẫn lên núi, vui mừng nói:
+
+— Về nhà rồi!
+
+Diệp Linh Khê ngẩng đầu.
+
+— Đây là nơi ngươi thường nhắc đến?
+
+— Phải.
+
+— Có bao nhiêu đệ tử?
+
+Hành Chu suy nghĩ.
+
+— Không nhiều.
+
+— Tông môn lớn đến mức nào?
+
+— Khá rộng.
+
+— Linh khí có dồi dào không?
+
+— Cái này còn tùy vào chỗ ngươi đứng.
+
+Diệp Linh Khê nhìn chàng đầy nghi ngờ.
+
+— Sao câu nào ngươi trả lời cũng khiến ta cảm thấy có vấn đề?
+
+Hành Chu nghiêm túc đáp:
+
+— Bởi vì ta không muốn ngươi có kỳ vọng quá cao.
+
+Vãn Ninh đi phía trước nghe vậy, quay đầu nhìn chàng.
+
+— Ngươi còn nói thêm nữa thì tối nay tự tìm chỗ ngủ.
+
+Hành Chu lập tức ngậm miệng.
+
+Do tình trạng của Chu Bình, bốn người mất khá nhiều thời gian mới đến được sơn môn.
+
+Diệp Linh Khê ngẩng đầu nhìn tấm biển Thanh Vân Tông.
+
+Nàng lại nhìn những bậc đá đã cũ và những công trình trên núi.
+
+Một lúc sau, nàng quay sang Hành Chu.
+
+— Khá rộng?
+
+Chàng gật đầu.
+
+— Ta đâu có nói là mới.
+
+Diệp Linh Khê bật cười.
+
+Đúng lúc ấy, một bóng dáng nhỏ bé xuất hiện trên con đường phía trước.
+
+A Thạch đang ôm một bó củi.
+
+Đứa trẻ nhìn thấy Hành Chu và Vãn Ninh, hai mắt lập tức sáng lên.
+
+— Tiểu sư huynh! Nhị sư tỷ!
+
+Bó củi bị đặt vội xuống bên đường.
+
+A Thạch chạy tới.
+
+Nhưng khi nhìn thấy cánh tay phải của Hành Chu, đứa trẻ bất ngờ dừng lại.
+
+— Tiểu sư huynh, huynh lại bị thương sao?
+
+Hành Chu thở dài.
+
+— Lần này chỉ bị thương một chút.
+
+A Thạch nhìn lớp vải cố định tay, rõ ràng không tin.
+
+Đứa trẻ lại nhìn Diệp Linh Khê và Chu Bình.
+
+Vãn Ninh nói:
+
+— A Thạch, giúp ta đi báo Tam trưởng lão. Có người bệnh cần được sắp xếp chỗ nghỉ.
+
+A Thạch lập tức gật đầu.
+
+— Đệ đi ngay!
+
+Đứa trẻ quay người chạy lên núi.
+
+Hành Chu nhìn bó củi nằm giữa đường.
+
+— Này, củi của ngươi!
+
+A Thạch không quay đầu.
+
+— Tiểu sư huynh nhặt giúp đệ nhé!
+
+Hành Chu nhìn cánh tay phải của mình, lại nhìn bó củi.
+
+— Ta vừa trở về đã phải làm việc rồi sao?
+
+Diệp Linh Khê cười đến cong cả mắt.
+
+Không lâu sau, một bóng dáng quen thuộc xuất hiện.
+
+Kỷ Thanh La từ phía trên bước xuống.
+
+Ánh mắt nàng lướt qua Vãn Ninh, sau đó dừng lại trên người Hành Chu.
+
+Chàng lập tức cảm thấy có chút không ổn.
+
+— Đại sư tỷ, đã lâu không gặp.
+
+Kỷ Thanh La nhìn cánh tay bị thương.
+
+— Ta nhớ trước khi xuống núi, ngươi vừa dưỡng thương xong.
+
+— Đúng vậy.
+
+— Ta còn đưa hộ giáp cho ngươi.
+
+— Ta vẫn mặc rất cẩn thận.
+
+— Vậy tại sao lại thành ra thế này?
+
+Hành Chu im lặng một lúc.
+
+— Bởi vì lần này đối phương đánh vào cả những chỗ hộ giáp không che được.
+
+Kỷ Thanh La nhìn chàng.
+
+Diệp Linh Khê đứng bên cạnh phải cố gắng nhịn cười.
+
+Vãn Ninh lên tiếng:
+
+— Đại sư tỷ, trước hết hãy giúp chúng ta sắp xếp cho người bệnh. Những chuyện khác lát nữa muội sẽ kể.
+
+Kỷ Thanh La chuyển ánh mắt sang Chu Bình.
+
+Sau khi quan sát tình trạng nam nhân, nàng gật đầu.
+
+— Đi theo ta.
+
+Hành Chu vội nói:
+
+— Còn vị này là Diệp Linh Khê, một bằng hữu chúng ta quen trên đường tới Hắc Thạch Cốc. Lần này nếu không có nàng giúp đỡ, e rằng chúng ta chưa chắc trở về được.
+
+Diệp Linh Khê chắp tay.
+
+— Diệp Linh Khê, tán tu. Lần đầu đến quý tông, xin được chỉ giáo.
+
+Kỷ Thanh La đáp lễ.
+
+— Kỷ Thanh La. Đa tạ Diệp cô nương đã giúp đỡ sư đệ và sư muội của ta.
+
+— Không cần khách khí.
+
+Diệp Linh Khê liếc sang Hành Chu.
+
+— Ta đến đây cũng vì có người còn nợ một bữa rượu.
+
+Kỷ Thanh La nhìn chàng.
+
+Hành Chu lập tức quay mặt sang nơi khác.
+
+— Hôm nay trời đẹp thật.
+
+***
+
+Chu Bình được đưa vào một gian phòng yên tĩnh.
+
+Vãn Ninh ở lại chăm sóc nam nhân.
+
+Kỷ Thanh La giúp thu xếp chỗ nghỉ cho Diệp Linh Khê.
+
+Tam trưởng lão đến kiểm tra tình trạng người bệnh sau khi nhận được tin từ A Thạch.
+
+Lão xem mạch Chu Bình hồi lâu.
+
+Vẻ mặt vốn có chút lười biếng thường ngày dần biến mất.
+
+— Kinh mạch của người này đã bị tổn thương nhiều lần.
+
+Vãn Ninh gật đầu.
+
+— Con đã thử giúp y ổn định khí huyết, nhưng chưa tìm được cách điều trị lâu dài.
+
+Tam trưởng lão buông cổ tay Chu Bình xuống.
+
+— Trước mắt cứ để y nghỉ ngơi. Đừng vội khai thông kinh mạch. Có những tổn thương không thể chữa bằng cách cưỡng ép linh lực đi qua.
+
+Hành Chu đứng cạnh cửa.
+
+— Trưởng lão, có hy vọng chữa khỏi không?
+
+Tam trưởng lão nhìn chàng.
+
+— Còn phải xem thêm. Lão phu không phải thần tiên, không thể nhìn một cái liền biết chắc kết quả.
+
+Hành Chu gật đầu.
+
+Ít nhất Tam trưởng lão không nói rằng đã hết cách.
+
+Sau khi thu xếp cho Chu Bình, mọi người chuyển sang một căn phòng khác.
+
+Vãn Ninh lấy hai mẫu thuốc cùng những ghi chép mang về từ hang đá.
+
+Hành Chu kể lại cuộc gặp với Từ Hoài.
+
+Khi nghe đến tên Minh Trường Sinh, Tam trưởng lão lập tức ngồi thẳng người.
+
+Lão chăm chú nghe từng lời.
+
+Đến lúc Hành Chu nhắc chuyện Minh Trường Sinh từng muốn ngừng thử thuốc, Tam trưởng lão chậm rãi đưa tay nhận lấy những tờ giấy đã ngả màu.
+
+Lão đọc rất lâu.
+
+Sau đó, lão đặt một mảnh giấy có ghi chép dược liệu xuống bàn.
+
+— Những chữ này...
+
+Vãn Ninh hỏi:
+
+— Trưởng lão nhận ra sao?
+
+Tam trưởng lão không trả lời ngay.
+
+Lão lấy một chiếc đèn, đưa tờ giấy đến gần ánh sáng hơn.
+
+Sau khi quan sát kỹ một đoạn ghi chép, lão mới lên tiếng:
+
+— Ta chưa thể xác định người viết toàn bộ những thứ này là ai.
+
+Lão chỉ vào một chữ nhỏ nằm bên lề.
+
+— Nhưng cách sửa phương thuốc ở chỗ này khiến ta nhớ đến một thói quen của Minh Trường Sinh.
+
+Căn phòng lập tức trở nên yên tĩnh.
+
+Hành Chu hỏi:
+
+— Thói quen gì?
+
+Tam trưởng lão nhìn những nét mực đã phai.
+
+— Mỗi khi chưa xác định được một loại dược liệu có gây hại hay không, ông ấy thường gạch một nét bên cạnh, tuyệt đối không cho phép người khác sử dụng trước khi kiểm tra lại.
+
+Lão ngẩng đầu.
+
+— Chỉ dựa vào điều đó không đủ để khẳng định đây là chữ của ông ấy. Nhưng ta muốn xem kỹ tất cả những thứ các ngươi mang về.
+
+Hành Chu lấy tờ danh sách từ tay nải.
+
+Khi nhìn thấy hàng chữ cuối cùng, Tam trưởng lão khẽ nhíu mày.
+
+— Người thứ mười một...
+
+Hành Chu quan sát vẻ mặt lão.
+
+— Trưởng lão từng nghe đến người này chưa?
+
+Tam trưởng lão lắc đầu.
+
+— Chưa.
+
+Lão nhìn chàng.
+
+— Trước khi Minh Trường Sinh rời Thanh Vân Tông, ta chưa từng nghe ông ấy nhắc đến việc đánh số người thử thuốc như thế này.
+
+Hành Chu không khỏi thất vọng.
+
+Nhưng Tam trưởng lão vẫn tiếp tục đọc.
+
+Một lúc sau, lão đưa mắt nhìn Vãn Ninh.
+
+— Nha đầu, ngươi nói Chu Bình từng uống thuốc để trở thành tu sĩ?
+
+— Phải.
+
+— Vậy sáng mai, mang những thứ cần thiết đến đây. Ta muốn cùng ngươi kiểm tra lại kinh mạch của người này.
+
+Vãn Ninh gật đầu.
+
+Tam trưởng lão chậm rãi đứng lên.
+
+Trước khi rời phòng, lão nhìn những tờ giấy trên bàn thêm một lần.
+
+Ánh mắt trở nên phức tạp.
+
+— Nếu Minh Trường Sinh thực sự đã tìm ra cách chữa trị cho những người từng bị thử thuốc, có lẽ trong những thứ ông ấy để lại trên núi vẫn còn manh mối.
+
+Hành Chu lập tức ngẩng đầu.
+
+— Ông ấy còn để lại thứ gì khác sao?
+
+Tam trưởng lão im lặng trong chốc lát.
+
+— Có một nơi đã lâu không mở cửa.
+
+**Hết chương 47.**
+```
+
+### 99.6. `CHUONG-0048-FINAL.md`
+
+```markdown
+# Chương 48: Nhát đao không cần vung lên
+
+Sáng hôm sau, Tam trưởng lão không lập tức dẫn Hành Chu đi tìm những vật Minh Trường Sinh để lại.
+
+Lão cùng Vãn Ninh đến kiểm tra Chu Bình trước.
+
+Sau một buổi sáng, hai người thống nhất rằng cần tiếp tục theo dõi tình trạng kinh mạch của nam nhân trong những ngày tới.
+
+Mục tiêu trước mắt là giảm số lần phát tác, giúp Chu Bình ăn uống và nghỉ ngơi bình thường hơn.
+
+Việc khôi phục hoàn toàn vẫn còn quá xa.
+
+Tam trưởng lão cũng kiểm tra lại vai phải của Hành Chu.
+
+Lão bảo chàng thử cử động vài ngón tay, sau đó cẩn thận xem xét những vị trí bị sưng.
+
+— May mà ngươi không cố vung đao thêm lần nào.
+
+Hành Chu lập tức chỉ sang Vãn Ninh.
+
+— Nhị sư tỷ cấm con luyện đao.
+
+— Nha đầu làm đúng.
+
+Tam trưởng lão vuốt râu.
+
+— Trước mắt không thấy dấu hiệu xương bị lệch nghiêm trọng. Nhưng phần vai vẫn cần dưỡng thương. Nếu ngươi không muốn sau này cầm đao mà tay run như lão già bảy tám mươi tuổi, tốt nhất hãy nghe lời.
+
+Hành Chu gật đầu liên tục.
+
+— Vậy con được nghỉ bao lâu?
+
+— Nghỉ cho đến khi có thể tự mặc áo mà không kêu đau.
+
+Chàng suy nghĩ.
+
+— Điều kiện này xem ra không dễ đạt được.
+
+***
+
+Những ngày tiếp theo, Thanh Vân Tông dần trở lại nhịp sống thường ngày.
+
+Chu Bình được sắp xếp nghỉ ngơi trong phòng.
+
+Vãn Ninh dành phần lớn thời gian nghiên cứu những ghi chép mang về từ hang đá.
+
+Kỷ Thanh La vẫn luyện kiếm và chăm sóc những công việc trên núi.
+
+Diệp Linh Khê dự định ở lại vài ngày, một phần để nghỉ ngơi, một phần vì nàng cũng muốn sửa lại trường thương đã bị cong.
+
+Còn Hành Chu, sau nhiều lần bị Vãn Ninh nhắc nhở, cuối cùng cũng chấp nhận không động đến thanh đao.
+
+Tuy nhiên, không luyện đao không có nghĩa là chàng không thể suy nghĩ về đao pháp.
+
+Một buổi sáng, Hành Chu ngồi dưới mái hiên, trước mặt đặt vài tờ giấy cũ.
+
+Trên đó là những hình vẽ đơn giản về cách đứng, vị trí bàn chân và hướng chuyển động của thân thể.
+
+A Thạch đi ngang qua, tò mò ngồi xuống.
+
+— Tiểu sư huynh đang vẽ gì vậy?
+
+— Đao pháp.
+
+Đứa trẻ nhìn những đường nét xiêu vẹo trên giấy.
+
+— Đệ tưởng huynh đang vẽ người bị ngã.
+
+Hành Chu cúi đầu nhìn lại.
+
+Chàng im lặng hồi lâu.
+
+— Ngươi nói cũng có lý.
+
+A Thạch cười khúc khích.
+
+Sau khi đứa trẻ rời đi, Hành Chu tiếp tục nhìn những hình vẽ của mình.
+
+Chàng đang nhớ lại trận chiến với La quản sự.
+
+Lúc đó, đối phương không chỉ mạnh hơn về lực lượng mà còn có tốc độ rất nhanh.
+
+Nhiều lần Hành Chu vừa hoàn thành một nhát đao, La quản sự đã tìm được cơ hội phản kích.
+
+Chàng từng nghĩ nguyên nhân là do mình chưa đủ nhanh.
+
+Nhưng khi bình tĩnh nhớ lại, Hành Chu nhận ra có những động tác ngay từ đầu đã không cần thiết.
+
+Có một lần, chàng nhìn thấy kiếm của La quản sự từ bên phải đánh tới.
+
+Hành Chu lập tức xoay người, vận toàn bộ lực lượng chém ngang.
+
+Nhát đao ấy quả thực đủ mạnh.
+
+Nhưng sau khi đối phương thu kiếm tránh đi, chàng lại mất thêm một khoảng thời gian để đưa đao trở về vị trí có thể phòng thủ.
+
+Chính khoảng thời gian đó đã khiến chàng không kịp tránh cú đá vào ngực.
+
+Nếu khi ấy không chém mạnh đến vậy thì sao?
+
+Nếu chỉ dịch chuyển thân thể, dùng một động tác ngắn hơn để tránh mũi kiếm thì sao?
+
+Hành Chu lấy một mảnh giấy khác.
+
+Chàng vẽ lại vị trí hai người trong khoảnh khắc giao chiến.
+
+Càng suy nghĩ, chàng càng nhận ra sức mạnh mà mình có được trong trận đánh tuy rất hữu ích, nhưng cũng khiến bản thân dễ lựa chọn những đòn tấn công quá mức cần thiết.
+
+Khi khí huyết dâng cao, Hành Chu có thể cảm nhận lực lượng trong cơ thể tăng lên.
+
+Cảm giác đó rất dễ khiến chàng muốn vung thêm một nhát đao mạnh hơn.
+
+Nhưng kẻ địch không nhất thiết phải tiếp nhận nhát đao ấy.
+
+Một bóng người bất ngờ che khuất ánh sáng trên mặt giấy.
+
+— Ngươi đang làm gì vậy?
+
+Hành Chu ngẩng đầu.
+
+Diệp Linh Khê đứng trước mái hiên, trong tay cầm hai đoạn trường thương đã tháo rời.
+
+Chàng đưa những tờ giấy cho nàng xem.
+
+— Ta đang tìm hiểu vì sao lần trước chúng ta đánh không lại La quản sự.
+
+Diệp Linh Khê ngồi xuống.
+
+— Bởi vì y mạnh hơn chúng ta.
+
+— Chuyện đó ta biết.
+
+Hành Chu chỉ vào một hình vẽ.
+
+— Ta muốn biết trong điều kiện không thể mạnh lên ngay lập tức, có cách nào giúp ta chống đỡ tốt hơn không.
+
+Diệp Linh Khê quan sát hồi lâu.
+
+Nàng đặt một đoạn thân thương xuống đất.
+
+— Ngươi nhớ lúc ta tấn công từ bên trái, La quản sự đã làm gì không?
+
+— Dùng kiếm gạt thương của ngươi.
+
+— Không chỉ vậy.
+
+Nàng dùng ngón tay chỉ vào hình vẽ.
+
+— Trước khi gạt thương, y đã dịch chuyển chân. Nhờ vậy có thể đồng thời tránh đao của ngươi.
+
+Hành Chu khẽ nhíu mày.
+
+Diệp Linh Khê nói tiếp:
+
+— Phụ thân ta từng nói, người mới luyện thương thường chỉ nhìn đầu thương. Nhưng muốn biết một nhát thương sẽ đi đến đâu, đôi khi nhìn chân người cầm thương còn hữu ích hơn.
+
+Chàng nhìn hình vẽ thêm một lát.
+
+— Ngươi có thể giúp ta nhớ lại vài động tác trong trận đánh đó không?
+
+— Được. Nhưng ngươi không được dùng tay phải.
+
+Hành Chu lập tức gật đầu.
+
+Hai người đi tới một khoảng sân nhỏ.
+
+Diệp Linh Khê dùng một cành trúc thay cho trường thương.
+
+Nàng thực hiện lại vài động tác chậm rãi để Hành Chu quan sát.
+
+Chàng không dùng đao.
+
+Chỉ dịch chuyển bàn chân, thử nghiêng thân thể và quan sát vị trí có thể tránh khỏi đường tấn công.
+
+Lần đầu tiên, Hành Chu bước quá xa.
+
+Diệp Linh Khê dừng cành trúc.
+
+— Ngươi tránh được rồi, nhưng cũng không còn ở vị trí thuận lợi để phản công.
+
+Lần thứ hai, chàng bước ngắn hơn.
+
+Đầu cành trúc vẫn chạm vào vạt áo.
+
+— Chưa đủ.
+
+Lần thứ ba, Hành Chu cố ý nhìn phần vai của nàng.
+
+Khi cành trúc vừa chuyển động, chàng nhẹ nhàng dịch chân, nghiêng người về một bên.
+
+Cành trúc lướt qua trước ngực.
+
+Hành Chu không lùi thêm.
+
+Diệp Linh Khê nhìn vị trí hai người, khẽ gật đầu.
+
+— Lần này tốt hơn.
+
+Chàng mỉm cười.
+
+Tuy chỉ là một lần thử rất chậm, nhưng Hành Chu đã nhận ra điều mà trước đây mình thường bỏ qua.
+
+Không phải mọi lần phòng thủ đều cần dùng đao.
+
+Đôi khi, chỉ cần vị trí đứng thay đổi đúng lúc, chàng đã có thể tránh được một đòn tấn công mà không tiêu hao quá nhiều sức lực.
+
+Điều này cũng có nghĩa là chàng có thể giữ lại khí huyết cho những thời điểm thật sự cần thiết.
+
+Hành Chu tiếp tục thử thêm vài lần.
+
+Khi phần vai bắt đầu đau, chàng chủ động dừng lại.
+
+Diệp Linh Khê có chút ngạc nhiên.
+
+— Hôm nay ngươi không cố thêm sao?
+
+Hành Chu đáp:
+
+— Ta đã phát hiện một bí mật rất quan trọng.
+
+— Bí mật gì?
+
+— Muốn tu luyện lâu dài, trước tiên phải tránh để nhị sư tỷ nổi giận.
+
+Từ phía sau lập tức truyền tới một giọng nói.
+
+— Ngươi còn biết chuyện đó sao?
+
+Hành Chu cứng người.
+
+Vãn Ninh đang đứng bên ngoài khoảng sân.
+
+Trên tay nàng cầm một bát thuốc.
+
+Diệp Linh Khê quay mặt sang một bên.
+
+Hành Chu lập tức giải thích:
+
+— Nhị sư tỷ, ta không dùng đao, cũng không vận lực bằng tay phải.
+
+Vãn Ninh nhìn Diệp Linh Khê.
+
+Nàng gật đầu xác nhận.
+
+— Chỉ thử vài bước chân rất chậm.
+
+Vãn Ninh lúc này mới đưa bát thuốc cho Hành Chu.
+
+— Uống đi.
+
+Chàng nhận lấy, nhấp thử một ngụm.
+
+Vị đắng lập tức khiến gương mặt nhăn nhó.
+
+— Nhị sư tỷ, lần trước có cam thảo mà?
+
+— Lần này không có.
+
+— Tại sao?
+
+Vãn Ninh nhìn chàng.
+
+— Vì ngươi nói đã phát hiện bí mật rất quan trọng.
+
+Hành Chu cúi đầu uống thuốc, không dám hỏi thêm.
+
+***
+
+Đến ngày thứ bảy kể từ khi trở về Thanh Vân Tông, phần sưng ở vai Hành Chu đã giảm rõ rệt.
+
+Chàng có thể tự mặc áo, nhưng vẫn chưa được phép sử dụng đao nặng.
+
+Tình trạng Chu Bình cũng có chút tiến triển.
+
+Số lần đau đớn giảm đi.
+
+Nam nhân đã có thể tự ngồi dậy ăn cơm và đi vài bước trong phòng.
+
+Tuy nhiên, mỗi khi thử vận động lâu hơn, chân tay vẫn nhanh chóng trở nên lạnh.
+
+Vãn Ninh ghi chép lại từng thay đổi.
+
+Nàng hiểu rằng những dấu hiệu này chỉ chứng minh phương pháp chăm sóc hiện tại có ích, chưa chứng minh kinh mạch của Chu Bình đang được khôi phục hoàn toàn.
+
+Chiều hôm đó, Hành Chu đến thăm người bệnh.
+
+Chàng mang theo một mảnh giấy và nghiên mực.
+
+— Chu đại ca, ngươi có biết viết chữ không?
+
+Chu Bình lắc đầu.
+
+— Chỉ biết viết tên mình.
+
+Hành Chu kéo ghế ngồi xuống.
+
+— Vậy ngươi nói, ta viết. Ngô đại ca đã giúp sắp xếp chỗ ở cho vợ con ngươi. Ít nhất cũng phải gửi tin để họ yên tâm.
+
+Chu Bình vô cùng vui mừng.
+
+Nam nhân nói rất chậm.
+
+Từ chuyện ăn uống, ngủ nghỉ cho đến việc đã có thể tự bước xuống giường.
+
+Cuối cùng, Chu Bình nhờ Hành Chu viết thêm một câu.
+
+Đợi ta khỏe lại, chúng ta sẽ cùng trở về nhà.
+
+Hành Chu đặt bút xuống.
+
+— Xong rồi.
+
+Chu Bình nhìn tờ giấy, trịnh trọng đưa hai tay nhận lấy.
+
+Dù không thể đọc hết những dòng chữ bên trên, nam nhân vẫn chăm chú nhìn rất lâu.
+
+Rời khỏi phòng, Hành Chu bắt gặp Tam trưởng lão đang đứng dưới một gốc cây.
+
+Lão ngoắc tay.
+
+— Tiểu tử, đi theo ta.
+
+— Đi đâu vậy?
+
+— Nơi mà mấy ngày trước ta đã nhắc đến.
+
+Hành Chu lập tức tỉnh táo.
+
+Tam trưởng lão gọi cả Vãn Ninh đi cùng.
+
+Ba người men theo một con đường nhỏ dẫn ra phía sau những căn nhà trên núi.
+
+Cuối con đường là một gian nhà cũ.
+
+Cánh cửa gỗ đóng kín.
+
+Trên mái ngói mọc đầy rêu xanh.
+
+Tam trưởng lão đứng trước cửa, lấy ra một chiếc chìa khóa.
+
+— Sau khi Minh Trường Sinh rời đi, nơi này rất ít khi được sử dụng.
+
+Lão nhìn Vãn Ninh.
+
+— Khi ấy, có một số dược liệu đã được chuyển đi. Nhưng những đồ vật không có giá trị sử dụng vẫn còn để lại bên trong.
+
+Chiếc chìa khóa chậm rãi xoay.
+
+Cánh cửa phát ra một tiếng kẽo kẹt.
+
+Mùi gỗ cũ cùng bụi bặm từ bên trong ùa ra.
+
+Hành Chu đưa tay che mũi.
+
+Tam trưởng lão bước qua ngưỡng cửa.
+
+— Tìm xem còn thứ gì có thể giúp được Chu Bình hay không.
+
+Không ai trong ba người biết rằng, những vật bị bỏ quên trong căn phòng này sẽ khiến họ nhìn lại toàn bộ những gì mình từng biết về Minh Trường Sinh.
+
+**Hết chương 48.**
+```
+
+### 99.7. `CHUONG-0049-FINAL.md`
+
+```markdown
+# Chương 49: Phương thuốc còn thiếu
+
+Tam trưởng lão mở hai cánh cửa sổ.
+
+Ánh sáng từ bên ngoài chiếu vào, làm hiện rõ những hạt bụi đang lơ lửng trong không khí.
+
+Căn phòng không lớn.
+
+Bên trái đặt một chiếc giường gỗ.
+
+Bên phải có hai giá đựng sách và một chiếc bàn dài, phía trên còn sót lại vài chiếc bình sứ đã cũ.
+
+Ở góc phòng là một lò luyện dược nhỏ.
+
+Hành Chu bước tới bên chiếc bàn.
+
+Trên mặt gỗ có rất nhiều vết cháy.
+
+Có lẽ người từng sử dụng nơi này thường xuyên nghiên cứu dược liệu đến quên cả thời gian.
+
+Vãn Ninh nhìn những chiếc bình sứ.
+
+— Trưởng lão, trước đây Minh tiền bối nghiên cứu thuốc ngay tại đây sao?
+
+Tam trưởng lão gật đầu.
+
+— Ông ấy không thích có người làm phiền khi nghiên cứu. Có những lúc ở trong phòng cả ngày, đến bữa cơm cũng không chịu ra ngoài.
+
+Lão đưa tay phủi bụi trên chiếc ghế.
+
+— Lão phu từng phải mang cơm tới tận cửa. Vậy mà có lần đến hôm sau, bát cơm vẫn còn nguyên.
+
+Hành Chu tỏ vẻ khó hiểu.
+
+— Trên đời lại có người không chịu ăn cơm sao?
+
+Tam trưởng lão liếc nhìn chàng.
+
+— Ngươi tưởng ai cũng giống ngươi à?
+
+Hành Chu không phản bác.
+
+Vãn Ninh bắt đầu kiểm tra những vật còn lại trên giá.
+
+Phần lớn bình sứ đều trống rỗng.
+
+Một số bình còn sót lại dược liệu đã biến chất từ lâu.
+
+Nàng không lấy chúng ra sử dụng, chỉ quan sát những mảnh giấy nhỏ ghi tên thuốc bên ngoài.
+
+Tam trưởng lão bước đến giá sách.
+
+Lão lấy xuống vài cuốn sách cũ, đặt lên bàn.
+
+Hành Chu mở một cuốn.
+
+Bên trong ghi chép về đặc tính của các loại linh thảo thường gặp.
+
+Chàng đọc được vài dòng liền đưa sang cho Vãn Ninh.
+
+— Nhị sư tỷ, thứ này thích hợp với tỷ hơn.
+
+Vãn Ninh nhận lấy.
+
+Tam trưởng lão tiếp tục tìm kiếm.
+
+Sau gần nửa canh giờ, trên bàn đã chất đầy sách và giấy cũ.
+
+Tuy nhiên, họ vẫn chưa tìm thấy ghi chép nào đề cập trực tiếp đến những người từng bị thử thuốc.
+
+Hành Chu kéo một chiếc ghế ngồi xuống.
+
+Chàng nhìn những cuốn sách đã được kiểm tra, sau đó hỏi:
+
+— Trưởng lão, khi Minh tiền bối rời khỏi Thanh Vân Tông, ông ấy có mang theo những cuốn sách quan trọng không?
+
+— Có. Ông ấy mang theo một tay nải cùng vài vật dụng thường dùng.
+
+— Sau khi trở về trong tình trạng trọng thương thì sao?
+
+Tam trưởng lão chậm rãi lắc đầu.
+
+— Lúc đó ông ấy không còn mang theo tay nải.
+
+— Vậy những ghi chép quan trọng rất có thể đã bị mất ở bên ngoài?
+
+— Có khả năng.
+
+Hành Chu nhớ đến lời Từ Hoài.
+
+Theo lời lão nhân ấy, Minh Trường Sinh từng mang đi một phần ghi chép quan trọng khiến những người muốn tiếp tục thử thuốc phải nghiên cứu lại từ đầu.
+
+Nhưng nếu những ghi chép đó chưa từng được mang về Thanh Vân Tông, vậy hiện tại chúng đang ở đâu?
+
+Chàng đưa mắt quan sát căn phòng.
+
+Bỗng nhiên, Vãn Ninh lên tiếng:
+
+— Hành Chu, giúp ta lấy cuốn sách ở phía trên.
+
+Chàng ngẩng đầu.
+
+Trên ngăn cao nhất của giá gỗ có một cuốn sách mỏng nằm khuất sau vài chiếc hộp rỗng.
+
+Hành Chu bước tới, dùng tay trái lấy xuống.
+
+Cuốn sách vừa được kéo ra, một vật nhỏ bất ngờ rơi xuống đất.
+
+Đó là một mảnh tre mỏng.
+
+Vãn Ninh cúi xuống nhặt lên.
+
+Trên mảnh tre có khắc một hàng chữ.
+
+Nàng đưa tới gần cửa sổ.
+
+— Không cầu thông mạch, trước cầu bảo mệnh.
+
+Tam trưởng lão nghe thấy, lập tức quay lại.
+
+Lão nhận lấy mảnh tre.
+
+Một lúc lâu sau, lão khẽ thở dài.
+
+— Đúng là lời của Minh Trường Sinh.
+
+Hành Chu hỏi:
+
+— Có ý nghĩa gì?
+
+Vãn Ninh đáp:
+
+— Không vội khai thông kinh mạch, trước hết phải bảo toàn tính mạng người bệnh.
+
+Nàng nhìn mảnh tre trong tay Tam trưởng lão.
+
+— Đây cũng là điều chúng ta đang làm với Chu Bình.
+
+Hành Chu nhìn cuốn sách vừa lấy xuống.
+
+Chàng mở từng trang.
+
+Phần lớn nội dung bên trong nói về những tổn thương kinh mạch do linh lực vận hành không đúng cách.
+
+Có những trường hợp tu sĩ nóng lòng đột phá.
+
+Có người vì sử dụng đan dược quá mạnh.
+
+Cũng có người từ khi sinh ra đã có kinh mạch yếu hơn bình thường.
+
+Vãn Ninh nhận lấy cuốn sách, chăm chú đọc.
+
+Đến gần cuối, nàng bất ngờ dừng lại.
+
+— Trưởng lão, xem chỗ này.
+
+Tam trưởng lão bước tới.
+
+Trên trang giấy có ghi một đoạn ngắn về việc sử dụng dược lực để làm giảm tổn thương kinh mạch.
+
+Bên dưới là một danh sách dược liệu.
+
+Vãn Ninh lập tức lấy những mảnh giấy mang về từ hang đá ra đối chiếu.
+
+Nàng đọc lần lượt từng dòng.
+
+Sau đó, vẻ mặt dần trở nên kích động.
+
+— Có vài loại dược liệu giống nhau.
+
+Hành Chu hỏi:
+
+— Là cùng một phương thuốc?
+
+— Chưa chắc.
+
+Vãn Ninh chỉ vào những dòng chữ bên dưới.
+
+— Thứ ghi trong cuốn sách này dường như là một phương pháp điều trị còn đang được nghiên cứu. Có vài vị thuốc được thêm vào, cũng có những vị đã bị gạch bỏ.
+
+Nàng lật sang trang tiếp theo.
+
+Trang giấy đã bị xé mất.
+
+Chỉ còn một phần rất nhỏ sát gáy sách.
+
+Hành Chu cau mày.
+
+— Lại thiếu?
+
+Tam trưởng lão nhận lấy cuốn sách, quan sát vết rách.
+
+Lão không thể xác định trang giấy đã bị lấy đi từ bao giờ.
+
+Vãn Ninh tiếp tục xem những phần còn lại.
+
+Tuy không có phương thuốc hoàn chỉnh, các ghi chép này vẫn giúp nàng hiểu rõ hơn hướng nghiên cứu mà người viết từng theo đuổi.
+
+Nếu có thể đối chiếu với tình trạng thực tế của Chu Bình, có lẽ nàng sẽ tìm được cách cải thiện phương pháp chăm sóc hiện tại.
+
+Đối với nàng, đây đã là một thu hoạch không nhỏ.
+
+Hành Chu nhìn trang sách bị xé.
+
+— Nhị sư tỷ, chúng ta không có phần cuối, tỷ vẫn định tiếp tục nghiên cứu sao?
+
+— Phải.
+
+Vãn Ninh trả lời.
+
+— Nhưng ta sẽ không đem một phương thuốc chưa hoàn chỉnh ra thử trên người Chu Bình.
+
+Nàng khép cuốn sách lại.
+
+— Ta muốn hiểu vì sao từng loại dược liệu được sử dụng, vì sao có những vị thuốc bị loại bỏ. Chỉ khi hiểu rõ những điều đó mới có thể nghĩ đến bước tiếp theo.
+
+Tam trưởng lão hài lòng gật đầu.
+
+— Nha đầu nói đúng. Đừng vì nhìn thấy một chút hy vọng mà nóng lòng.
+
+Vãn Ninh nhẹ nhàng vuốt lớp bụi trên bìa sách.
+
+Nàng nhớ đến những ngày mình còn nghiên cứu đan dược trước khi đến Thanh Vân Tông.
+
+Khi ấy, nàng cũng từng tin rằng những thứ mình tạo ra có thể giúp được rất nhiều người.
+
+Nhưng cuối cùng, có người đã chết.
+
+Những lời buộc tội, những ánh mắt nghi ngờ và cả những đêm nàng tự hỏi liệu bản thân có thật sự phạm sai lầm, đến bây giờ vẫn chưa thể hoàn toàn quên được.
+
+Vãn Ninh cúi đầu nhìn cuốn sách.
+
+Lần này, nàng không muốn bỏ cuộc.
+
+Không phải để chứng minh mình giỏi hơn bất kỳ ai.
+
+Mà bởi vì trong một căn phòng cách nơi này không xa, vẫn còn một người đang chờ ngày có thể khỏe mạnh trở về với vợ con.
+
+***
+
+Khi ba người rời khỏi căn nhà cũ, mặt trời đã ngả về phía tây.
+
+Vãn Ninh mang theo những cuốn sách cần thiết.
+
+Tam trưởng lão khóa cửa lại.
+
+Hành Chu đứng dưới một gốc cây, đột nhiên hỏi:
+
+— Trưởng lão, người thật sự cho rằng Minh tiền bối đã chết sao?
+
+Tam trưởng lão dừng bước.
+
+Lão không lập tức trả lời.
+
+Một lúc lâu sau, lão mới chậm rãi nói:
+
+— Năm đó, ta đã tự tay kiểm tra mạch của ông ấy. Cũng chính ta nhìn ông ấy được đặt vào quan tài.
+
+— Nhưng trong quan tài không có thi thể.
+
+— Ta biết.
+
+Tam trưởng lão nhìn về phía những dãy núi xa xa.
+
+— Trước đây, ta chưa từng nghi ngờ chuyện ấy. Còn bây giờ...
+
+Lão khẽ lắc đầu.
+
+— Ta cũng muốn biết sự thật.
+
+Hành Chu không hỏi thêm.
+
+Lần đầu tiên, chàng cảm thấy vị trưởng lão thường ngày luôn tỏ ra không quan tâm đến bất kỳ chuyện gì cũng có những lúc không biết phải làm thế nào.
+
+Ba người trở về.
+
+Vãn Ninh lập tức mang sách vào phòng để nghiên cứu.
+
+Hành Chu đi tìm Diệp Linh Khê.
+
+Nàng đang ngồi dưới gốc cây gần sân, cẩn thận kiểm tra phần thân thương bị cong.
+
+Bên cạnh còn có một bình rượu nhỏ.
+
+Chàng nhìn thấy bình rượu, lập tức ngồi xuống.
+
+— Ngươi lấy thứ này ở đâu?
+
+Diệp Linh Khê đáp:
+
+— Tam trưởng lão cho ta.
+
+Hành Chu sửng sốt.
+
+— Lão tự nguyện cho ngươi?
+
+— Phải.
+
+— Không thể nào!
+
+Diệp Linh Khê nhìn chàng.
+
+— Có vấn đề gì sao?
+
+Hành Chu thở dài đầy đau khổ.
+
+— Ta ở trên núi lâu như vậy, mỗi lần muốn xin một ngụm rượu đều phải nghe lão giảng đạo lý nửa ngày. Ngươi mới đến vài hôm đã có cả một bình.
+
+Diệp Linh Khê bật cười.
+
+— Có lẽ bởi vì ta không khiến ông ấy đau đầu như ngươi.
+
+Nàng rót một chén rượu.
+
+Hành Chu lập tức đưa tay ra.
+
+Diệp Linh Khê lại đưa chén rượu về phía mình.
+
+— Ngươi còn đang uống thuốc.
+
+Chàng ngẩn người.
+
+— Vậy ngươi rót trước mặt ta làm gì?
+
+— Cho ngươi ngửi.
+
+Hành Chu nhìn nàng hồi lâu.
+
+— Diệp cô nương, trước đây ta thật sự đã nhìn nhầm ngươi rồi.
+
+Nàng cười lớn.
+
+Gió chiều thổi qua sân.
+
+Hành Chu ngồi xuống bên cạnh, nhìn trường thương đặt trên đầu gối nàng.
+
+— Sau khi sửa xong thương, ngươi định xuống núi sao?
+
+Diệp Linh Khê khẽ gật đầu.
+
+— Có lẽ vậy.
+
+— Đã tìm được việc mới chưa?
+
+— Chưa.
+
+Hành Chu suy nghĩ.
+
+— Nếu chưa có việc gì quan trọng, ngươi có thể ở lại thêm một thời gian.
+
+Diệp Linh Khê quay sang.
+
+— Thanh Vân Tông muốn thuê ta làm hộ vệ?
+
+— Không.
+
+Chàng đáp rất tự nhiên:
+
+— Ta còn muốn học thêm vài cách di chuyển của thương tu. Đương nhiên, sau khi khỏi thương, ta cũng có thể cùng ngươi đối luyện.
+
+Diệp Linh Khê nhìn chàng.
+
+— Có tiền công không?
+
+Hành Chu lập tức chỉ về phía nhà bếp.
+
+— Bao ăn, bao ở.
+
+Nàng bật cười.
+
+— Ngươi dùng điều kiện này để mời một tu sĩ ở lại?
+
+— Không chỉ vậy, mỗi ngày còn có thể nghe Tam trưởng lão giảng đạo lý miễn phí.
+
+— Thật hấp dẫn.
+
+Diệp Linh Khê đưa chén rượu lên môi.
+
+Nàng nhìn những căn nhà cũ trên núi.
+
+Nơi này không giàu có.
+
+Cũng chẳng có vẻ gì giống những tông môn lớn mà nàng từng nhìn thấy.
+
+Nhưng mấy ngày vừa qua, nàng đã được ăn những bữa cơm nóng, được ngủ mà không cần lo lắng có yêu thú xuất hiện giữa đêm.
+
+A Thạch thỉnh thoảng chạy tới hỏi nàng về những câu chuyện dưới núi.
+
+Kỷ Thanh La tuy ít nói nhưng chưa từng tỏ thái độ xa cách với vị khách mới.
+
+Vãn Ninh còn giúp nàng tìm thuốc giảm đau cho những vết thương nhỏ từ chuyến đi trước.
+
+Đối với một người đã lang bạt nhiều năm, những chuyện tưởng chừng rất bình thường ấy lại hiếm hoi đến mức đáng quý.
+
+Diệp Linh Khê khẽ mỉm cười.
+
+— Vậy ta sẽ ở lại thêm vài ngày.
+
+Hành Chu vui vẻ gật đầu.
+
+— Quyết định sáng suốt!
+
+Nàng nhìn chàng.
+
+— Nhưng tiền công đối luyện vẫn phải tính riêng.
+
+Nụ cười trên mặt Hành Chu lập tức cứng lại.
+
+***
+
+Đêm hôm ấy, Tạ Hành Chu trở về phòng.
+
+Chàng lấy đồng tiền nhỏ A Nguyệt tặng ra, đặt bên cạnh thanh đao.
+
+Đồng tiền đã cũ, trên bề mặt còn có vài vết xước.
+
+Hành Chu nhìn nó hồi lâu.
+
+Sau đó, chàng lấy những tờ giấy ghi chép về đao pháp trong mấy ngày qua.
+
+Ở cuối trang giấy, chàng viết thêm một hàng chữ.
+
+Giữ lại sức lực cho nhát đao thật sự cần thiết.
+
+Chàng đặt bút xuống, bắt đầu điều hòa hơi thở.
+
+Khí huyết trong cơ thể chậm rãi lưu chuyển.
+
+Hành Chu không cố kích thích cảm giác nóng từng xuất hiện trong những trận chiến.
+
+Cũng không tìm cách khiến lực lượng tăng lên bằng mọi giá.
+
+Chàng chỉ lặng lẽ cảm nhận từng thay đổi nhỏ trong cơ thể.
+
+Thỉnh thoảng, khi hơi thở trở nên quá gấp, phần vai lại truyền đến cảm giác khó chịu.
+
+Hành Chu lập tức giảm nhịp.
+
+Chàng hiểu rằng con đường tu luyện không thể chỉ dựa vào những lần giao chiến sinh tử.
+
+Trước khi có thể chém ra một nhát đao mạnh hơn, chàng cần học cách khiến bản thân đủ sức chém thêm nhát tiếp theo.
+
+Ngoài cửa sổ, ánh trăng chiếu lên những bậc đá của Thanh Vân Tông.
+
+Khắp ngọn núi dần trở nên yên tĩnh.
+
+***
+
+Cùng lúc ấy, tại Hắc Thạch Cốc.
+
+Từ Hoài đang ngồi trong căn phòng nhỏ của mình.
+
+Trước cửa có thêm hai người canh giữ.
+
+Suốt những ngày vừa qua, ông không được phép tự ý rời khỏi khu nhà đá.
+
+Cuốn sổ nghiên cứu cũ cũng đã bị La quản sự lấy đi.
+
+Đêm nay, bên ngoài bất ngờ truyền đến tiếng bước chân.
+
+Cánh cửa mở ra.
+
+La quản sự bước vào.
+
+Khác với vẻ lạnh lùng thường ngày, lúc này sắc mặt đối phương có phần căng thẳng.
+
+— Từ tiên sinh, có người muốn gặp ngài.
+
+Từ Hoài ngẩng đầu.
+
+— Cuối cùng cũng đến rồi sao?
+
+La quản sự không trả lời.
+
+Đối phương chỉ nghiêng người, để một nam nhân từ bên ngoài bước vào.
+
+Người vừa đến mặc một bộ trường bào màu đen giản dị.
+
+Trên người không có binh khí lộ ra bên ngoài, cũng không đeo bất kỳ tấm thẻ nào giống những người trong Hắc Thạch Cốc.
+
+Từ Hoài nhìn thấy gương mặt người này, ánh mắt lập tức thay đổi.
+
+— Là ngươi.
+
+Nam nhân áo đen kéo ghế ngồi xuống.
+
+— Từ tiên sinh, nhiều năm không gặp.
+
+Từ Hoài lạnh nhạt đáp:
+
+— Ta còn tưởng các ngươi đã quên mất nơi này.
+
+— Sao có thể quên được?
+
+Nam nhân nhìn quanh căn phòng.
+
+— Có người nói tiên sinh đã giúp một người thử thuốc rời khỏi Hắc Thạch Cốc.
+
+Từ Hoài không đáp.
+
+— Còn có ba tu sĩ bên ngoài tham gia chuyện này.
+
+Nam nhân lấy từ trong tay áo ra một tờ giấy.
+
+Trên đó ghi tên Tạ Hành Chu và Thanh Vân Tông.
+
+— Xem ra lại là Thanh Vân Tông.
+
+Từ Hoài nhìn tờ giấy.
+
+— Chỉ là mấy đứa trẻ không biết trời cao đất rộng.
+
+Nam nhân áo đen khẽ cười.
+
+— Nếu chỉ là mấy đứa trẻ, tại sao tiên sinh lại chọn nhờ chúng giúp đỡ?
+
+Từ Hoài vẫn im lặng.
+
+Nam nhân không tiếp tục truy hỏi.
+
+Đối phương đứng lên, bước đến bên cửa sổ.
+
+— Ta nghe nói thứ ở bên dưới gần đây có chút thay đổi.
+
+Bàn tay Từ Hoài bất giác siết lại.
+
+— Các ngươi đã làm gì?
+
+— Chỉ tiếp tục những việc còn dang dở.
+
+— Các ngươi vẫn chưa chịu dừng lại sao?
+
+Nam nhân quay đầu.
+
+— Tại sao phải dừng lại?
+
+— Bởi vì các ngươi đã khiến quá nhiều người phải chết!
+
+Giọng Từ Hoài bất ngờ trở nên lớn hơn.
+
+La quản sự đứng bên cửa khẽ nhíu mày.
+
+Nam nhân áo đen lại không hề tức giận.
+
+— Từ tiên sinh, ngài ở đây lâu như vậy, chẳng lẽ vẫn chưa hiểu sao?
+
+Đối phương bước đến trước bàn.
+
+— Những thứ chúng ta muốn có chưa bao giờ nằm trong tay những người sợ thất bại.
+
+Từ Hoài lạnh lùng nhìn người trước mặt.
+
+— Các ngươi sẽ không thành công.
+
+Nam nhân khẽ mỉm cười.
+
+— Chuyện đó chưa chắc.
+
+Đối phương quay sang La quản sự.
+
+— Đưa tiên sinh xuống dưới.
+
+Từ Hoài lập tức đứng dậy.
+
+— Các ngươi muốn làm gì?
+
+Nam nhân áo đen chậm rãi đáp:
+
+— Có vài thứ, ta nghĩ tiên sinh nên tận mắt nhìn thấy.
+
+***
+
+Cánh cửa đá nặng nề được mở ra.
+
+Từ Hoài cầm đèn, theo hai người bước xuống một con đường dài dẫn sâu vào lòng núi.
+
+Không khí càng lúc càng lạnh.
+
+Từ phía trước truyền đến tiếng kim loại va chạm.
+
+Lão nhân từng đi qua nơi này rất nhiều lần.
+
+Nhưng hôm nay, càng tiến về phía trước, ông càng cảm thấy bất an.
+
+Cuối đường là một cánh cửa khác.
+
+Bên ngoài có hai người đang đứng canh giữ.
+
+Nam nhân áo đen đưa mắt ra hiệu.
+
+Cánh cửa từ từ mở ra.
+
+Một mùi dược liệu nồng đậm lập tức ùa tới.
+
+Từ Hoài bước vào.
+
+Trong căn phòng tối, một bóng người đang ngồi bất động phía sau những sợi xiềng xích.
+
+Ánh đèn quá yếu, không thể nhìn rõ gương mặt.
+
+Từ Hoài nhìn về phía bóng người ấy.
+
+— Các ngươi lại cho uống thuốc?
+
+Nam nhân áo đen đáp:
+
+— Phải.
+
+— Điên rồi! Các ngươi thật sự điên rồi!
+
+Từ Hoài bước lên một bước.
+
+Nhưng La quản sự đã đưa tay ngăn lại.
+
+Đúng lúc ấy, những sợi xiềng xích bất ngờ rung động.
+
+Bóng người trong góc phòng chậm rãi ngẩng đầu.
+
+Một âm thanh khàn đặc truyền ra.
+
+Từ Hoài nín thở.
+
+Lần này, ông nghe rất rõ.
+
+Không phải tiếng gầm vô nghĩa.
+
+Cũng không phải tiếng rên rỉ vì đau đớn.
+
+Đó là một câu nói.
+
+— Đừng... tìm... nữa...
+
+Chiếc đèn trong tay Từ Hoài run lên.
+
+Nam nhân áo đen đứng bên cạnh, ánh mắt lộ vẻ hài lòng.
+
+— Tiên sinh thấy rồi chứ?
+
+Từ Hoài không trả lời.
+
+Trong đầu lão nhân lúc này chỉ còn những lời vừa nghe được.
+
+Đừng tìm nữa.
+
+Ông không biết bóng người trước mặt muốn nói với ai.
+
+Cũng không biết thứ mà người này không muốn họ tìm kiếm là gì.
+
+Nhưng nhiều năm trước, trong lần cuối cùng gặp Minh Trường Sinh, ông từng nghe một lời cầu xin tương tự.
+
+Từ Hoài chậm rãi lùi lại.
+
+Sắc mặt trắng bệch.
+
+Nam nhân áo đen nhìn bóng người sau những sợi xiềng xích, sau đó quay sang La quản sự.
+
+— Tạm thời không cần tiếp tục tìm người số ba mươi bảy.
+
+La quản sự ngạc nhiên.
+
+— Vậy còn ba tu sĩ kia?
+
+— Để chúng trở về.
+
+Nam nhân nhìn tờ giấy ghi tên Tạ Hành Chu trong tay.
+
+— Ta muốn biết Minh Trường Sinh năm đó đã để lại những gì trên Thanh Vân Tông.
+
+Ngọn đèn trong căn phòng khẽ lay động.
+
+Từ Hoài nhìn nam nhân áo đen, trong lòng dần xuất hiện một nỗi sợ hãi mà ông đã cố chôn giấu suốt nhiều năm.
+
+Có lẽ ngay từ đầu, việc Chu Bình trốn thoát chưa phải chuyện khiến những người này lo lắng nhất.
+
+Thứ họ thật sự muốn tìm vẫn luôn ở một nơi khác.
+
+Mà tại Thanh Vân Tông, những người vừa tìm được cuốn sách cũ vẫn chưa hề biết rằng một tai họa mới đang dần hướng về phía mình.
+
+**Hết chương 49.**
+
+**Hết tập 7.**
+```
+
+---
+
+# CẬP NHẬT V14.0 — BÀN GIAO SÁNG TÁC TẬP 8
+
+## 100. Tiến độ mới nhất sau khi chốt tập 7
+
+- Ch1–49 FINAL. Ch43–49 đã được user yêu cầu chốt và đã xuất 7 MD + ZIP (mục 93, 99). Không xác nhận commit/push chỉ vì user yêu cầu file để commit. Không thay đổi nguyên văn các chương trong lần cập nhật context này.
+- Tập 7 có tên Con đường trở về. Đã thống nhất 35 cảnh minh họa (mục 95); không áp dụng cứng số lượng 35 cho tập 8, phải dựa vào nội dung thực tế.
+- User đã cung cấp chính xác nơi chứa 35 ảnh và đích dựng video: `C:\Users\Admin\Downloads\Youtube 2\SangTacTruyenTuTien\BUILD FINAL CLIP\Part7`. Kịch bản: `C:\Users\Admin\Downloads\Youtube 2\SangTacTruyenTuTien\03-MANUSCRIPTS\approved`. Điều này cập nhật trạng thái dự kiến ở mục 98. Không đồng nghĩa đã trực tiếp kiểm tra file trên Windows hoặc mọi ảnh đều đạt QA.
+- Đã cung cấp `HUONG-DAN-DUNG-CLIP-TAP-07.md` để user lưu tại Part7, có mapping 35 cảnh và câu neo, quy trình TTS/render/QA. Nguyên văn hướng dẫn ở mục 105. Chưa thực thi Agent, chưa có thời lượng voice thực tế, timeline hay báo cáo QA.
+- Thumbnail: bản đầu có checklist thừa, bị user phản đối; bản sau bỏ checklist nhưng nhân vật áo xanh lá giống Vãn Ninh bị lặp, sai Diệp Linh Khê. Bản sửa cuối `a_cinematic_detailed_digital_fantasy_wuxia_scene.png`: Hành Chu, Vãn Ninh áo tím, Diệp Linh Khê áo đỏ cầm thương, A Thạch bé trai, sơn môn cũ; chữ tên truyện và Tập 7 (Chương 43–49), không checklist. Đã sinh ảnh sửa theo yêu cầu, user chưa xác nhận duyệt cuối. Không mặc định đường dẫn sandbox cũ còn khả dụng ở session mới.
+- User đã yêu cầu context riêng của ảnh 31–35, đã bàn giao mô tả (mục 102). Không tuyên bố đã trực tiếp tạo/kiểm duyệt đủ 35 ảnh từ session này; ảnh tạo ở session khác hoặc file lưu máy user phải kiểm tra nếu cần.
+- Chưa có xác nhận metadata (title/mô tả/tag) tập 7, commit/push Ch43–49, tạo voice, render, QA, upload hoặc publish. Tập 8 chưa viết; không phụ thuộc việc tập 7 đã đăng hay chưa nếu user giao sáng tác tiếp.
+
+## 101. Handoff canon tập 8 — Ch50–56
+
+### Điểm nối chính xác
+
+Đọc **mục 99.7, nguyên văn Ch49 FINAL**, không chỉ recap. Ch49 kết thúc trong đêm ở Hắc Thạch Cốc: Từ Hoài bị đưa xuống phòng giam, bóng người sau xiềng xích nói “Đừng... tìm... nữa...”. Từ Hoài từng nghe Minh Trường Sinh cầu xin tương tự nhưng chưa biết đối tượng hay ý nghĩa. Nam nhân áo đen ra lệnh tạm ngừng tìm người số 37 và để ba tu sĩ trở về, vì muốn biết Minh Trường Sinh để lại gì trên Thanh Vân Tông. Câu kết là:
+
+> Mà tại Thanh Vân Tông, những người vừa tìm được cuốn sách cũ vẫn chưa hề biết rằng một tai họa mới đang dần hướng về phía mình.
+
+Ch50 có thể nối hệ quả ở Hắc Thạch Cốc hoặc buổi tiếp theo tại Thanh Vân Tông, tùy diễn biến hợp lý; đây chỉ là lựa chọn biên tập, chưa phải outline được duyệt. Không chép lại đoạn kết Ch49 thành đoạn mở đầu Ch50. Không nhảy thời gian vô cớ, không để nhân vật trên núi biết kế hoạch đối phương khi chưa có nguồn tin. Lệnh “để chúng trở về” là lời của đối phương, không phải chứng cứ họ biết chính xác vị trí hiện thời từng người, càng không xác nhận đã phái quân lên núi.
+
+### Trạng thái cần khóa trước khi viết
+
+| Nhân vật / vật phẩm | Trạng thái cuối Ch49 / điều không được tự suy diễn |
+|---|---|
+| Tạ Hành Chu | Ở phòng riêng Thanh Vân Tông, đang điều hòa khí huyết; vai phải bớt sưng sau bảy ngày trở về nhưng còn đau khi thở gấp, chưa dùng đao nặng. Không tự tăng cảnh giới hoặc chữa lành hoàn toàn. Tra lại cảnh giới và công pháp từ FINAL trước khi ghi con số. |
+| Đao tu + thể tu | Đã tự phân tích trận với La quản sự, học bộ pháp qua đối luyện chậm với Diệp Linh Khê dùng cành trúc. Nhận ra không phải mọi phòng thủ đều cần vung đao, muốn giữ khí huyết cho nhát đao cần thiết. Chưa biết tên Vạn Chiến Tàng Phong Thể, chưa tự chủ hoàn toàn Chiến Thế; không để cao nhân giải mã hộ. |
+| Vãn Ninh | Nghiên cứu sách cũ của Minh Trường Sinh và ghi chép/mẫu thuốc từ hang đá, chăm Chu Bình. Không dùng thuốc chưa hoàn chỉnh trên người bệnh; quá khứ bị buộc tội liên quan đan dược vẫn cần đối chiếu bản FINAL, không tự mở rộng kết luận. |
+| Kỷ Thanh La | Đại sư tỷ, vẫn trên núi, đã gặp Diệp Linh Khê lần đầu Ch47, giúp thu xếp chỗ nghỉ. Không tự thêm quan hệ quen biết từ trước hoặc mặc định tình địch/ghen tuông. |
+| Diệp Linh Khê | Nữ tán tu thương tu, khách của Thanh Vân Tông, đồng ý ở thêm vài ngày, chưa nhập môn; thân thương còn cong/đang sửa, đã giúp Hành Chu tập bộ pháp. Có lời hẹn rượu và tiền công đối luyện, Hành Chu chưa uống vì dưỡng thương. Tình cảm đang phát triển, chưa là đạo lữ. |
+| A Thạch | Bé trai, tiểu sư đệ, xưng đệ, không xưng muội. Ch43–49 FINAL đã sửa 3 chỗ sai xưng hô; không tự sửa lịch sử. |
+| Tam trưởng lão | Ở Thanh Vân Tông, giúp điều trị Chu Bình, nhận ra thói quen đánh dấu dược liệu của Minh Trường Sinh nhưng không chắc tác giả mọi ghi chép. Từng kiểm mạch và nhìn Minh Trường Sinh đặt vào quan tài; quan tài trống khiến ông nghi ngờ nhận định cũ. Không khẳng định đã biết Minh còn sống. |
+| Chu Bình | Người được cứu, tổn thương kinh mạch, chỉ ổn định tạm thời; ăn uống và đi vài bước được, chân tay còn lạnh khi vận động lâu. Đang nghỉ trên núi. Không đột ngột khỏe mạnh, thành tu sĩ hoặc rời núi. |
+| Vợ và hai con Chu Bình | Đang được Ngô Đại Hải sắp xếp chỗ trú kín đáo tại Bạch Lộ; chưa bảo đảm tuyệt đối an toàn. Con gái A Nguyệt, con trai chưa tên. Thư do Hành Chu viết hộ ở Ch48 chưa xác nhận đã gửi hoặc nhận. |
+| Ngô Đại Hải | Ở Bạch Lộ, đang hỏi thăm vụ nhân công mất tích liên quan kho hàng số 17; chưa có bằng chứng mọi kẻ tuyển người cùng một phe. |
+| Từ Hoài | Ở Hắc Thạch Cốc, bị hạn chế tự do, sổ nghiên cứu bị La quản sự lấy. Đã nghe tiếng nói và gặp lại nam nhân áo đen; không tự xác định ông đã được thả, đã phản bội hay đã chết. |
+| La quản sự | Ở Hắc Thạch Cốc, vẫn là đối thủ nguy hiểm; tỏ ra căng thẳng trước vị khách áo đen. |
+| Nam nhân áo đen | Chưa có tên, lai lịch, cảnh giới; quen Từ Hoài từ nhiều năm trước, biết tên Tạ Hành Chu và Thanh Vân Tông, muốn tìm vật/ghi chép Minh để lại. Không tự coi thuộc một thế lực đã có tên khi chưa xây dựng bằng chứng. |
+| Người bị xiềng | Chưa rõ danh tính, giới tính/tuổi không suy từ hình; đã nói được câu ngắn. Không đồng nhất với số 11, lão Mộc hoặc Minh Trường Sinh. |
+| Đồng tiền A Nguyệt | Một đồng tiền nhỏ cũ có vết xước, Hành Chu nhận làm tiền công và đặt cạnh thanh đao cuối Ch49; vật kỷ niệm, không tự biến thành pháp bảo. |
+| Tài liệu dược lý | Hai mẫu thuốc, ghi chép từ hang đá, sách nghiên cứu kinh mạch có trang bị xé sát gáy, mảnh tre “Không cầu thông mạch, trước cầu bảo mệnh”. Chưa rõ ai xé, khi nào, trang ghi gì. Vãn Ninh mang sách cần thiết đi nghiên cứu; không tự cho biết vị trí chính xác mảnh tre sau cảnh tìm thấy nếu chưa kiểm bản văn. |
+| Ghi chép đao pháp | Hành Chu giữ giấy tự phân tích, cuối Ch49 viết “Giữ lại sức lực cho nhát đao thật sự cần thiết”. Chưa phải một bộ công pháp hoàn chỉnh. |
+
+### Các tuyến chưa giải quyết
+
+- Minh Trường Sinh sống hay chết; thi thể ở đâu; tay nải/tài liệu quan trọng mang ra ngoài năm đó ở đâu; ai lấy trang sách. Không tự đồng nhất các manh mối chỉ vì cùng đề tài thử thuốc.
+- Người thứ mười một, lão Mộc, biểu tượng ba ngọn núi, người số 37 và bóng người dưới đất: rà các lần xuất hiện trong Ch1–49; không suy diễn đồng nhất số 11 với bóng người chỉ vì tiếng nói. Cần giải đáp dần theo chứng cứ trong truyện.
+- Động cơ thử thuốc, tổ chức đứng sau, mục tiêu thực sự của nam nhân áo đen; mức độ nguy cơ Thanh Vân Tông. Không dùng lệnh cuối Ch49 như bằng chứng tông môn đã bị tấn công.
+- Tình trạng Chu Bình, an toàn gia đình, thư, quan hệ với Ngô Đại Hải và bằng chứng vụ mất tích. Không quên những lời hứa giúp họ lâu dài.
+- Tiến bộ tu luyện của Hành Chu: thể chất, khí huyết, bộ pháp, đao pháp và hồi phục thương tích; mỗi tiến bộ cần quá trình, giới hạn và cái giá.
+- Lỗi tông chủ Ch30/35 vẫn OPEN. Không tự sửa FINAL, thêm hồi tưởng hoặc cho tông chủ xuất hiện như người quen để hợp thức hóa lỗi. Nếu tuyến này thực sự cần phát triển, báo vấn đề và chờ quyết định user trước khi retcon.
+
+### Quy trình sáng tác Ch50–56
+
+1. Đọc mục 80–83, 94, 99 và tra các đoạn FINAL liên quan (repo `dinhngocquanghuy/SangTacTruyenTuTien` branch `main` nếu có quyền; bản đính kèm này có nguyên văn tập 7). Kiểm tra sự khác biệt giữa tiền đề DRAFT và truyện đã chốt. Nếu không truy cập repo, nói rõ phạm vi kiểm tra; không tuyên bố đã đọc toàn bộ repo.
+2. Lập ledger nội bộ theo thời gian, địa điểm, cảnh giới, vết thương, vật phẩm, quan hệ, thông tin từng nhân vật biết. Ưu tiên tình tiết đã xảy ra hơn ý tưởng outline cũ; không lấy thiết kế ảnh làm canon.
+3. Viết văn xuôi có cảnh, đối thoại tự nhiên, hành động và nội tâm; không viết synopsis, không lặp công thức, không kéo dài lời giải thích. Giữ Hành Chu thông minh, sắc bén, hài hước, nhân hậu, cà lơ phất phơ; có động lực trở mạnh để tiêu dao và bảo vệ người quan trọng. Cân bằng tu luyện, thực chiến, kỳ ngộ, phiêu lưu, tình cảm; xây dựng nhiều đạo lữ từ từ, không tự ép quan hệ đã chốt.
+4. Không dùng “hắn” hay “người tán tu” để gọi nam chính, dùng Tạ Hành Chu/Hành Chu/chàng phù hợp; lời thoại không có dấu ngoặc kép bao quanh, giữ định dạng gạch đầu dòng thoại như Ch43–49. Không lặp câu nối chương; tránh lỗi xưng hô A Thạch. Kiểm tra mốc nối Ch49→50 và từng cặp 50→51 ... 55→56.
+5. Chỉ trình DRAFT Ch50–56 khi được giao sáng tác. Sau user chốt, xuất 7 file UTF-8 `CHUONG-0050-FINAL.md` ... `CHUONG-0056-FINAL.md`, không trộn review vào truyện, không tự commit/push. Lưu recap/ledger mới và nguyên văn FINAL vào context sau khi duyệt.
+
+## 102. Context ảnh 31–35 đã bàn giao cho tập 7
+
+- 31: phòng nghiên cứu cũ của Minh, bụi, giá sách, bình sứ, lò luyện dược nhỏ, nắng cửa sổ. Đúng ba người: Vãn Ninh áo tím nhạt xem sách bị xé trang gần gáy, Tam trưởng lão áo xám giản dị cầm mảnh tre, Hành Chu áo xanh đen không râu quan sát, vai phải đang hồi phục. Không có Từ Hoài/Chu Bình.
+- 32: chiều tà dưới cây ở sân Thanh Vân Tông. Chỉ Diệp Linh Khê nữ áo đỏ anh khí, tóc buộc cao, cầm chén rượu, thương cong trên đầu gối, và Hành Chu áo xanh đen trẻ không râu ngồi cạnh. Một bình rượu; Hành Chu không uống vì dùng thuốc. Tình cảm nhẹ nhàng, chưa đạo lữ.
+- 33: đêm trong phòng gỗ đơn sơ, chỉ Hành Chu ngồi xếp bằng điều hòa hơi thở. Đao, đồng tiền đồng cổ, giấy ghi đao pháp bên cạnh. Vai phải chưa hồi phục hẳn. Không bùng hào quang/đột phá cảnh giới.
+- 34: phòng đá Hắc Thạch Cốc ban đêm; Từ Hoài tóc bạc râu trắng, tiên phong đạo cốt, áo xanh da trời; nam nhân bí ẩn áo đen giản dị, không binh khí lộ ra, không thẻ kim loại, cầm giấy; La quản sự áo xám đứng gần cửa với thái độ căng thẳng/cung kính. Đúng ba người, phân biệt rõ ngoại hình nam nhân áo đen với La quản sự.
+- 35: phòng giam đá sâu dưới đất; Từ Hoài cầm đèn, La quản sự, nam nhân áo đen giống hệt ảnh 34; bóng người thứ tư ngồi sau xiềng, mặt chìm trong tối, không lộ danh tính, giới tính/tuổi. Không tự cho là Minh Trường Sinh, lão Mộc hoặc người thứ mười một. Kết tập 7 đầy bí ẩn. Cảnh này chỉ là bố cục minh họa, lính canh ngoài cửa trong truyện không bắt buộc đưa vào khung.
+- Tất cả 16:9 điện ảnh chân thực, không chữ, watermark, collage. Giữ ngoại hình đúng ảnh đã duyệt, dùng ảnh 34 chuẩn cho 35, không lấy ảnh lỗi làm tham chiếu.
+
+## 103. Bài học tạo ảnh/thumbnail — bắt buộc áp dụng cho tập 8
+
+- User đã nhiều lần phản đối ảnh hàng loạt bị loạn: thiếu số lượng, trùng cảnh, ghép lưới, lẫn Từ Hoài, nam hóa Diệp Linh Khê, A Thạch thành thanh niên, Chu Bình khỏe/già quá mức, tông môn nguy nga, đảo tay bị thương, tự thêm người và tình tiết. Không tuyên bố đã khóa tạo hình nếu kết quả chưa đạt. Không khẳng định nguyên nhân kỹ thuật khi chưa xác minh.
+- Khi user giao tạo từng ảnh, chỉ tạo đúng một cảnh, riêng lẻ 16:9, xem và kiểm thành phần nhân vật, giới tính, độ tuổi, trang phục, vũ khí, thương tích, bối cảnh, hành động, số lượng. Nếu thất bại, báo đúng lỗi và không đưa ảnh lỗi vào bộ tham chiếu. Nếu user yêu cầu nhiều ảnh, vẫn phải tách từng ảnh độc lập, đánh số theo nội dung thực tế; không tự chia/cắt ảnh tổng hợp.
+- Tạo hình tập 7 (mục 96) được ưu tiên so với bảng thiết kế ảnh cũ nếu mâu thuẫn: Hành Chu trẻ không râu áo xanh đen, đao; Vãn Ninh kiều diễm áo tím nhạt; Diệp Linh Khê mỹ nhân anh khí áo đỏ, tóc buộc cao, trường thương; A Thạch bé trai ước lệ khoảng 8–10; Chu Bình ngoài ba mươi gầy yếu, áo vải nâu/xám; Tam trưởng lão đạo bào xám cũ; Từ Hoài đạo bào xanh da trời tiên phong đạo cốt; Thanh Vân Tông nghèo, xuống cấp, không cung điện. Kỷ Thanh La đối chiếu ảnh chuẩn cũ, khí chất thanh lãnh kiếm tu. Màu áo/tuổi ước lệ mỹ thuật không thay cho canon.
+- Thumbnail là poster điện ảnh có tên truyện và số tập/chương, dễ đọc trên điện thoại; **không checklist, không bảng nội dung, không nhân vật trùng, không chữ phụ không cần thiết**. Không tự biến gương mặt Vãn Ninh thành một người thứ hai áo xanh, không vẽ Hành Chu già/râu. Kiểm tra text chính tả và số tập/chương. Không tự dùng thumbnail làm ảnh trong timeline.
+- Không cần tái tạo ảnh tập 7 khi user chỉ giao sáng tác tập 8. Số ảnh tập 8 quyết định sau khi chốt nội dung.
+
+## 104. Prompt mở session mới để sáng tác tập 8
+
+> Đọc và nắm toàn bộ context v14.0, ưu tiên mục 100–105, 94, 99 và 80–83. Chương 1–49 đã chốt FINAL. Tập 7 đã giao hướng dẫn dựng và thumbnail sửa; tôi muốn tiếp tục sáng tác tập 8 gồm chương 50–56 khi tôi giao. Đọc nguyên văn cuối Ch49 và các FINAL liên quan, kiểm tra continuity trước và sau khi viết, không lặp đoạn nối, không tự sửa lỗi tông chủ Ch30/35, không tiết lộ bí mật thiếu căn cứ. Giữ tính cách Hành Chu, hệ đao tu + thể tu, giọng văn và xưng hô như context. Khi tôi chỉ yêu cầu đọc context, xác nhận và chờ. Không tự chốt FINAL, commit/push, tạo hình hoặc dựng video.
+
+## 105. Nguyên văn hướng dẫn dựng tập 7 đã bàn giao (tài liệu sản xuất, không phải canon)
+
+# HƯỚNG DẪN AGENT DỰNG VIDEO FINAL — TẬP 7
+
+**Kênh:** Tiên Vực Ký  
+**Truyện:** Tông Môn Của Những Kẻ Bị Thiên Hạ Truy Sát  
+**Tập 7:** Con đường trở về — Chương 43–49  
+**Nhiệm vụ:** Thực hiện toàn bộ pipeline từ kịch bản FINAL, tạo voice, đồng bộ 35 ảnh, render và kiểm tra video. Không chỉ đưa ra kế hoạch.
+
+## 1. Đường dẫn và đầu vào
+
+- Root: `C:\Users\Admin\Downloads\Youtube 2\SangTacTruyenTuTien`
+- Nơi chứa 35 ảnh và nơi xuất toàn bộ sản phẩm cuối: `C:\Users\Admin\Downloads\Youtube 2\SangTacTruyenTuTien\BUILD FINAL CLIP\Part7`
+- Nơi chứa kịch bản: `C:\Users\Admin\Downloads\Youtube 2\SangTacTruyenTuTien\03-MANUSCRIPTS\approved`
+- File hướng dẫn này đặt tại Part7.
+
+Chỉ đọc đúng bảy file, theo thứ tự:
+
+| File | Tên chương |
+|---|---|
+| CHUONG-0043-FINAL.md | Tiếng gọi trong đêm |
+| CHUONG-0044-FINAL.md | Một mạng người |
+| CHUONG-0045-FINAL.md | Cái giá của một lời nói dối |
+| CHUONG-0046-FINAL.md | Cha đã trở về |
+| CHUONG-0047-FINAL.md | Khách đến Thanh Vân Tông |
+| CHUONG-0048-FINAL.md | Nhát đao không cần vung lên |
+| CHUONG-0049-FINAL.md | Phương thuốc còn thiếu |
+
+Ảnh nguồn là `1.png` đến `35.png` (nếu tên có số 0 ở đầu, lập mapping tương ứng, không đổi tên nguồn). Sắp xếp theo số nguyên, không theo thứ tự chữ cái. Không lấy thumbnail làm ảnh minh họa. Kiểm tra đủ 35 file, mở được, không trùng nội dung, không phải collage. Kiểm tra đủ 7 bản FINAL; không lấy DRAFT, bản tóm tắt, tập cũ hoặc nội dung context thay thế. Nếu thiếu hoặc sai, báo rõ file/cảnh bị lỗi; không tự lấy ảnh ngoài, nhân bản ảnh khác hoặc viết bù truyện.
+
+## 2. Tạo voice — bắt buộc giữ chuẩn các tập trước
+
+1. Đọc pipeline và nghe mẫu voice thành phẩm Part6 (hoặc Part5/Part3 nếu cần) trong thư mục tương ứng. Giữ giọng nữ tiếng Việt trong trẻo, rõ chữ, truyền cảm, đồng nhất âm sắc. Pipeline tham chiếu: Google gTTS `lang='vi', tld='com', slow=False`; không tự đổi engine, không bịa voice ID hoặc tham số chọn giới tính. Nếu pipeline thực tế khác, xác minh cấu hình đã dùng trước đó và giữ nguyên. Nếu không thể tái tạo giọng, báo blocker thay vì tự chọn giọng khác.
+2. Ghép text theo thứ tự 43–49; giữ nguyên nội dung và lời thoại FINAL. Bỏ ký hiệu Markdown, dấu phân cảnh `***`, metadata; đọc tiêu đề chương tự nhiên như các tập trước. Xử lý câu “Hết chương”/“Hết tập” theo đúng pipeline cũ, không thêm lời giới thiệu, bình luận, CTA hoặc lời kết mới. Lưu text sạch vào `TAP-07-TTS-SCRIPT.txt` và đối chiếu với 7 nguồn.
+3. Chia theo đoạn/câu hoàn chỉnh, tạo TTS từng phần ở tốc độ gốc 1.0x. Cache theo nội dung và cấu hình; retry lỗi mạng có giới hạn, tiếp tục đoạn thiếu, không tạo lại đoạn đạt chuẩn. Kiểm tra từng phần trước khi nối để tránh thiếu câu, lặp câu, thay đổi âm sắc, đọc quá nhanh/chậm. Nghe kỹ các chỗ nối và tên riêng: Tạ Hành Chu, Vãn Ninh, Diệp Linh Khê, Kỷ Thanh La, A Thạch, Chu Bình, A Nguyệt, Ngô Đại Hải, Từ Hoài, La quản sự, Tam trưởng lão, Minh Trường Sinh, lão Mộc, Hắc Thạch Cốc, Bạch Lộ, Thanh Vân Tông.
+4. Tăng tốc **1.25x đúng một lần** bằng FFmpeg `atempo=1.25` để giữ nguyên cao độ. Không tăng sample rate nhằm đổi tốc độ, không tăng thêm 1.25x khi dựng. Master WAV PCM s16le 48 kHz stereo; nghỉ 2 giây giữa các chương ở bản đã tăng tốc. Nếu nguồn đã ở 1.25x, xác minh và không áp dụng lần nữa. Giữ nhịp tự nhiên, âm lượng nhất quán, không clipping; tham chiếu -16 LUFS, true peak không quá -1 dBTP nếu phù hợp với Part6.
+5. Hoàn tất voice trước khi lập timeline; lưu `voice.wav` (master) và `voice.mp3` (bản nghe kiểm tra). Khi render dùng master WAV để tránh mã hóa lossy nhiều lần. Đo thời lượng bằng ffprobe. Không ước lượng thời lượng rồi dùng làm timestamp.
+
+## 3. Quy tắc hình ảnh và timeline — tuyệt đối bắt buộc
+
+- **Mỗi ảnh xuất hiện đúng một lần duy nhất trong toàn tập, theo thứ tự 1–35.** Hiển thị liên tục cho đến khi voice kể xong phần nội dung tương ứng rồi mới chuyển sang ảnh kế tiếp. Không chia đều thời lượng, không đặt 10 giây/ảnh, không quay lại ảnh đã dùng, không tự bỏ cảnh.
+- Ảnh tĩnh tuyệt đối. Cấm zoom, pan, tilt, Ken Burns, rung, lắc, parallax, AI image-to-video, tua ngược, lật ảnh, thay đổi sáng/màu theo thời gian, hiệu ứng chuyển động tóc/áo/mây. Dùng hard cut mặc định; không tự thêm hiệu ứng chuyển cảnh. Giữ tỷ lệ, scale vừa khung 1920×1080, padding tĩnh nếu cần; không crop mất người/vũ khí, không kéo méo ảnh.
+- Không chèn intro/outro, nhạc nền, SFX, logo, subtitle burn-in, thumbnail hoặc tài nguyên ngoài nếu chưa được giao. Chỉ dùng voice kể truyện và 35 ảnh nguồn. Không sửa ảnh nguồn.
+- Dùng timestamp TTS đã hiệu chỉnh theo tốc độ cuối, forced alignment hoặc nhận dạng tiếng nói kết hợp đối chiếu thủ công với text FINAL. Mốc dưới đây là **câu neo nội dung**, không phải timestamp cố định. Khi câu neo không khớp nguyên văn, tìm đoạn tương ứng trong FINAL rồi ghi câu thực tế vào timeline. Mỗi ảnh kéo dài đến mốc bắt đầu ảnh sau, bao gồm các đoạn chuyển tiếp liên quan; khoảng nghỉ chương giữ ảnh trước cho đến đầu chương kế. Ảnh 1 bắt đầu 0, ảnh 35 giữ đến hết voice; không có khoảng đen, gap hoặc overlap.
+- Ghi `timeline.csv` hoặc `timeline.json` gồm: image, chapter, scene, start_sentence, end_sentence, start_seconds, end_seconds, duration_seconds, start_frame, end_frame (exclusive). Timestamp lấy từ voice thực tế sau 1.25x. Quy đổi mốc sang frame 30 fps trên timeline tích lũy, không làm tròn từng duration độc lập gây trôi đồng bộ.
+
+## 4. Mapping 35 cảnh và câu neo chuyển ảnh
+
+| Ảnh | Chương | Cảnh phải khớp hình | Mốc nội dung bắt đầu (đối chiếu FINAL) |
+|---|---:|---|---|
+| 1.png | 43 | Từ Hoài trong phòng đá, mảnh sứ vỡ, đèn dầu | Mở đầu chương: Từ Hoài không cúi xuống nhặt những mảnh sứ dưới chân. |
+| 2.png | 43 | Từ Hoài đối diện hai người áo xám trước cửa đá | Hai người áo xám đang đứng trước một cánh cửa đá. |
+| 3.png | 43 | Bốn người xuống núi ban đêm | Cách khu nhà đá nhiều sườn núi, bốn bóng người đang chậm rãi đi xuống một con đường đất. |
+| 4.png | 43 | Vãn Ninh kiểm tra vai phải Hành Chu trong quán trà | Sau khi vào phòng, Vãn Ninh gọi Hành Chu cởi áo để xem thương thế. |
+| 5.png | 43 | Chu Bình phát tác, co quắp trên giường | Đúng lúc ấy, phía sau bất ngờ vang lên tiếng rên đau đớn. |
+| 6.png | 44 | Cả nhóm cứu chữa Chu Bình, Vãn Ninh lựa thuốc | Mở đầu chương 44, Hành Chu bước nhanh tới bên giường. |
+| 7.png | 44 | Hành Chu đắp chăn cho Vãn Ninh ngủ gục; Chu Bình nằm phía xa | Gần sáng, Hành Chu tỉnh giấc vì đau vai. |
+| 8.png | 44 | Diệp Linh Khê mang thức ăn sáng, Chu Bình tỉnh | Cửa phòng khẽ mở. Diệp Linh Khê bước vào, mang theo một ít thức ăn. |
+| 9.png | 44 | Hai tu sĩ áo xám xuất hiện tại thôn | Diệp Linh Khê quay lại báo có hai tu sĩ vừa vào thôn. |
+| 10.png | 45 | Đoàn xe dược liệu rời thôn buổi sáng | Mở đầu chương 45: quan sát, chuẩn bị và rời thôn cùng đoàn xe. Giữ ảnh 9 qua khoảng nghỉ chương nếu cần, nhưng ảnh 10 vẫn phải theo sau và chỉ dùng một lần. |
+| 11.png | 45 | Hai áo xám chặn đoàn xe | Những người phía trước, dừng lại! |
+| 12.png | 45 | Hành Chu đứng chắn xe đối đáp | Hành Chu đứng chắn trước bánh xe. |
+| 13.png | 45 | Hành Chu và Diệp Linh Khê trò chuyện, hẹn uống rượu | Khi đoàn người tiếp tục lên đường, Diệp Linh Khê mới đến bên Hành Chu. |
+| 14.png | 45 | Hai áo xám bí mật theo dõi | Nhưng phía sau, trên một sườn núi khuất bóng cây... |
+| 15.png | 46 | Chu Bình ngồi xe nhìn quê nhà, đồng lúa vàng | Mở chương 46: hành trình rời vùng núi, tiến về quê nhà. |
+| 16.png | 46 | Dân làng nhận ra Chu Bình | Chiếc xe tiến vào thôn. |
+| 17.png | 46 | Chu Bình ôm hai con | Chu Bình chỉ đường đến một căn nhà nhỏ nằm gần cuối thôn. |
+| 18.png | 46 | Vợ chồng và hai con đoàn tụ, nhóm Hành Chu đứng xa | Từ trong nhà, một phụ nhân nghe tiếng gọi vội vàng chạy ra. |
+| 19.png | 46 | A Nguyệt tặng đồng tiền, Hành Chu nhận bằng tay trái | Sau bữa cơm, bé gái A Nguyệt chạy vào phòng, lấy ra một túi vải nhỏ. |
+| 20.png | 46 | Hành Chu và Diệp Linh Khê trò chuyện bên hàng rào dưới trăng | Ánh trăng chiếu xuống khoảng sân nhỏ. |
+| 21.png | 47 | Gặp Ngô Đại Hải tại Bạch Lộ | Mở chương 47: sắp xếp gia đình Chu Bình, sau đó đến Bạch Lộ gặp Ngô Đại Hải. |
+| 22.png | 47 | Bốn người trở về Thanh Vân Tông cũ kỹ | Hành trình trở về chậm hơn rất nhiều so với lúc xuống núi. |
+| 23.png | 47 | A Thạch bỏ bó củi chạy ra đón | Đúng lúc ấy, một bóng dáng nhỏ bé xuất hiện trên con đường phía trước. |
+| 24.png | 47 | Kỷ Thanh La áo đen gặp Diệp Linh Khê áo đỏ | Không lâu sau, một bóng dáng quen thuộc xuất hiện. Kỷ Thanh La từ phía trên bước xuống. |
+| 25.png | 47 | Tam trưởng lão nghiên cứu hai mẫu thuốc và ghi chép | Chu Bình được đưa vào một gian phòng yên tĩnh; sau đó mọi người chuyển phòng bàn chuyện mẫu thuốc. |
+| 26.png | 48 | Hành Chu vẽ động tác đao pháp bằng tay trái, A Thạch quan sát | Mở chương 48: dưỡng thương, sau đó nghiên cứu đao pháp dưới mái hiên. |
+| 27.png | 48 | Diệp Linh Khê dùng cành trúc, Hành Chu tập né bằng bộ pháp | Một bóng người bất ngờ che khuất ánh sáng trên mặt giấy; Diệp Linh Khê đến trao đổi về đòn đánh. |
+| 28.png | 48 | Hành Chu viết thư giúp Chu Bình | Đến ngày thứ bảy kể từ khi trở về Thanh Vân Tông... sau đó Hành Chu đến thăm Chu Bình. |
+| 29.png | 48 | Tam trưởng lão mở khóa căn nhà cũ, Hành Chu và Vãn Ninh đi theo | Rời khỏi phòng, Hành Chu bắt gặp Tam trưởng lão đang đứng dưới một gốc cây. |
+| 30.png | 49 | Ba người khám phá phòng nghiên cứu Minh Trường Sinh | Mở chương 49: Tam trưởng lão mở hai cánh cửa sổ. |
+| 31.png | 49 | Vãn Ninh xem sách thiếu trang, Tam trưởng lão cầm mảnh tre | Vãn Ninh nhờ Hành Chu lấy cuốn sách ở phía trên; phát hiện mảnh tre và phương thuốc thiếu trang. |
+| 32.png | 49 | Diệp Linh Khê uống rượu dưới gốc cây, Hành Chu ngồi cạnh | Hành Chu đi tìm Diệp Linh Khê. |
+| 33.png | 49 | Hành Chu tĩnh tâm điều hòa khí huyết; đao và đồng tiền cạnh bên | Đêm hôm ấy, Tạ Hành Chu trở về phòng. |
+| 34.png | 49 | Nam nhân áo đen đối diện Từ Hoài, La quản sự đứng cạnh | Cùng lúc ấy, tại Hắc Thạch Cốc. |
+| 35.png | 49 | Bóng người bị xiềng xích trong phòng tối; Từ Hoài cầm đèn, La quản sự và nam nhân áo đen | Cánh cửa đá nặng nề được mở ra. Giữ tới hết voice, không chèn hình kết khác. |
+
+Các đoạn chuyển tiếp chưa có ảnh riêng (chẳng hạn Tam trưởng lão khám bệnh, cuộc nói chuyện về Minh Trường Sinh trước khi gặp Diệp Linh Khê) được giữ bằng ảnh gần nhất có liên quan, không tạo thêm ảnh hoặc cắt bỏ voice. Agent có thể điều chỉnh câu neo trong phạm vi cảnh tương ứng để khớp hình hơn, nhưng phải giữ thứ tự, đủ 35 ảnh và ghi rõ mốc thực tế.
+
+## 5. Kiểm tra continuity hình ảnh trước render
+
+- Tạ Hành Chu trẻ, không râu, áo xanh đen, đao; tay phải bị thương, không đảo tay hay cho vận đao khi chưa hồi phục. Vãn Ninh xinh đẹp, áo tím nhạt. Diệp Linh Khê là nữ, áo đỏ, trường thương. Kỷ Thanh La áo đen, lạnh lùng, kiếm tu. A Thạch là bé trai nhỏ, không phải thanh niên.
+- Chu Bình ngoài ba mươi, gầy yếu, không phải ông lão hoặc nam nhân khỏe mạnh. Tam trưởng lão áo xám cũ giản dị; Từ Hoài áo xanh da trời tiên phong đạo cốt. Không nhầm hai người. Thanh Vân Tông nghèo, cũ kỹ, không nguy nga.
+- Từ Hoài chỉ xuất hiện tại Hắc Thạch Cốc (1, 2, 34, 35); không xuất hiện trong đoàn xe hoặc Thanh Vân Tông. Ảnh 22 đúng bốn người; ảnh 23 thêm A Thạch; ảnh 24 đúng Kỷ Thanh La và Diệp Linh Khê; 25 không có Chu Bình vì đang nghỉ phòng khác. 26 là vẽ động tác chứ không nhìn chằm chằm thanh đao. 27 chỉ luyện bộ pháp bằng cành trúc. 29–31 đúng ba người. 34–35 đồng nhất ba nhân vật; 35 không lộ danh tính bóng người bị giam.
+- Những lỗi đã từng xuất hiện trong quá trình tạo ảnh cần kiểm tra lại trên file thật do user lưu. Nếu còn lỗi, báo chính xác số ảnh và nội dung sai để user quyết định; không tự sinh ảnh mới, tự sửa hoặc bỏ qua cảnh. Có thể tiếp tục chuẩn bị voice/timeline trong khi ghi nhận lỗi, nhưng không gắn nhãn FINAL đạt QA nếu còn blocker ảnh nghiêm trọng.
+
+## 6. Render kỹ thuật
+
+- MP4 H.264 (libx264), 1920×1080, 16:9, 30 fps CFR, yuv420p, CRF 18–20 (đề xuất 19), preset medium hoặc phù hợp phần cứng, `-movflags +faststart`.
+- AAC stereo 48 kHz 192 kbps; dùng voice master đã hoàn thiện. Không thay đổi tốc độ audio ở bước mux.
+- Có thể render từng đoạn ảnh tĩnh bằng FFmpeg theo số frame đã tính, cùng codec/thông số, sau đó concat video và mux audio một lần. Không dùng zoompan. Kiểm tra duration cuối, không dùng `-shortest` để che lỗi thiếu voice. Nếu cần, làm tròn tổng video lên frame gần nhất để không cắt âm cuối; sai số audio/video tối đa khoảng một frame (có tính tới AAC padding).
+- Dùng đường dẫn Windows có dấu cách đúng cách (PowerShell quote hoặc subprocess argument list). File tạm vào `_work` hoặc `_cache` trong Part7; không ghi đè nguồn, không xóa file của user. Kiểm tra dung lượng trống và log lỗi trước render. Không tự commit/push Git hoặc upload YouTube.
+
+## 7. File cần bàn giao tại Part7
+
+- `TONG-MON-CUA-NHUNG-KE-BI-THIEN-HA-TRUY-SAT-TAP-07-FINAL.mp4`
+- `voice.wav` và `voice.mp3`
+- `TAP-07-TTS-SCRIPT.txt`
+- `timeline.csv` hoặc `timeline.json` (đủ 35 dòng/cảnh)
+- `QA_REPORT.md` (kết quả kiểm tra thực tế, thông số, lỗi đã sửa và tồn đọng)
+- Khuyến nghị giữ script dựng và log trong `_work` để tái tạo video khi cần.
+
+## 8. QA bắt buộc trước bàn giao
+
+- [ ] Đủ bảy chương FINAL đúng thứ tự; đối chiếu text sạch, không mất hoặc lặp lời, không sửa cốt truyện.
+- [ ] Voice giống tập trước, rõ tên riêng; kiểm các đoạn nối, đầu/cuối mỗi chương; 1.25x đúng một lần, 2 giây nghỉ giữa chương; không clipping, không lặng bất thường.
+- [ ] Đủ 35 ảnh nguồn, không dùng thumbnail/ảnh ngoài, không dùng ảnh trùng; đúng nội dung và continuity, mỗi ảnh một lần.
+- [ ] Timeline khớp lời kể thực tế, start=0, không gap/overlap, đúng thứ tự, kết thúc đủ câu cuối chương 49.
+- [ ] Kiểm khung đầu/giữa/cuối từng cảnh và ngay trước/sau mỗi điểm cắt: ảnh tĩnh, không zoom/rung/méo/đen, không nhảy ảnh sớm/muộn.
+- [ ] ffprobe kiểm video H.264 1920×1080 30 fps CFR yuv420p, AAC 48 kHz stereo, duration và kích thước file; kiểm lỗi giải mã bằng FFmpeg (`-v error -i <file> -f null -`), nghe/xem lại phần cuối.
+- [ ] Sửa lỗi phát hiện và kiểm lại trước khi gọi sản phẩm là FINAL; không đánh dấu PASS nếu chưa thực hiện kiểm tra.
+
+Báo cáo cuối cho user phải ghi đường dẫn tuyệt đối video, thời lượng thực (hh:mm:ss), dung lượng, engine/giọng và cách áp dụng 1.25x, số chương, số ảnh, đường dẫn timeline, trạng thái QA từng mục và các lỗi chưa xử lý. Không báo thành công chỉ vì FFmpeg render xong. Không tự đăng video hoặc commit Git.
+
